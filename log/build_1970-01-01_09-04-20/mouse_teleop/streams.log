@@ -1,0 +1,24 @@
+[2.340s] Invoking command in '/home/breath/f1tenth_ws/src/f1tenth_system/teleop_tools/mouse_teleop': PYTHONPATH=/home/breath/f1tenth_ws/build/mouse_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/breath/f1tenth_ws/install/mouse_teleop/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../../../build/mouse_teleop build --build-base /home/breath/f1tenth_ws/build/mouse_teleop/build install --record /home/breath/f1tenth_ws/build/mouse_teleop/install.log --install-scripts $base/lib/mouse_teleop --single-version-externally-managed install_data
+[2.456s] Traceback (most recent call last):
+[2.458s]   File "setup.py", line 3, in <module>
+[2.458s]     from setuptools import find_packages
+[2.458s]   File "/usr/lib/python3/dist-packages/setuptools/__init__.py", line 5, in <module>
+[2.458s]     import distutils.core
+[2.458s]   File "/usr/lib/python3.8/distutils/core.py", line 17, in <module>
+[2.459s]     from distutils.cmd import Command
+[2.459s]   File "/usr/lib/python3.8/distutils/cmd.py", line 9, in <module>
+[2.459s]     from distutils import util, dir_util, file_util, archive_util, dep_util
+[2.459s]   File "/usr/lib/python3.8/distutils/archive_util.py", line 11, in <module>
+[2.459s]     import zipfile
+[2.459s]   File "/usr/lib/python3.8/zipfile.py", line 13, in <module>
+[2.459s]     import shutil
+[2.460s]   File "/usr/lib/python3.8/shutil.py", line 29, in <module>
+[2.460s]     import lzma
+[2.460s]   File "<frozen importlib._bootstrap>", line 991, in _find_and_load
+[2.460s]   File "<frozen importlib._bootstrap>", line 971, in _find_and_load_unlocked
+[2.460s]   File "<frozen importlib._bootstrap>", line 914, in _find_spec
+[2.460s]   File "<frozen importlib._bootstrap_external>", line 1407, in find_spec
+[2.464s]   File "<frozen importlib._bootstrap_external>", line 1379, in _get_spec
+[2.464s]   File "<frozen importlib._bootstrap_external>", line 1506, in find_spec
+[2.464s]   File "<frozen importlib._bootstrap_external>", line 142, in _path_stat
+[2.465s] KeyboardInterrupt

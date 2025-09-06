@@ -1,0 +1,130 @@
+[0.078s] Invoking command in '/home/breath/f1tenth_ws/build/diagnostic_updater': /usr/bin/cmake /home/breath/f1tenth_ws/src/f1tenth_system/hardware/diagnostic_updater -DCMAKE_INSTALL_PREFIX=/home/breath/f1tenth_ws/install/diagnostic_updater
+[0.214s] -- The C compiler identification is GNU 9.4.0
+[0.354s] -- The CXX compiler identification is GNU 9.4.0
+[0.363s] -- Check for working C compiler: /usr/bin/cc
+[0.498s] -- Check for working C compiler: /usr/bin/cc -- works
+[0.500s] -- Detecting C compiler ABI info
+[0.662s] -- Detecting C compiler ABI info - done
+[0.676s] -- Detecting C compile features
+[0.677s] -- Detecting C compile features - done
+[0.681s] -- Check for working CXX compiler: /usr/bin/c++
+[0.833s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[0.835s] -- Detecting CXX compiler ABI info
+[1.000s] -- Detecting CXX compiler ABI info - done
+[1.017s] -- Detecting CXX compile features
+[1.019s] -- Detecting CXX compile features - done
+[1.021s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[1.070s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[1.073s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.475s] -- Found diagnostic_msgs: 2.0.5 (/opt/ros/foxy/share/diagnostic_msgs/cmake)
+[1.526s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.536s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[1.692s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "1.1.1f")  
+[1.747s] -- Found FastRTPS: /opt/ros/foxy/include  
+[1.878s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.023s] -- Found rclcpp: 2.4.3 (/opt/ros/foxy/share/rclcpp/cmake)
+[2.109s] -- Found rmw_implementation_cmake: 1.0.4 (/opt/ros/foxy/share/rmw_implementation_cmake/cmake)
+[2.112s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.115s] -- Looking for pthread.h
+[2.248s] -- Looking for pthread.h - found
+[2.248s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[2.384s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+[2.384s] -- Looking for pthread_create in pthreads
+[2.496s] -- Looking for pthread_create in pthreads - not found
+[2.496s] -- Looking for pthread_create in pthread
+[2.624s] -- Looking for pthread_create in pthread - found
+[2.626s] -- Found Threads: TRUE  
+[2.871s] -- Found rclpy: 1.0.13 (/opt/ros/foxy/share/rclpy/cmake)
+[2.876s] -- Found ament_lint_auto: 0.9.8 (/opt/ros/foxy/share/ament_lint_auto/cmake)
+[3.144s] -- Found gtest sources under '/opt/ros/foxy/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[3.158s] -- Check if compiler accepts -pthread
+[3.301s] -- Check if compiler accepts -pthread - yes
+[10.692s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[10.693s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/breath/f1tenth_ws/src/f1tenth_system/hardware/diagnostic_updater/include>
+[10.693s] -- Configured cppcheck exclude dirs and/or files: 
+[10.696s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[10.696s] -- Configured cpplint exclude dirs and/or files: 
+[10.697s] -- Added test 'lint_cmake' to check CMake code style
+[10.698s] -- Added test 'pep257' to check Python code against some of the style conventions in PEP 257
+[10.701s] -- Added test 'uncrustify' to check C / C++ code style
+[10.701s] -- Configured uncrustify additional arguments: 
+[10.724s] -- Added test 'xmllint' to check XML markup files
+[10.747s] -- Configuring done
+[10.828s] -- Generating done
+[10.845s] -- Build files have been written to: /home/breath/f1tenth_ws/build/diagnostic_updater
+[10.908s] Invoked command in '/home/breath/f1tenth_ws/build/diagnostic_updater' returned '0': /usr/bin/cmake /home/breath/f1tenth_ws/src/f1tenth_system/hardware/diagnostic_updater -DCMAKE_INSTALL_PREFIX=/home/breath/f1tenth_ws/install/diagnostic_updater
+[10.915s] Invoking command in '/home/breath/f1tenth_ws/build/diagnostic_updater': /usr/bin/cmake --build /home/breath/f1tenth_ws/build/diagnostic_updater -- -j8 -l8
+[13.097s] [35m[1mScanning dependencies of target gtest[0m
+[13.097s] [35m[1mScanning dependencies of target gtest_main[0m
+[13.097s] [35m[1mScanning dependencies of target example[0m
+[13.098s] [  8%] [32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[13.098s] [ 16%] [32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[13.098s] [ 25%] [32mBuilding CXX object CMakeFiles/example.dir/src/example.cpp.o[0m
+[14.891s] [ 33%] [32m[1mLinking CXX static library libgtest_main.a[0m
+[15.163s] [ 33%] Built target gtest_main
+[29.514s] [ 41%] [32m[1mLinking CXX static library libgtest.a[0m
+[29.847s] [ 41%] Built target gtest
+[34.832s] [ 50%] [32m[1mLinking CXX executable example[0m
+[35.566s] [ 50%] Built target example
+[35.630s] [35m[1mScanning dependencies of target status_msg_test[0m
+[35.816s] [ 58%] [32mBuilding CXX object CMakeFiles/status_msg_test.dir/test/status_msg_test.cpp.o[0m
+[54.883s] [ 66%] [32m[1mLinking CXX executable status_msg_test[0m
+[55.703s] [ 66%] Built target status_msg_test
+[55.729s] [35m[1mScanning dependencies of target diagnostic_status_wrapper_test[0m
+[55.833s] [ 75%] [32mBuilding CXX object CMakeFiles/diagnostic_status_wrapper_test.dir/test/diagnostic_status_wrapper_test.cpp.o[0m
+[61.468s] [ 83%] [32m[1mLinking CXX executable diagnostic_status_wrapper_test[0m
+[61.871s] [ 83%] Built target diagnostic_status_wrapper_test
+[61.893s] [35m[1mScanning dependencies of target diagnostic_updater_test[0m
+[61.974s] [ 91%] [32mBuilding CXX object CMakeFiles/diagnostic_updater_test.dir/test/diagnostic_updater_test.cpp.o[0m
+[71.148s] [100%] [32m[1mLinking CXX executable diagnostic_updater_test[0m
+[71.711s] [100%] Built target diagnostic_updater_test
+[71.754s] Invoked command in '/home/breath/f1tenth_ws/build/diagnostic_updater' returned '0': /usr/bin/cmake --build /home/breath/f1tenth_ws/build/diagnostic_updater -- -j8 -l8
+[71.841s] Invoking command in '/home/breath/f1tenth_ws/build/diagnostic_updater': /usr/bin/cmake --install /home/breath/f1tenth_ws/build/diagnostic_updater
+[71.892s] -- Install configuration: ""
+[71.893s] -- Installing: /home/breath/f1tenth_ws/install/diagnostic_updater/share/diagnostic_updater/environment/pythonpath.sh
+[71.896s] -- Installing: /home/breath/f1tenth_ws/install/diagnostic_updater/share/diagnostic_updater/environment/pythonpath.dsv
+[71.897s] -- Installing: /home/breath/f1tenth_ws/install/diagnostic_updater/lib/python3.8/site-packages/diagnostic_updater
+[71.897s] -- Installing: /home/breath/f1tenth_ws/install/diagnostic_updater/lib/python3.8/site-packages/diagnostic_updater/_diagnostic_updater.py
+[71.897s] -- Installing: /home/breath/f1tenth_ws/install/diagnostic_updater/lib/python3.8/site-packages/diagnostic_updater/_update_functions.py
+[71.897s] -- Installing: /home/breath/f1tenth_ws/install/diagnostic_updater/lib/python3.8/site-packages/diagnostic_updater/example.py
+[71.898s] -- Installing: /home/breath/f1tenth_ws/install/diagnostic_updater/lib/python3.8/site-packages/diagnostic_updater/__init__.py
+[71.898s] -- Installing: /home/breath/f1tenth_ws/install/diagnostic_updater/lib/python3.8/site-packages/diagnostic_updater/_publisher.py
+[71.899s] -- Installing: /home/breath/f1tenth_ws/install/diagnostic_updater/lib/python3.8/site-packages/diagnostic_updater/_diagnostic_status_wrapper.py
+[71.950s] Listing '/home/breath/f1tenth_ws/install/diagnostic_updater/lib/python3.8/site-packages/diagnostic_updater'...
+[71.951s] Compiling '/home/breath/f1tenth_ws/install/diagnostic_updater/lib/python3.8/site-packages/diagnostic_updater/__init__.py'...
+[71.951s] Compiling '/home/breath/f1tenth_ws/install/diagnostic_updater/lib/python3.8/site-packages/diagnostic_updater/_diagnostic_status_wrapper.py'...
+[71.952s] Compiling '/home/breath/f1tenth_ws/install/diagnostic_updater/lib/python3.8/site-packages/diagnostic_updater/_diagnostic_updater.py'...
+[71.952s] Compiling '/home/breath/f1tenth_ws/install/diagnostic_updater/lib/python3.8/site-packages/diagnostic_updater/_publisher.py'...
+[71.952s] Compiling '/home/breath/f1tenth_ws/install/diagnostic_updater/lib/python3.8/site-packages/diagnostic_updater/_update_functions.py'...
+[71.952s] Compiling '/home/breath/f1tenth_ws/install/diagnostic_updater/lib/python3.8/site-packages/diagnostic_updater/example.py'...
+[71.964s] -- Installing: /home/breath/f1tenth_ws/install/diagnostic_updater/lib/diagnostic_updater/example.py
+[71.965s] -- Installing: /home/breath/f1tenth_ws/install/diagnostic_updater/lib/diagnostic_updater/example
+[71.970s] -- Set runtime path of "/home/breath/f1tenth_ws/install/diagnostic_updater/lib/diagnostic_updater/example" to ""
+[71.970s] -- Installing: /home/breath/f1tenth_ws/install/diagnostic_updater/include
+[71.971s] -- Installing: /home/breath/f1tenth_ws/install/diagnostic_updater/include/diagnostic_updater
+[71.971s] -- Installing: /home/breath/f1tenth_ws/install/diagnostic_updater/include/diagnostic_updater/diagnostic_updater.hpp
+[71.971s] -- Installing: /home/breath/f1tenth_ws/install/diagnostic_updater/include/diagnostic_updater/diagnostic_status_wrapper.hpp
+[71.971s] -- Installing: /home/breath/f1tenth_ws/install/diagnostic_updater/include/diagnostic_updater/publisher.hpp
+[71.971s] -- Installing: /home/breath/f1tenth_ws/install/diagnostic_updater/include/diagnostic_updater/update_functions.hpp
+[71.971s] -- Installing: /home/breath/f1tenth_ws/install/diagnostic_updater/share/diagnostic_updater/environment/library_path.sh
+[71.971s] -- Installing: /home/breath/f1tenth_ws/install/diagnostic_updater/share/diagnostic_updater/environment/library_path.dsv
+[71.972s] -- Installing: /home/breath/f1tenth_ws/install/diagnostic_updater/share/ament_index/resource_index/package_run_dependencies/diagnostic_updater
+[71.973s] -- Installing: /home/breath/f1tenth_ws/install/diagnostic_updater/share/ament_index/resource_index/parent_prefix_path/diagnostic_updater
+[71.973s] -- Installing: /home/breath/f1tenth_ws/install/diagnostic_updater/share/diagnostic_updater/environment/ament_prefix_path.sh
+[71.973s] -- Installing: /home/breath/f1tenth_ws/install/diagnostic_updater/share/diagnostic_updater/environment/ament_prefix_path.dsv
+[71.973s] -- Installing: /home/breath/f1tenth_ws/install/diagnostic_updater/share/diagnostic_updater/environment/path.sh
+[71.973s] -- Installing: /home/breath/f1tenth_ws/install/diagnostic_updater/share/diagnostic_updater/environment/path.dsv
+[71.974s] -- Installing: /home/breath/f1tenth_ws/install/diagnostic_updater/share/diagnostic_updater/local_setup.bash
+[71.974s] -- Installing: /home/breath/f1tenth_ws/install/diagnostic_updater/share/diagnostic_updater/local_setup.sh
+[71.974s] -- Installing: /home/breath/f1tenth_ws/install/diagnostic_updater/share/diagnostic_updater/local_setup.zsh
+[71.975s] -- Installing: /home/breath/f1tenth_ws/install/diagnostic_updater/share/diagnostic_updater/local_setup.dsv
+[71.975s] -- Installing: /home/breath/f1tenth_ws/install/diagnostic_updater/share/diagnostic_updater/package.dsv
+[71.975s] -- Installing: /home/breath/f1tenth_ws/install/diagnostic_updater/share/ament_index/resource_index/packages/diagnostic_updater
+[71.976s] -- Installing: /home/breath/f1tenth_ws/install/diagnostic_updater/share/diagnostic_updater/cmake/diagnostic_updaterTargetsExport.cmake
+[71.976s] -- Installing: /home/breath/f1tenth_ws/install/diagnostic_updater/share/diagnostic_updater/cmake/ament_cmake_export_targets-extras.cmake
+[71.976s] -- Installing: /home/breath/f1tenth_ws/install/diagnostic_updater/share/diagnostic_updater/cmake/ament_cmake_export_include_directories-extras.cmake
+[71.976s] -- Installing: /home/breath/f1tenth_ws/install/diagnostic_updater/share/diagnostic_updater/cmake/ament_cmake_export_dependencies-extras.cmake
+[71.977s] -- Installing: /home/breath/f1tenth_ws/install/diagnostic_updater/share/diagnostic_updater/cmake/diagnostic_updaterConfig.cmake
+[71.977s] -- Installing: /home/breath/f1tenth_ws/install/diagnostic_updater/share/diagnostic_updater/cmake/diagnostic_updaterConfig-version.cmake
+[71.977s] -- Installing: /home/breath/f1tenth_ws/install/diagnostic_updater/share/diagnostic_updater/package.xml
+[71.989s] Invoked command in '/home/breath/f1tenth_ws/build/diagnostic_updater' returned '0': /usr/bin/cmake --install /home/breath/f1tenth_ws/build/diagnostic_updater

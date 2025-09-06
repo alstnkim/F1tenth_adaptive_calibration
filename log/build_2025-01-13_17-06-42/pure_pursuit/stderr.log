@@ -1,0 +1,29 @@
+In file included from [01m[K/home/breath/f1tenth_ws/src/pure_pursuit/src/pure_pursuit.cpp:1[m[K:
+[01m[K/home/breath/f1tenth_ws/src/pure_pursuit/include/pure_pursuit.hpp:94:38:[m[K [01;31m[Kerror: [m[K‘[01m[KBool[m[K’ is not a member of ‘[01m[Kstd_msgs::msg[m[K’
+   94 |     rclcpp::Publisher<std_msgs::msg::[01;31m[KBool[m[K>::SharedPtr pp_state_publisher_;
+      |                                      [01;31m[K^~~~[m[K
+[01m[K/home/breath/f1tenth_ws/src/pure_pursuit/include/pure_pursuit.hpp:94:38:[m[K [01;31m[Kerror: [m[K‘[01m[KBool[m[K’ is not a member of ‘[01m[Kstd_msgs::msg[m[K’
+[01m[K/home/breath/f1tenth_ws/src/pure_pursuit/include/pure_pursuit.hpp:94:42:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   94 |     rclcpp::Publisher<std_msgs::msg::Bool[01;31m[K>[m[K::SharedPtr pp_state_publisher_;
+      |                                          [01;31m[K^[m[K
+[01m[K/home/breath/f1tenth_ws/src/pure_pursuit/include/pure_pursuit.hpp:94:45:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+   94 |  rclcpp::Publisher<std_msgs::msg::Bool>::[01;31m[KSharedPtr[m[K pp_state_publisher_;
+      |                                          [01;31m[K^~~~~~~~~[m[K
+      |                                                   [32m[K;[m[K
+[01m[K/home/breath/f1tenth_ws/src/pure_pursuit/include/pure_pursuit.hpp:94:55:[m[K [01;31m[Kerror: [m[K‘[01m[Kpp_state_publisher_[m[K’ does not name a type
+   94 | ublisher<std_msgs::msg::Bool>::SharedPtr [01;31m[Kpp_state_publisher_[m[K;
+      |                                          [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+
+[01m[K/home/breath/f1tenth_ws/src/pure_pursuit/src/pure_pursuit.cpp:[m[K In constructor ‘[01m[KPurePursuit::PurePursuit()[m[K’:
+[01m[K/home/breath/f1tenth_ws/src/pure_pursuit/src/pure_pursuit.cpp:31:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kpp_state_publisher_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcreate_publisher[m[K’?
+   31 |     [01;31m[Kpp_state_publisher_[m[K = this->create_publisher<std_msgs::msg::Bool>("/pure_pursuit/state", 10);
+      |     [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+      |     [32m[Kcreate_publisher[m[K
+[01m[K/home/breath/f1tenth_ws/src/pure_pursuit/src/pure_pursuit.cpp:[m[K In member function ‘[01m[Kvoid PurePursuit::odom_callback(nav_msgs::msg::Odometry_<std::allocator<void> >::ConstSharedPtr)[m[K’:
+[01m[K/home/breath/f1tenth_ws/src/pure_pursuit/src/pure_pursuit.cpp:329:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kpp_state_publisher_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcreate_publisher[m[K’?
+  329 |     [01;31m[Kpp_state_publisher_[m[K->publish(bool_msg);
+      |     [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+      |     [32m[Kcreate_publisher[m[K
+make[2]: *** [CMakeFiles/pure_pursuit.dir/build.make:63: CMakeFiles/pure_pursuit.dir/src/pure_pursuit.cpp.o] Error 1
+make[1]: *** [CMakeFiles/Makefile2:107: CMakeFiles/pure_pursuit.dir/all] Error 2
+make: *** [Makefile:141: all] Error 2

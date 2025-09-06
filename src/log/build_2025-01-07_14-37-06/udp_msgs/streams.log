@@ -1,0 +1,291 @@
+[0.127s] Invoking command in '/home/breath/f1tenth_ws/src/build/udp_msgs': CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/wiimote:/home/breath/f1tenth_ws/install/wiimote_msgs:/home/breath/f1tenth_ws/install/waypoint_generator:/home/breath/f1tenth_ws/install/vesc:/home/breath/f1tenth_ws/install/vesc_driver:/home/breath/f1tenth_ws/install/vesc_ackermann:/home/breath/f1tenth_ws/install/vesc_msgs:/home/breath/f1tenth_ws/install/urg_node:/home/breath/f1tenth_ws/install/urg_node_msgs:/home/breath/f1tenth_ws/install/urg_c:/home/breath/f1tenth_ws/install/udp_driver:/home/breath/f1tenth_ws/install/serial_driver:/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop:/home/breath/f1tenth_ws/install/adaptive_calibration:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/spacenav:/home/breath/f1tenth_ws/install/joy:/home/breath/f1tenth_ws/install/sdl2_vendor:/home/breath/f1tenth_ws/install/rosbridge_test_msgs:/home/breath/f1tenth_ws/install/rosbridge_suite:/home/breath/f1tenth_ws/install/rosbridge_server:/home/breath/f1tenth_ws/install/rosbridge_msgs:/home/breath/f1tenth_ws/install/rosapi:/home/breath/f1tenth_ws/install/rosbridge_library:/home/breath/f1tenth_ws/install/rosapi_msgs:/home/breath/f1tenth_ws/install/range_lib:/home/breath/f1tenth_ws/install/pure_pursuit:/home/breath/f1tenth_ws/install/opponent_predictor:/home/breath/f1tenth_ws/install/laser_proc:/home/breath/f1tenth_ws/install/lane_follow:/home/breath/f1tenth_ws/install/joy_linux:/home/breath/f1tenth_ws/install/icra_pure_pursuit:/home/breath/f1tenth_ws/install/dummy_car:/home/breath/f1tenth_ws/install/ackermann_mux:/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/control_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:/home/breath/f1tenth_ws/install/ackermann_msgs::/opt/ros/foxy:/opt/ros/foxy /usr/bin/cmake /home/breath/f1tenth_ws/src/f1tenth_system/msgs/udp_msgs -DCMAKE_INSTALL_PREFIX=/home/breath/f1tenth_ws/src/install/udp_msgs
+[0.309s] -- The C compiler identification is GNU 9.4.0
+[0.471s] -- The CXX compiler identification is GNU 9.4.0
+[0.485s] -- Check for working C compiler: /usr/bin/cc
+[0.658s] -- Check for working C compiler: /usr/bin/cc -- works
+[0.659s] -- Detecting C compiler ABI info
+[0.858s] -- Detecting C compiler ABI info - done
+[0.879s] -- Detecting C compile features
+[0.879s] -- Detecting C compile features - done
+[0.887s] -- Check for working CXX compiler: /usr/bin/c++
+[1.082s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[1.093s] -- Detecting CXX compiler ABI info
+[1.290s] -- Detecting CXX compiler ABI info - done
+[1.308s] -- Detecting CXX compile features
+[1.309s] -- Detecting CXX compile features - done
+[1.329s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[1.408s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[1.408s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.956s] -- Found std_msgs: 2.0.5 (/opt/ros/foxy/share/std_msgs/cmake)
+[2.061s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.092s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[2.344s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "1.1.1f")  
+[2.413s] -- Found FastRTPS: /opt/ros/foxy/include  
+[2.623s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.730s] -- Found rosidl_default_generators: 1.0.1 (/opt/ros/foxy/share/rosidl_default_generators/cmake)
+[2.824s] -- Found PythonInterp: /usr/bin/python3 (found version "3.8.10") 
+[3.221s] -- Found ament_cmake_ros: 0.9.2 (/opt/ros/foxy/share/ament_cmake_ros/cmake)
+[3.623s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.746s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.814s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3.5") 
+[3.822s] -- Found python_cmake_module: 0.8.1 (/opt/ros/foxy/share/python_cmake_module/cmake)
+[3.892s] -- Found PythonLibs: /usr/lib/aarch64-linux-gnu/libpython3.8.so (found suitable version "3.8.10", minimum required is "3.5") 
+[3.893s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[3.893s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.8
+[3.893s] -- Using PYTHON_LIBRARIES: /usr/lib/aarch64-linux-gnu/libpython3.8.so
+[3.949s] -- Found PythonExtra: .so  
+[4.123s] -- Found ament_lint_auto: 0.9.8 (/opt/ros/foxy/share/ament_lint_auto/cmake)
+[4.219s] -- Added test 'copyright' to check source files copyright and LICENSE
+[4.224s] -- Added test 'lint_cmake' to check CMake code style
+[4.227s] -- Added test 'xmllint' to check XML markup files
+[4.240s] -- Configuring done
+[4.327s] -- Generating done
+[4.332s] -- Build files have been written to: /home/breath/f1tenth_ws/src/build/udp_msgs
+[4.363s] Invoked command in '/home/breath/f1tenth_ws/src/build/udp_msgs' returned '0': CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/wiimote:/home/breath/f1tenth_ws/install/wiimote_msgs:/home/breath/f1tenth_ws/install/waypoint_generator:/home/breath/f1tenth_ws/install/vesc:/home/breath/f1tenth_ws/install/vesc_driver:/home/breath/f1tenth_ws/install/vesc_ackermann:/home/breath/f1tenth_ws/install/vesc_msgs:/home/breath/f1tenth_ws/install/urg_node:/home/breath/f1tenth_ws/install/urg_node_msgs:/home/breath/f1tenth_ws/install/urg_c:/home/breath/f1tenth_ws/install/udp_driver:/home/breath/f1tenth_ws/install/serial_driver:/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop:/home/breath/f1tenth_ws/install/adaptive_calibration:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/spacenav:/home/breath/f1tenth_ws/install/joy:/home/breath/f1tenth_ws/install/sdl2_vendor:/home/breath/f1tenth_ws/install/rosbridge_test_msgs:/home/breath/f1tenth_ws/install/rosbridge_suite:/home/breath/f1tenth_ws/install/rosbridge_server:/home/breath/f1tenth_ws/install/rosbridge_msgs:/home/breath/f1tenth_ws/install/rosapi:/home/breath/f1tenth_ws/install/rosbridge_library:/home/breath/f1tenth_ws/install/rosapi_msgs:/home/breath/f1tenth_ws/install/range_lib:/home/breath/f1tenth_ws/install/pure_pursuit:/home/breath/f1tenth_ws/install/opponent_predictor:/home/breath/f1tenth_ws/install/laser_proc:/home/breath/f1tenth_ws/install/lane_follow:/home/breath/f1tenth_ws/install/joy_linux:/home/breath/f1tenth_ws/install/icra_pure_pursuit:/home/breath/f1tenth_ws/install/dummy_car:/home/breath/f1tenth_ws/install/ackermann_mux:/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/control_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:/home/breath/f1tenth_ws/install/ackermann_msgs::/opt/ros/foxy:/opt/ros/foxy /usr/bin/cmake /home/breath/f1tenth_ws/src/f1tenth_system/msgs/udp_msgs -DCMAKE_INSTALL_PREFIX=/home/breath/f1tenth_ws/src/install/udp_msgs
+[4.371s] Invoking command in '/home/breath/f1tenth_ws/src/build/udp_msgs': CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/wiimote:/home/breath/f1tenth_ws/install/wiimote_msgs:/home/breath/f1tenth_ws/install/waypoint_generator:/home/breath/f1tenth_ws/install/vesc:/home/breath/f1tenth_ws/install/vesc_driver:/home/breath/f1tenth_ws/install/vesc_ackermann:/home/breath/f1tenth_ws/install/vesc_msgs:/home/breath/f1tenth_ws/install/urg_node:/home/breath/f1tenth_ws/install/urg_node_msgs:/home/breath/f1tenth_ws/install/urg_c:/home/breath/f1tenth_ws/install/udp_driver:/home/breath/f1tenth_ws/install/serial_driver:/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop:/home/breath/f1tenth_ws/install/adaptive_calibration:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/spacenav:/home/breath/f1tenth_ws/install/joy:/home/breath/f1tenth_ws/install/sdl2_vendor:/home/breath/f1tenth_ws/install/rosbridge_test_msgs:/home/breath/f1tenth_ws/install/rosbridge_suite:/home/breath/f1tenth_ws/install/rosbridge_server:/home/breath/f1tenth_ws/install/rosbridge_msgs:/home/breath/f1tenth_ws/install/rosapi:/home/breath/f1tenth_ws/install/rosbridge_library:/home/breath/f1tenth_ws/install/rosapi_msgs:/home/breath/f1tenth_ws/install/range_lib:/home/breath/f1tenth_ws/install/pure_pursuit:/home/breath/f1tenth_ws/install/opponent_predictor:/home/breath/f1tenth_ws/install/laser_proc:/home/breath/f1tenth_ws/install/lane_follow:/home/breath/f1tenth_ws/install/joy_linux:/home/breath/f1tenth_ws/install/icra_pure_pursuit:/home/breath/f1tenth_ws/install/dummy_car:/home/breath/f1tenth_ws/install/ackermann_mux:/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/control_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:/home/breath/f1tenth_ws/install/ackermann_msgs::/opt/ros/foxy:/opt/ros/foxy /usr/bin/cmake --build /home/breath/f1tenth_ws/src/build/udp_msgs -- -j8 -l8
+[4.502s] [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[4.515s] [35m[1mScanning dependencies of target udp_msgs__cpp[0m
+[4.547s] [  4%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[5.505s] [35m[1mScanning dependencies of target udp_msgs__rosidl_generator_c[0m
+[5.630s] [  6%] [32mBuilding C object CMakeFiles/udp_msgs__rosidl_generator_c.dir/rosidl_generator_c/udp_msgs/srv/detail/udp_send__functions.c.o[0m
+[5.641s] [  8%] [32mBuilding C object CMakeFiles/udp_msgs__rosidl_generator_c.dir/rosidl_generator_c/udp_msgs/msg/detail/udp_packet__functions.c.o[0m
+[5.658s] [ 10%] [32mBuilding C object CMakeFiles/udp_msgs__rosidl_generator_c.dir/rosidl_generator_c/udp_msgs/srv/detail/udp_socket__functions.c.o[0m
+[5.728s] [ 10%] Built target udp_msgs__cpp
+[5.798s] [ 12%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[5.840s] [ 14%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[5.878s] [ 17%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[5.958s] [ 19%] [32m[1mLinking C shared library libudp_msgs__rosidl_generator_c.so[0m
+[6.242s] [ 19%] Built target udp_msgs__rosidl_generator_c
+[6.331s] [ 21%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[6.368s] [ 23%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[7.042s] [35m[1mScanning dependencies of target udp_msgs__rosidl_typesupport_cpp[0m
+[7.215s] [ 25%] [32mBuilding CXX object CMakeFiles/udp_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/udp_msgs/msg/udp_packet__type_support.cpp.o[0m
+[7.222s] [ 27%] [32mBuilding CXX object CMakeFiles/udp_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/udp_msgs/srv/udp_send__type_support.cpp.o[0m
+[7.250s] [ 29%] [32mBuilding CXX object CMakeFiles/udp_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/udp_msgs/srv/udp_socket__type_support.cpp.o[0m
+[7.505s] [35m[1mScanning dependencies of target udp_msgs__rosidl_typesupport_introspection_cpp[0m
+[7.622s] [35m[1mScanning dependencies of target udp_msgs__rosidl_typesupport_fastrtps_cpp[0m
+[7.664s] [ 31%] [32mBuilding CXX object CMakeFiles/udp_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/udp_msgs/msg/detail/udp_packet__type_support.cpp.o[0m
+[7.708s] [ 34%] [32mBuilding CXX object CMakeFiles/udp_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/udp_msgs/srv/detail/udp_send__type_support.cpp.o[0m
+[7.804s] [ 36%] [32mBuilding CXX object CMakeFiles/udp_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/udp_msgs/msg/detail/dds_fastrtps/udp_packet__type_support.cpp.o[0m
+[7.983s] [35m[1mScanning dependencies of target udp_msgs__rosidl_typesupport_c[0m
+[8.178s] [ 38%] [32mBuilding CXX object CMakeFiles/udp_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/udp_msgs/msg/udp_packet__type_support.cpp.o[0m
+[8.441s] [ 40%] [32mBuilding CXX object CMakeFiles/udp_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/udp_msgs/srv/udp_send__type_support.cpp.o[0m
+[8.712s] [ 42%] [32mBuilding CXX object CMakeFiles/udp_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/udp_msgs/srv/udp_socket__type_support.cpp.o[0m
+[8.872s] [ 44%] [32mBuilding CXX object CMakeFiles/udp_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/udp_msgs/srv/detail/dds_fastrtps/udp_send__type_support.cpp.o[0m
+[9.004s] [35m[1mScanning dependencies of target udp_msgs__rosidl_typesupport_introspection_c[0m
+[9.012s] [ 46%] [32m[1mLinking CXX shared library libudp_msgs__rosidl_typesupport_c.so[0m
+[9.082s] [ 48%] [32mBuilding CXX object CMakeFiles/udp_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/udp_msgs/srv/detail/dds_fastrtps/udp_socket__type_support.cpp.o[0m
+[9.179s] [ 51%] [32mBuilding C object CMakeFiles/udp_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/udp_msgs/msg/detail/udp_packet__type_support.c.o[0m
+[9.440s] [ 53%] Built target udp_msgs__rosidl_typesupport_c
+[9.441s] [ 53%] [32m[1mLinking CXX shared library libudp_msgs__rosidl_typesupport_cpp.so[0m
+[9.517s] [ 55%] [32mBuilding C object CMakeFiles/udp_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/udp_msgs/srv/detail/udp_send__type_support.c.o[0m
+[9.541s] [ 57%] [32mBuilding CXX object CMakeFiles/udp_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/udp_msgs/srv/detail/udp_socket__type_support.cpp.o[0m
+[9.746s] [ 57%] Built target udp_msgs__rosidl_typesupport_cpp
+[9.772s] [ 59%] [32mBuilding C object CMakeFiles/udp_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/udp_msgs/srv/detail/udp_socket__type_support.c.o[0m
+[10.057s] [ 61%] [32m[1mLinking C shared library libudp_msgs__rosidl_typesupport_introspection_c.so[0m
+[10.324s] [ 61%] Built target udp_msgs__rosidl_typesupport_introspection_c
+[10.977s] [ 63%] [32m[1mLinking CXX shared library libudp_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[11.170s] [ 65%] [32m[1mLinking CXX shared library libudp_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[11.242s] [ 65%] Built target udp_msgs__rosidl_typesupport_introspection_cpp
+[11.587s] [ 65%] Built target udp_msgs__rosidl_typesupport_fastrtps_cpp
+[11.717s] [ 68%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[12.957s] [35m[1mScanning dependencies of target udp_msgs__rosidl_typesupport_fastrtps_c[0m
+[13.062s] [ 70%] [32mBuilding CXX object CMakeFiles/udp_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/udp_msgs/msg/detail/udp_packet__type_support_c.cpp.o[0m
+[13.090s] [ 72%] [32mBuilding CXX object CMakeFiles/udp_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/udp_msgs/srv/detail/udp_send__type_support_c.cpp.o[0m
+[13.130s] [ 74%] [32mBuilding CXX object CMakeFiles/udp_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/udp_msgs/srv/detail/udp_socket__type_support_c.cpp.o[0m
+[15.504s] [ 76%] [32m[1mLinking CXX shared library libudp_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[15.975s] [ 76%] Built target udp_msgs__rosidl_typesupport_fastrtps_c
+[16.053s] [35m[1mScanning dependencies of target udp_msgs[0m
+[16.150s] [ 76%] Built target udp_msgs
+[16.260s] [35m[1mScanning dependencies of target udp_msgs__py[0m
+[16.385s] [ 78%] [34m[1mGenerating Python code for ROS interfaces[0m
+[19.910s] [ 78%] Built target udp_msgs__py
+[20.042s] [35m[1mScanning dependencies of target udp_msgs__python[0m
+[20.246s] [ 80%] [32mBuilding C object CMakeFiles/udp_msgs__python.dir/rosidl_generator_py/udp_msgs/srv/_udp_send_s.c.o[0m
+[20.261s] [ 82%] [32mBuilding C object CMakeFiles/udp_msgs__python.dir/rosidl_generator_py/udp_msgs/srv/_udp_socket_s.c.o[0m
+[20.294s] [ 85%] [32mBuilding C object CMakeFiles/udp_msgs__python.dir/rosidl_generator_py/udp_msgs/msg/_udp_packet_s.c.o[0m
+[21.053s] [ 87%] [32m[1mLinking C shared library rosidl_generator_py/udp_msgs/libudp_msgs__python.so[0m
+[21.436s] [ 87%] Built target udp_msgs__python
+[21.634s] [35m[1mScanning dependencies of target udp_msgs__rosidl_typesupport_introspection_c__pyext[0m
+[21.642s] [35m[1mScanning dependencies of target udp_msgs__rosidl_typesupport_fastrtps_c__pyext[0m
+[21.660s] [35m[1mScanning dependencies of target udp_msgs__rosidl_typesupport_c__pyext[0m
+[21.854s] [ 89%] [32mBuilding C object CMakeFiles/udp_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/udp_msgs/_udp_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[21.902s] [ 91%] [32mBuilding C object CMakeFiles/udp_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/udp_msgs/_udp_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[21.932s] [ 93%] [32mBuilding C object CMakeFiles/udp_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/udp_msgs/_udp_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[22.745s] [ 95%] [32m[1mLinking C shared library rosidl_generator_py/udp_msgs/udp_msgs_s__rosidl_typesupport_c.cpython-38-aarch64-linux-gnu.so[0m
+[22.845s] [ 97%] [32m[1mLinking C shared library rosidl_generator_py/udp_msgs/udp_msgs_s__rosidl_typesupport_introspection_c.cpython-38-aarch64-linux-gnu.so[0m
+[22.868s] [100%] [32m[1mLinking CXX shared library rosidl_generator_py/udp_msgs/udp_msgs_s__rosidl_typesupport_fastrtps_c.cpython-38-aarch64-linux-gnu.so[0m
+[23.212s] [100%] Built target udp_msgs__rosidl_typesupport_c__pyext
+[23.309s] [100%] Built target udp_msgs__rosidl_typesupport_introspection_c__pyext
+[23.552s] [100%] Built target udp_msgs__rosidl_typesupport_fastrtps_c__pyext
+[23.757s] Invoked command in '/home/breath/f1tenth_ws/src/build/udp_msgs' returned '0': CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/wiimote:/home/breath/f1tenth_ws/install/wiimote_msgs:/home/breath/f1tenth_ws/install/waypoint_generator:/home/breath/f1tenth_ws/install/vesc:/home/breath/f1tenth_ws/install/vesc_driver:/home/breath/f1tenth_ws/install/vesc_ackermann:/home/breath/f1tenth_ws/install/vesc_msgs:/home/breath/f1tenth_ws/install/urg_node:/home/breath/f1tenth_ws/install/urg_node_msgs:/home/breath/f1tenth_ws/install/urg_c:/home/breath/f1tenth_ws/install/udp_driver:/home/breath/f1tenth_ws/install/serial_driver:/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop:/home/breath/f1tenth_ws/install/adaptive_calibration:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/spacenav:/home/breath/f1tenth_ws/install/joy:/home/breath/f1tenth_ws/install/sdl2_vendor:/home/breath/f1tenth_ws/install/rosbridge_test_msgs:/home/breath/f1tenth_ws/install/rosbridge_suite:/home/breath/f1tenth_ws/install/rosbridge_server:/home/breath/f1tenth_ws/install/rosbridge_msgs:/home/breath/f1tenth_ws/install/rosapi:/home/breath/f1tenth_ws/install/rosbridge_library:/home/breath/f1tenth_ws/install/rosapi_msgs:/home/breath/f1tenth_ws/install/range_lib:/home/breath/f1tenth_ws/install/pure_pursuit:/home/breath/f1tenth_ws/install/opponent_predictor:/home/breath/f1tenth_ws/install/laser_proc:/home/breath/f1tenth_ws/install/lane_follow:/home/breath/f1tenth_ws/install/joy_linux:/home/breath/f1tenth_ws/install/icra_pure_pursuit:/home/breath/f1tenth_ws/install/dummy_car:/home/breath/f1tenth_ws/install/ackermann_mux:/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/control_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:/home/breath/f1tenth_ws/install/ackermann_msgs::/opt/ros/foxy:/opt/ros/foxy /usr/bin/cmake --build /home/breath/f1tenth_ws/src/build/udp_msgs -- -j8 -l8
+[26.264s] Invoking command in '/home/breath/f1tenth_ws/src/build/udp_msgs': CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/wiimote:/home/breath/f1tenth_ws/install/wiimote_msgs:/home/breath/f1tenth_ws/install/waypoint_generator:/home/breath/f1tenth_ws/install/vesc:/home/breath/f1tenth_ws/install/vesc_driver:/home/breath/f1tenth_ws/install/vesc_ackermann:/home/breath/f1tenth_ws/install/vesc_msgs:/home/breath/f1tenth_ws/install/urg_node:/home/breath/f1tenth_ws/install/urg_node_msgs:/home/breath/f1tenth_ws/install/urg_c:/home/breath/f1tenth_ws/install/udp_driver:/home/breath/f1tenth_ws/install/serial_driver:/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop:/home/breath/f1tenth_ws/install/adaptive_calibration:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/spacenav:/home/breath/f1tenth_ws/install/joy:/home/breath/f1tenth_ws/install/sdl2_vendor:/home/breath/f1tenth_ws/install/rosbridge_test_msgs:/home/breath/f1tenth_ws/install/rosbridge_suite:/home/breath/f1tenth_ws/install/rosbridge_server:/home/breath/f1tenth_ws/install/rosbridge_msgs:/home/breath/f1tenth_ws/install/rosapi:/home/breath/f1tenth_ws/install/rosbridge_library:/home/breath/f1tenth_ws/install/rosapi_msgs:/home/breath/f1tenth_ws/install/range_lib:/home/breath/f1tenth_ws/install/pure_pursuit:/home/breath/f1tenth_ws/install/opponent_predictor:/home/breath/f1tenth_ws/install/laser_proc:/home/breath/f1tenth_ws/install/lane_follow:/home/breath/f1tenth_ws/install/joy_linux:/home/breath/f1tenth_ws/install/icra_pure_pursuit:/home/breath/f1tenth_ws/install/dummy_car:/home/breath/f1tenth_ws/install/ackermann_mux:/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/control_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:/home/breath/f1tenth_ws/install/ackermann_msgs::/opt/ros/foxy:/opt/ros/foxy /usr/bin/cmake --install /home/breath/f1tenth_ws/src/build/udp_msgs
+[40.597s] -- Install configuration: ""
+[40.597s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/ament_index/resource_index/rosidl_interfaces/udp_msgs
+[40.597s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs
+[40.597s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/msg
+[40.597s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/msg/rosidl_generator_c__visibility_control.h
+[40.597s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/msg/detail
+[40.597s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/msg/detail/udp_packet__functions.h
+[40.598s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/msg/detail/udp_packet__type_support.h
+[40.607s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/msg/detail/udp_packet__functions.c
+[40.616s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/msg/detail/udp_packet__struct.h
+[40.616s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/msg/udp_packet.h
+[40.616s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv
+[40.617s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv/detail
+[40.617s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv/detail/udp_send__type_support.h
+[40.617s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv/detail/udp_send__functions.h
+[40.617s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv/detail/udp_socket__functions.h
+[40.617s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv/detail/udp_socket__type_support.h
+[40.617s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv/detail/udp_socket__struct.h
+[40.618s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv/detail/udp_send__struct.h
+[40.618s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv/detail/udp_socket__functions.c
+[40.618s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv/detail/udp_send__functions.c
+[40.618s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv/udp_send.h
+[40.618s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv/udp_socket.h
+[40.618s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/environment/library_path.sh
+[40.618s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/environment/library_path.dsv
+[40.618s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/lib/libudp_msgs__rosidl_generator_c.so
+[40.619s] -- Set runtime path of "/home/breath/f1tenth_ws/src/install/udp_msgs/lib/libudp_msgs__rosidl_generator_c.so" to ""
+[40.619s] -- Up-to-date: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs
+[40.619s] -- Up-to-date: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/msg
+[40.620s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[40.620s] -- Up-to-date: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/msg/detail
+[40.620s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/msg/detail/udp_packet__rosidl_typesupport_fastrtps_c.h
+[40.620s] -- Up-to-date: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv
+[40.620s] -- Up-to-date: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv/detail
+[40.621s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv/detail/udp_send__rosidl_typesupport_fastrtps_c.h
+[40.621s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv/detail/udp_socket__rosidl_typesupport_fastrtps_c.h
+[40.621s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/lib/libudp_msgs__rosidl_typesupport_fastrtps_c.so
+[40.621s] -- Set runtime path of "/home/breath/f1tenth_ws/src/install/udp_msgs/lib/libudp_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[40.621s] -- Up-to-date: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs
+[40.621s] -- Up-to-date: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/msg
+[40.621s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[40.622s] -- Up-to-date: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/msg/detail
+[40.622s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/msg/detail/udp_packet__rosidl_typesupport_fastrtps_cpp.hpp
+[40.622s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/msg/detail/dds_fastrtps
+[40.622s] -- Up-to-date: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv
+[40.622s] -- Up-to-date: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv/detail
+[40.622s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv/detail/udp_socket__rosidl_typesupport_fastrtps_cpp.hpp
+[40.622s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv/detail/udp_send__rosidl_typesupport_fastrtps_cpp.hpp
+[40.622s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv/detail/dds_fastrtps
+[40.623s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/lib/libudp_msgs__rosidl_typesupport_fastrtps_cpp.so
+[40.623s] -- Set runtime path of "/home/breath/f1tenth_ws/src/install/udp_msgs/lib/libudp_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[40.623s] -- Up-to-date: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs
+[40.623s] -- Up-to-date: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/msg
+[40.623s] -- Up-to-date: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/msg/detail
+[40.623s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/msg/detail/udp_packet__type_support.c
+[40.623s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/msg/detail/udp_packet__rosidl_typesupport_introspection_c.h
+[40.624s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[40.624s] -- Up-to-date: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv
+[40.624s] -- Up-to-date: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv/detail
+[40.624s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv/detail/udp_send__rosidl_typesupport_introspection_c.h
+[40.624s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv/detail/udp_send__type_support.c
+[40.624s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv/detail/udp_socket__type_support.c
+[40.624s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv/detail/udp_socket__rosidl_typesupport_introspection_c.h
+[40.624s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/lib/libudp_msgs__rosidl_typesupport_introspection_c.so
+[40.624s] -- Set runtime path of "/home/breath/f1tenth_ws/src/install/udp_msgs/lib/libudp_msgs__rosidl_typesupport_introspection_c.so" to ""
+[40.625s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/lib/libudp_msgs__rosidl_typesupport_c.so
+[40.625s] -- Set runtime path of "/home/breath/f1tenth_ws/src/install/udp_msgs/lib/libudp_msgs__rosidl_typesupport_c.so" to ""
+[40.625s] -- Up-to-date: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs
+[40.625s] -- Up-to-date: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/msg
+[40.625s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/msg/udp_packet.hpp
+[40.625s] -- Up-to-date: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/msg/detail
+[40.625s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/msg/detail/udp_packet__builder.hpp
+[40.625s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/msg/detail/udp_packet__struct.hpp
+[40.626s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/msg/detail/udp_packet__traits.hpp
+[40.626s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/msg/detail/udp_packet__type_support.hpp
+[40.626s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[40.626s] -- Up-to-date: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv
+[40.626s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv/udp_send.hpp
+[40.626s] -- Up-to-date: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv/detail
+[40.626s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv/detail/udp_send__traits.hpp
+[40.626s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv/detail/udp_send__struct.hpp
+[40.626s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv/detail/udp_send__type_support.hpp
+[40.627s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv/detail/udp_send__builder.hpp
+[40.627s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv/detail/udp_socket__traits.hpp
+[40.627s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv/detail/udp_socket__struct.hpp
+[40.627s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv/detail/udp_socket__type_support.hpp
+[40.627s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv/detail/udp_socket__builder.hpp
+[40.627s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv/udp_socket.hpp
+[40.627s] -- Up-to-date: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs
+[40.627s] -- Up-to-date: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/msg
+[40.628s] -- Up-to-date: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/msg/detail
+[40.628s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/msg/detail/udp_packet__rosidl_typesupport_introspection_cpp.hpp
+[40.628s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/msg/detail/udp_packet__type_support.cpp
+[40.628s] -- Up-to-date: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv
+[40.628s] -- Up-to-date: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv/detail
+[40.628s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv/detail/udp_socket__rosidl_typesupport_introspection_cpp.hpp
+[40.628s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv/detail/udp_send__rosidl_typesupport_introspection_cpp.hpp
+[40.628s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv/detail/udp_socket__type_support.cpp
+[40.628s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/include/udp_msgs/srv/detail/udp_send__type_support.cpp
+[40.629s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/lib/libudp_msgs__rosidl_typesupport_introspection_cpp.so
+[40.629s] -- Set runtime path of "/home/breath/f1tenth_ws/src/install/udp_msgs/lib/libudp_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[40.629s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/lib/libudp_msgs__rosidl_typesupport_cpp.so
+[40.629s] -- Set runtime path of "/home/breath/f1tenth_ws/src/install/udp_msgs/lib/libudp_msgs__rosidl_typesupport_cpp.so" to ""
+[40.629s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/environment/pythonpath.sh
+[40.629s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/environment/pythonpath.dsv
+[40.629s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/lib/python3.8/site-packages/udp_msgs/__init__.py
+[40.629s] Compiling '/home/breath/f1tenth_ws/src/install/udp_msgs/lib/python3.8/site-packages/udp_msgs/__init__.py'...
+[40.630s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/lib/python3.8/site-packages/udp_msgs/msg
+[40.630s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/lib/python3.8/site-packages/udp_msgs/msg/__init__.py
+[40.630s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/lib/python3.8/site-packages/udp_msgs/msg/_udp_packet_s.c
+[40.630s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/lib/python3.8/site-packages/udp_msgs/msg/_udp_packet.py
+[40.630s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/lib/python3.8/site-packages/udp_msgs/srv
+[40.630s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/lib/python3.8/site-packages/udp_msgs/srv/__init__.py
+[40.630s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/lib/python3.8/site-packages/udp_msgs/srv/_udp_send.py
+[40.630s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/lib/python3.8/site-packages/udp_msgs/srv/_udp_send_s.c
+[40.630s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/lib/python3.8/site-packages/udp_msgs/srv/_udp_socket_s.c
+[40.631s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/lib/python3.8/site-packages/udp_msgs/srv/_udp_socket.py
+[40.631s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/lib/python3.8/site-packages/udp_msgs/udp_msgs_s__rosidl_typesupport_fastrtps_c.cpython-38-aarch64-linux-gnu.so
+[40.631s] -- Set runtime path of "/home/breath/f1tenth_ws/src/install/udp_msgs/lib/python3.8/site-packages/udp_msgs/udp_msgs_s__rosidl_typesupport_fastrtps_c.cpython-38-aarch64-linux-gnu.so" to ""
+[40.669s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/lib/python3.8/site-packages/udp_msgs/udp_msgs_s__rosidl_typesupport_introspection_c.cpython-38-aarch64-linux-gnu.so
+[40.669s] -- Set runtime path of "/home/breath/f1tenth_ws/src/install/udp_msgs/lib/python3.8/site-packages/udp_msgs/udp_msgs_s__rosidl_typesupport_introspection_c.cpython-38-aarch64-linux-gnu.so" to ""
+[40.670s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/lib/python3.8/site-packages/udp_msgs/udp_msgs_s__rosidl_typesupport_c.cpython-38-aarch64-linux-gnu.so
+[40.670s] -- Set runtime path of "/home/breath/f1tenth_ws/src/install/udp_msgs/lib/python3.8/site-packages/udp_msgs/udp_msgs_s__rosidl_typesupport_c.cpython-38-aarch64-linux-gnu.so" to ""
+[40.670s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/lib/libudp_msgs__python.so
+[40.670s] -- Set runtime path of "/home/breath/f1tenth_ws/src/install/udp_msgs/lib/libudp_msgs__python.so" to ""
+[40.670s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/msg/UdpPacket.idl
+[40.670s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/srv/UdpSend.idl
+[40.670s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/srv/UdpSocket.idl
+[40.671s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/msg/UdpPacket.msg
+[40.671s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/srv/UdpSend.srv
+[40.671s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/srv/UdpSend_Request.msg
+[40.671s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/srv/UdpSend_Response.msg
+[40.671s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/srv/UdpSocket.srv
+[40.671s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/srv/UdpSocket_Request.msg
+[40.671s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/srv/UdpSocket_Response.msg
+[40.672s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/ament_index/resource_index/package_run_dependencies/udp_msgs
+[40.672s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/ament_index/resource_index/parent_prefix_path/udp_msgs
+[40.672s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/environment/ament_prefix_path.sh
+[40.672s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/environment/ament_prefix_path.dsv
+[40.672s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/environment/path.sh
+[40.672s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/environment/path.dsv
+[40.672s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/local_setup.bash
+[40.672s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/local_setup.sh
+[40.672s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/local_setup.zsh
+[40.673s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/local_setup.dsv
+[40.673s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/package.dsv
+[40.673s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/ament_index/resource_index/packages/udp_msgs
+[40.673s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/cmake/udp_msgs__rosidl_generator_cExport.cmake
+[40.673s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/cmake/udp_msgs__rosidl_generator_cExport-noconfig.cmake
+[40.673s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/cmake/udp_msgs__rosidl_typesupport_introspection_cExport.cmake
+[40.673s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/cmake/udp_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[40.673s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/cmake/udp_msgs__rosidl_typesupport_cExport.cmake
+[40.674s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/cmake/udp_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[40.674s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/cmake/udp_msgs__rosidl_generator_cppExport.cmake
+[40.674s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/cmake/udp_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[40.674s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/cmake/udp_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[40.674s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/cmake/udp_msgs__rosidl_typesupport_cppExport.cmake
+[40.674s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/cmake/udp_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[40.674s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/cmake/rosidl_cmake-extras.cmake
+[40.674s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[40.674s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[40.675s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[40.675s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[40.675s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[40.675s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[40.675s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/cmake/udp_msgsConfig.cmake
+[40.675s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/cmake/udp_msgsConfig-version.cmake
+[40.675s] -- Installing: /home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/package.xml
+[40.716s] Invoked command in '/home/breath/f1tenth_ws/src/build/udp_msgs' returned '0': CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/wiimote:/home/breath/f1tenth_ws/install/wiimote_msgs:/home/breath/f1tenth_ws/install/waypoint_generator:/home/breath/f1tenth_ws/install/vesc:/home/breath/f1tenth_ws/install/vesc_driver:/home/breath/f1tenth_ws/install/vesc_ackermann:/home/breath/f1tenth_ws/install/vesc_msgs:/home/breath/f1tenth_ws/install/urg_node:/home/breath/f1tenth_ws/install/urg_node_msgs:/home/breath/f1tenth_ws/install/urg_c:/home/breath/f1tenth_ws/install/udp_driver:/home/breath/f1tenth_ws/install/serial_driver:/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop:/home/breath/f1tenth_ws/install/adaptive_calibration:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/spacenav:/home/breath/f1tenth_ws/install/joy:/home/breath/f1tenth_ws/install/sdl2_vendor:/home/breath/f1tenth_ws/install/rosbridge_test_msgs:/home/breath/f1tenth_ws/install/rosbridge_suite:/home/breath/f1tenth_ws/install/rosbridge_server:/home/breath/f1tenth_ws/install/rosbridge_msgs:/home/breath/f1tenth_ws/install/rosapi:/home/breath/f1tenth_ws/install/rosbridge_library:/home/breath/f1tenth_ws/install/rosapi_msgs:/home/breath/f1tenth_ws/install/range_lib:/home/breath/f1tenth_ws/install/pure_pursuit:/home/breath/f1tenth_ws/install/opponent_predictor:/home/breath/f1tenth_ws/install/laser_proc:/home/breath/f1tenth_ws/install/lane_follow:/home/breath/f1tenth_ws/install/joy_linux:/home/breath/f1tenth_ws/install/icra_pure_pursuit:/home/breath/f1tenth_ws/install/dummy_car:/home/breath/f1tenth_ws/install/ackermann_mux:/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/control_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:/home/breath/f1tenth_ws/install/ackermann_msgs::/opt/ros/foxy:/opt/ros/foxy /usr/bin/cmake --install /home/breath/f1tenth_ws/src/build/udp_msgs

@@ -1,0 +1,189 @@
+[0.000000] (-) TimerEvent: {}
+[0.000609] (-) JobUnselected: {'identifier': 'ackermann_msgs'}
+[0.000801] (-) JobUnselected: {'identifier': 'ackermann_mux'}
+[0.001153] (-) JobUnselected: {'identifier': 'adaptive_calibration'}
+[0.001412] (-) JobUnselected: {'identifier': 'asio_cmake_module'}
+[0.001635] (-) JobUnselected: {'identifier': 'control_msgs'}
+[0.001727] (-) JobUnselected: {'identifier': 'diagnostic_updater'}
+[0.001885] (-) JobUnselected: {'identifier': 'dummy_car'}
+[0.001955] (-) JobUnselected: {'identifier': 'f1tenth_stack'}
+[0.002021] (-) JobUnselected: {'identifier': 'icra_pure_pursuit'}
+[0.002076] (-) JobUnselected: {'identifier': 'io_context'}
+[0.002422] (-) JobUnselected: {'identifier': 'joy'}
+[0.002486] (-) JobUnselected: {'identifier': 'joy_linux'}
+[0.002593] (-) JobUnselected: {'identifier': 'joy_teleop'}
+[0.002652] (-) JobUnselected: {'identifier': 'key_teleop'}
+[0.002696] (-) JobUnselected: {'identifier': 'lane_follow'}
+[0.002735] (-) JobUnselected: {'identifier': 'laser_proc'}
+[0.002775] (-) JobUnselected: {'identifier': 'mouse_teleop'}
+[0.002969] (-) JobUnselected: {'identifier': 'opponent_predictor'}
+[0.003030] (-) JobUnselected: {'identifier': 'particle_filter'}
+[0.003141] (-) JobUnselected: {'identifier': 'range_lib'}
+[0.003199] (-) JobUnselected: {'identifier': 'rosapi'}
+[0.003241] (-) JobUnselected: {'identifier': 'rosapi_msgs'}
+[0.003281] (-) JobUnselected: {'identifier': 'rosbridge_library'}
+[0.003320] (-) JobUnselected: {'identifier': 'rosbridge_msgs'}
+[0.003563] (-) JobUnselected: {'identifier': 'rosbridge_server'}
+[0.003636] (-) JobUnselected: {'identifier': 'rosbridge_suite'}
+[0.003699] (-) JobUnselected: {'identifier': 'rosbridge_test_msgs'}
+[0.003757] (-) JobUnselected: {'identifier': 'sdl2_vendor'}
+[0.003815] (-) JobUnselected: {'identifier': 'serial_driver'}
+[0.003871] (-) JobUnselected: {'identifier': 'spacenav'}
+[0.003927] (-) JobUnselected: {'identifier': 'stanley_avoidance'}
+[0.003984] (-) JobUnselected: {'identifier': 'teleop_tools'}
+[0.004041] (-) JobUnselected: {'identifier': 'teleop_tools_msgs'}
+[0.004097] (-) JobUnselected: {'identifier': 'test_interface_files'}
+[0.004152] (-) JobUnselected: {'identifier': 'test_msgs'}
+[0.004208] (-) JobUnselected: {'identifier': 'udp_driver'}
+[0.004277] (-) JobUnselected: {'identifier': 'udp_msgs'}
+[0.004334] (-) JobUnselected: {'identifier': 'urg_c'}
+[0.004389] (-) JobUnselected: {'identifier': 'urg_node'}
+[0.004444] (-) JobUnselected: {'identifier': 'urg_node_msgs'}
+[0.004499] (-) JobUnselected: {'identifier': 'vesc'}
+[0.004554] (-) JobUnselected: {'identifier': 'vesc_ackermann'}
+[0.004608] (-) JobUnselected: {'identifier': 'vesc_driver'}
+[0.004663] (-) JobUnselected: {'identifier': 'vesc_msgs'}
+[0.004719] (-) JobUnselected: {'identifier': 'waypoint_generator'}
+[0.004775] (-) JobUnselected: {'identifier': 'wiimote'}
+[0.004831] (-) JobUnselected: {'identifier': 'wiimote_msgs'}
+[0.004893] (pure_pursuit) JobQueued: {'identifier': 'pure_pursuit', 'dependencies': OrderedDict([('ackermann_msgs', '/home/breath/f1tenth_ws/install/ackermann_msgs')])}
+[0.004970] (pure_pursuit) JobStarted: {'identifier': 'pure_pursuit'}
+[0.038644] (pure_pursuit) JobProgress: {'identifier': 'pure_pursuit', 'progress': 'cmake'}
+[0.040449] (pure_pursuit) JobProgress: {'identifier': 'pure_pursuit', 'progress': 'build'}
+[0.042237] (pure_pursuit) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/breath/f1tenth_ws/build/pure_pursuit', '--', '-j8', '-l8'], 'cwd': '/home/breath/f1tenth_ws/build/pure_pursuit', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'breath'), ('LC_TIME', 'ko_KR.UTF-8'), ('SSH_AGENT_PID', '2697'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/breath/f1tenth_ws/install/ackermann_msgs/lib:/home/breath/f1tenth_ws/install/wiimote/lib:/home/breath/f1tenth_ws/install/wiimote_msgs/lib:/home/breath/f1tenth_ws/install/vesc_driver/lib:/home/breath/f1tenth_ws/install/vesc_ackermann/lib:/home/breath/f1tenth_ws/install/vesc_msgs/lib:/home/breath/f1tenth_ws/install/urg_node/lib:/home/breath/f1tenth_ws/install/urg_node_msgs/lib:/home/breath/f1tenth_ws/install/urg_c/lib:/home/breath/f1tenth_ws/install/udp_driver/lib:/home/breath/f1tenth_ws/install/serial_driver/lib:/home/breath/f1tenth_ws/install/io_context/lib:/home/breath/f1tenth_ws/install/udp_msgs/lib:/home/breath/f1tenth_ws/install/test_msgs/lib:/home/breath/f1tenth_ws/install/teleop_tools_msgs/lib:/home/breath/f1tenth_ws/install/spacenav/lib:/home/breath/f1tenth_ws/install/joy/lib:/home/breath/f1tenth_ws/install/rosbridge_test_msgs/lib:/home/breath/f1tenth_ws/install/rosbridge_msgs/lib:/home/breath/f1tenth_ws/install/rosapi_msgs/lib:/home/breath/f1tenth_ws/install/laser_proc/lib:/home/breath/f1tenth_ws/install/diagnostic_updater/lib:/home/breath/f1tenth_ws/install/control_msgs/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib:/usr/local/cuda-11.4/lib64'), ('HOME', '/home/breath'), ('OLDPWD', '/home/breath'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/terminator.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'ko_KR.UTF-8'), ('MANAGERPID', '1941'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator21a9d5db22c73a993ff0b42f64b396873'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '4613'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/breath/f1tenth_ws/install'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'breath'), ('JOURNAL_STREAM', '8:62608'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'breath'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/breath/f1tenth_ws/install/urg_c/bin:/home/breath/f1tenth_ws/install/range_lib/bin:/opt/ros/foxy/bin:/usr/local/cuda-11.4/bin:/home/breath/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/breath-desktop:@/tmp/.ICE-unix/2751,unix/breath-desktop:/tmp/.ICE-unix/2751'), ('INVOCATION_ID', '9d6cb663b5774cc2a98c511952620e7c'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'ko_KR.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'ko_KR.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/breath/f1tenth_ws/install/wiimote:/home/breath/f1tenth_ws/install/wiimote_msgs:/home/breath/f1tenth_ws/install/waypoint_generator:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/vesc:/home/breath/f1tenth_ws/install/vesc_driver:/home/breath/f1tenth_ws/install/vesc_ackermann:/home/breath/f1tenth_ws/install/vesc_msgs:/home/breath/f1tenth_ws/install/urg_node:/home/breath/f1tenth_ws/install/urg_node_msgs:/home/breath/f1tenth_ws/install/urg_c:/home/breath/f1tenth_ws/install/udp_driver:/home/breath/f1tenth_ws/install/serial_driver:/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/spacenav:/home/breath/f1tenth_ws/install/joy:/home/breath/f1tenth_ws/install/sdl2_vendor:/home/breath/f1tenth_ws/install/rosbridge_test_msgs:/home/breath/f1tenth_ws/install/rosbridge_suite:/home/breath/f1tenth_ws/install/rosbridge_server:/home/breath/f1tenth_ws/install/rosbridge_msgs:/home/breath/f1tenth_ws/install/rosapi:/home/breath/f1tenth_ws/install/rosbridge_library:/home/breath/f1tenth_ws/install/rosapi_msgs:/home/breath/f1tenth_ws/install/pure_pursuit:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/opponent_predictor:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/laser_proc:/home/breath/f1tenth_ws/install/lane_follow:/home/breath/f1tenth_ws/install/key_teleop:/home/breath/f1tenth_ws/install/joy_linux:/home/breath/f1tenth_ws/install/icra_pure_pursuit:/home/breath/f1tenth_ws/install/dummy_car:/home/breath/f1tenth_ws/install/ackermann_mux:/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/control_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:/home/breath/f1tenth_ws/install/adaptive_calibration:/home/breath/f1tenth_ws/install/ackermann_msgs:/opt/ros/foxy'), ('SHELL', '/bin/bash'), ('LC_NAME', 'ko_KR.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:f6394e31-d111-446a-a068-2226c0562f28'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'ko_KR.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'ko_KR.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/breath/f1tenth_ws/build/pure_pursuit'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/breath/f1tenth_ws/install/ackermann_msgs/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/wiimote_msgs/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/f1tenth_stack/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/vesc_msgs/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/urg_node_msgs/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/udp_msgs/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/test_msgs/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/joy_teleop/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/teleop_tools_msgs/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/stanley_avoidance/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/rosbridge_test_msgs/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/rosbridge_server/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/rosbridge_msgs/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/rosapi/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/rosbridge_library/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/rosapi_msgs/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/particle_filter/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/opponent_predictor/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/mouse_teleop/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/lane_follow/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/key_teleop/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/icra_pure_pursuit/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/dummy_car/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/diagnostic_updater/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/control_msgs/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/adaptive_calibration/lib/python3.8/site-packages:/opt/ros/foxy/lib/python3.8/site-packages'), ('LC_NUMERIC', 'ko_KR.UTF-8'), ('LC_PAPER', 'ko_KR.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6003'), ('CMAKE_PREFIX_PATH', '/home/breath/f1tenth_ws/install/ackermann_msgs:/home/breath/f1tenth_ws/install/wiimote:/home/breath/f1tenth_ws/install/wiimote_msgs:/home/breath/f1tenth_ws/install/waypoint_generator:/home/breath/f1tenth_ws/install/vesc:/home/breath/f1tenth_ws/install/vesc_driver:/home/breath/f1tenth_ws/install/vesc_ackermann:/home/breath/f1tenth_ws/install/vesc_msgs:/home/breath/f1tenth_ws/install/urg_node:/home/breath/f1tenth_ws/install/urg_node_msgs:/home/breath/f1tenth_ws/install/urg_c:/home/breath/f1tenth_ws/install/udp_driver:/home/breath/f1tenth_ws/install/serial_driver:/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop:/home/breath/f1tenth_ws/install/adaptive_calibration:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/spacenav:/home/breath/f1tenth_ws/install/joy:/home/breath/f1tenth_ws/install/sdl2_vendor:/home/breath/f1tenth_ws/install/rosbridge_test_msgs:/home/breath/f1tenth_ws/install/rosbridge_suite:/home/breath/f1tenth_ws/install/rosbridge_server:/home/breath/f1tenth_ws/install/rosbridge_msgs:/home/breath/f1tenth_ws/install/rosapi:/home/breath/f1tenth_ws/install/rosbridge_library:/home/breath/f1tenth_ws/install/rosapi_msgs:/home/breath/f1tenth_ws/install/range_lib:/home/breath/f1tenth_ws/install/pure_pursuit:/home/breath/f1tenth_ws/install/opponent_predictor:/home/breath/f1tenth_ws/install/laser_proc:/home/breath/f1tenth_ws/install/lane_follow:/home/breath/f1tenth_ws/install/joy_linux:/home/breath/f1tenth_ws/install/icra_pure_pursuit:/home/breath/f1tenth_ws/install/dummy_car:/home/breath/f1tenth_ws/install/ackermann_mux:/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/control_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:/opt/ros/foxy')]), 'shell': False}
+[0.099267] (-) TimerEvent: {}
+[0.199978] (-) TimerEvent: {}
+[0.210767] (pure_pursuit) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/pure_pursuit.dir/src/pure_pursuit.cpp.o\x1b[0m\n'}
+[0.211450] (pure_pursuit) StdoutLine: {'line': b'[ 75%] Built target waypoint_visualizer\n'}
+[0.300185] (-) TimerEvent: {}
+[0.401065] (-) TimerEvent: {}
+[0.501926] (-) TimerEvent: {}
+[0.602743] (-) TimerEvent: {}
+[0.703738] (-) TimerEvent: {}
+[0.804602] (-) TimerEvent: {}
+[0.905498] (-) TimerEvent: {}
+[1.006339] (-) TimerEvent: {}
+[1.107166] (-) TimerEvent: {}
+[1.208003] (-) TimerEvent: {}
+[1.308890] (-) TimerEvent: {}
+[1.409771] (-) TimerEvent: {}
+[1.510622] (-) TimerEvent: {}
+[1.611489] (-) TimerEvent: {}
+[1.712389] (-) TimerEvent: {}
+[1.813254] (-) TimerEvent: {}
+[1.914117] (-) TimerEvent: {}
+[2.014980] (-) TimerEvent: {}
+[2.115845] (-) TimerEvent: {}
+[2.216742] (-) TimerEvent: {}
+[2.317608] (-) TimerEvent: {}
+[2.418515] (-) TimerEvent: {}
+[2.519350] (-) TimerEvent: {}
+[2.620175] (-) TimerEvent: {}
+[2.721058] (-) TimerEvent: {}
+[2.821909] (-) TimerEvent: {}
+[2.922760] (-) TimerEvent: {}
+[3.023620] (-) TimerEvent: {}
+[3.124466] (-) TimerEvent: {}
+[3.225309] (-) TimerEvent: {}
+[3.326167] (-) TimerEvent: {}
+[3.427016] (-) TimerEvent: {}
+[3.527839] (-) TimerEvent: {}
+[3.628717] (-) TimerEvent: {}
+[3.729568] (-) TimerEvent: {}
+[3.830414] (-) TimerEvent: {}
+[3.931460] (-) TimerEvent: {}
+[4.032353] (-) TimerEvent: {}
+[4.133196] (-) TimerEvent: {}
+[4.234027] (-) TimerEvent: {}
+[4.334884] (-) TimerEvent: {}
+[4.435725] (-) TimerEvent: {}
+[4.536574] (-) TimerEvent: {}
+[4.637394] (-) TimerEvent: {}
+[4.738222] (-) TimerEvent: {}
+[4.839076] (-) TimerEvent: {}
+[4.939938] (-) TimerEvent: {}
+[5.040816] (-) TimerEvent: {}
+[5.141681] (-) TimerEvent: {}
+[5.242544] (-) TimerEvent: {}
+[5.317685] (pure_pursuit) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/breath/f1tenth_ws/src/pure_pursuit/src/pure_pursuit.cpp:1\x1b[m\x1b[K:\n'}
+[5.318269] (pure_pursuit) StderrLine: {'line': b'\x1b[01m\x1b[K/home/breath/f1tenth_ws/src/pure_pursuit/include/pure_pursuit.hpp:94:38:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KBool\x1b[m\x1b[K\xe2\x80\x99 is not a member of \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg\x1b[m\x1b[K\xe2\x80\x99\n'}
+[5.318446] (pure_pursuit) StderrLine: {'line': b'   94 |     rclcpp::Publisher<std_msgs::msg::\x1b[01;31m\x1b[KBool\x1b[m\x1b[K>::SharedPtr pp_state_publisher_;\n'}
+[5.318596] (pure_pursuit) StderrLine: {'line': b'      |                                      \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[5.318976] (pure_pursuit) StderrLine: {'line': b'\x1b[01m\x1b[K/home/breath/f1tenth_ws/src/pure_pursuit/include/pure_pursuit.hpp:94:38:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KBool\x1b[m\x1b[K\xe2\x80\x99 is not a member of \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg\x1b[m\x1b[K\xe2\x80\x99\n'}
+[5.319219] (pure_pursuit) StderrLine: {'line': b'\x1b[01m\x1b[K/home/breath/f1tenth_ws/src/pure_pursuit/include/pure_pursuit.hpp:94:42:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[5.319372] (pure_pursuit) StderrLine: {'line': b'   94 |     rclcpp::Publisher<std_msgs::msg::Bool\x1b[01;31m\x1b[K>\x1b[m\x1b[K::SharedPtr pp_state_publisher_;\n'}
+[5.319512] (pure_pursuit) StderrLine: {'line': b'      |                                          \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[5.319647] (pure_pursuit) StderrLine: {'line': b'\x1b[01m\x1b[K/home/breath/f1tenth_ws/src/pure_pursuit/include/pure_pursuit.hpp:94:45:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected \xe2\x80\x98\x1b[01m\x1b[K;\x1b[m\x1b[K\xe2\x80\x99 at end of member declaration\n'}
+[5.319929] (pure_pursuit) StderrLine: {'line': b'   94 |     rclcpp::Publisher<std_msgs::msg::Bool>::\x1b[01;31m\x1b[KSharedPtr\x1b[m\x1b[K pp_state_publisher_;\n'}
+[5.320194] (pure_pursuit) StderrLine: {'line': b'      |                                             \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[5.320506] (pure_pursuit) StderrLine: {'line': b'      |                                                      \x1b[32m\x1b[K;\x1b[m\x1b[K\n'}
+[5.332668] (pure_pursuit) StderrLine: {'line': b'\x1b[01m\x1b[K/home/breath/f1tenth_ws/src/pure_pursuit/include/pure_pursuit.hpp:94:55:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kpp_state_publisher_\x1b[m\x1b[K\xe2\x80\x99 does not name a type\n'}
+[5.332942] (pure_pursuit) StderrLine: {'line': b'   94 |     rclcpp::Publisher<std_msgs::msg::Bool>::SharedPtr \x1b[01;31m\x1b[Kpp_state_publisher_\x1b[m\x1b[K;\n'}
+[5.333162] (pure_pursuit) StderrLine: {'line': b'      |                                                       \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.342721] (-) TimerEvent: {}
+[5.378003] (pure_pursuit) StderrLine: {'line': b'\x1b[01m\x1b[K/home/breath/f1tenth_ws/src/pure_pursuit/src/pure_pursuit.cpp:\x1b[m\x1b[K In constructor \xe2\x80\x98\x1b[01m\x1b[KPurePursuit::PurePursuit()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[5.379279] (pure_pursuit) StderrLine: {'line': b'\x1b[01m\x1b[K/home/breath/f1tenth_ws/src/pure_pursuit/src/pure_pursuit.cpp:31:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kpp_state_publisher_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Kcreate_publisher\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[5.379687] (pure_pursuit) StderrLine: {'line': b'   31 |     \x1b[01;31m\x1b[Kpp_state_publisher_\x1b[m\x1b[K = this->create_publisher<std_msgs::msg::Bool>("/pure_pursuit/state", 10);\n'}
+[5.379971] (pure_pursuit) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.380293] (pure_pursuit) StderrLine: {'line': b'      |     \x1b[32m\x1b[Kcreate_publisher\x1b[m\x1b[K\n'}
+[5.442921] (-) TimerEvent: {}
+[5.543732] (-) TimerEvent: {}
+[5.573042] (pure_pursuit) StderrLine: {'line': b'\x1b[01m\x1b[K/home/breath/f1tenth_ws/src/pure_pursuit/src/pure_pursuit.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid PurePursuit::odom_callback(nav_msgs::msg::Odometry_<std::allocator<void> >::ConstSharedPtr)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[5.573790] (pure_pursuit) StderrLine: {'line': b'\x1b[01m\x1b[K/home/breath/f1tenth_ws/src/pure_pursuit/src/pure_pursuit.cpp:329:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kpp_state_publisher_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Kcreate_publisher\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[5.574158] (pure_pursuit) StderrLine: {'line': b'  329 |     \x1b[01;31m\x1b[Kpp_state_publisher_\x1b[m\x1b[K->publish(bool_msg);\n'}
+[5.574468] (pure_pursuit) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.574762] (pure_pursuit) StderrLine: {'line': b'      |     \x1b[32m\x1b[Kcreate_publisher\x1b[m\x1b[K\n'}
+[5.643933] (-) TimerEvent: {}
+[5.744811] (-) TimerEvent: {}
+[5.845650] (-) TimerEvent: {}
+[5.946497] (-) TimerEvent: {}
+[6.047432] (-) TimerEvent: {}
+[6.148337] (-) TimerEvent: {}
+[6.249188] (-) TimerEvent: {}
+[6.350038] (-) TimerEvent: {}
+[6.450908] (-) TimerEvent: {}
+[6.551766] (-) TimerEvent: {}
+[6.652682] (-) TimerEvent: {}
+[6.753528] (-) TimerEvent: {}
+[6.854374] (-) TimerEvent: {}
+[6.955231] (-) TimerEvent: {}
+[7.056095] (-) TimerEvent: {}
+[7.156950] (-) TimerEvent: {}
+[7.257804] (-) TimerEvent: {}
+[7.358633] (-) TimerEvent: {}
+[7.459485] (-) TimerEvent: {}
+[7.560342] (-) TimerEvent: {}
+[7.661168] (-) TimerEvent: {}
+[7.762011] (-) TimerEvent: {}
+[7.862870] (-) TimerEvent: {}
+[7.963719] (-) TimerEvent: {}
+[8.064595] (-) TimerEvent: {}
+[8.165432] (-) TimerEvent: {}
+[8.266266] (-) TimerEvent: {}
+[8.367115] (-) TimerEvent: {}
+[8.467956] (-) TimerEvent: {}
+[8.568823] (-) TimerEvent: {}
+[8.669674] (-) TimerEvent: {}
+[8.770507] (-) TimerEvent: {}
+[8.871338] (-) TimerEvent: {}
+[8.972216] (-) TimerEvent: {}
+[9.073120] (-) TimerEvent: {}
+[9.173973] (-) TimerEvent: {}
+[9.274838] (-) TimerEvent: {}
+[9.375666] (-) TimerEvent: {}
+[9.476623] (-) TimerEvent: {}
+[9.577476] (-) TimerEvent: {}
+[9.678318] (-) TimerEvent: {}
+[9.779187] (-) TimerEvent: {}
+[9.880052] (-) TimerEvent: {}
+[9.981415] (-) TimerEvent: {}
+[10.082281] (-) TimerEvent: {}
+[10.183159] (-) TimerEvent: {}
+[10.284016] (-) TimerEvent: {}
+[10.319941] (pure_pursuit) StderrLine: {'line': b'make[2]: *** [CMakeFiles/pure_pursuit.dir/build.make:63: CMakeFiles/pure_pursuit.dir/src/pure_pursuit.cpp.o] Error 1\n'}
+[10.323235] (pure_pursuit) StderrLine: {'line': b'make[1]: *** [CMakeFiles/Makefile2:107: CMakeFiles/pure_pursuit.dir/all] Error 2\n'}
+[10.323532] (pure_pursuit) StderrLine: {'line': b'make: *** [Makefile:141: all] Error 2\n'}
+[10.327250] (pure_pursuit) CommandEnded: {'returncode': 2}
+[10.384312] (-) TimerEvent: {}
+[10.439239] (pure_pursuit) JobEnded: {'identifier': 'pure_pursuit', 'rc': 2}
+[10.450564] (-) EventReactorShutdown: {}

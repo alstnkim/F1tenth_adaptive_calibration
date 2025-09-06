@@ -1,0 +1,30 @@
+[0.178s] Invoking command in '/home/breath/f1tenth_ws/build/spacenav': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop /usr/bin/cmake --build /home/breath/f1tenth_ws/build/spacenav -- -j8 -l8
+[0.404s] [ 50%] Built target spacenav_node
+[0.414s] [100%] Built target spacenav
+[0.526s] Invoked command in '/home/breath/f1tenth_ws/build/spacenav' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop /usr/bin/cmake --build /home/breath/f1tenth_ws/build/spacenav -- -j8 -l8
+[1.199s] Invoking command in '/home/breath/f1tenth_ws/build/spacenav': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop /usr/bin/cmake --install /home/breath/f1tenth_ws/build/spacenav
+[1.273s] -- Install configuration: ""
+[1.274s] -- Up-to-date: /home/breath/f1tenth_ws/install/spacenav/lib/spacenav/libspacenav.so
+[1.276s] -- Up-to-date: /home/breath/f1tenth_ws/install/spacenav/share/spacenav//launch
+[1.276s] -- Up-to-date: /home/breath/f1tenth_ws/install/spacenav/share/spacenav//launch/static_deadband-launch.py
+[1.276s] -- Up-to-date: /home/breath/f1tenth_ws/install/spacenav/share/spacenav//launch/no_deadband-launch.py
+[1.278s] -- Up-to-date: /home/breath/f1tenth_ws/install/spacenav/share/spacenav//launch/classic-launch.py
+[1.278s] -- Up-to-date: /home/breath/f1tenth_ws/install/spacenav/lib/spacenav/spacenav_node
+[1.278s] -- Up-to-date: /home/breath/f1tenth_ws/install/spacenav/lib/libspacenav.so
+[1.279s] -- Up-to-date: /home/breath/f1tenth_ws/install/spacenav/share/ament_index/resource_index/package_run_dependencies/spacenav
+[1.279s] -- Up-to-date: /home/breath/f1tenth_ws/install/spacenav/share/ament_index/resource_index/parent_prefix_path/spacenav
+[1.279s] -- Up-to-date: /home/breath/f1tenth_ws/install/spacenav/share/spacenav/environment/ament_prefix_path.sh
+[1.280s] -- Up-to-date: /home/breath/f1tenth_ws/install/spacenav/share/spacenav/environment/ament_prefix_path.dsv
+[1.280s] -- Up-to-date: /home/breath/f1tenth_ws/install/spacenav/share/spacenav/environment/path.sh
+[1.280s] -- Up-to-date: /home/breath/f1tenth_ws/install/spacenav/share/spacenav/environment/path.dsv
+[1.281s] -- Up-to-date: /home/breath/f1tenth_ws/install/spacenav/share/spacenav/local_setup.bash
+[1.285s] -- Up-to-date: /home/breath/f1tenth_ws/install/spacenav/share/spacenav/local_setup.sh
+[1.286s] -- Up-to-date: /home/breath/f1tenth_ws/install/spacenav/share/spacenav/local_setup.zsh
+[1.286s] -- Up-to-date: /home/breath/f1tenth_ws/install/spacenav/share/spacenav/local_setup.dsv
+[1.286s] -- Installing: /home/breath/f1tenth_ws/install/spacenav/share/spacenav/package.dsv
+[1.286s] -- Up-to-date: /home/breath/f1tenth_ws/install/spacenav/share/ament_index/resource_index/packages/spacenav
+[1.286s] -- Up-to-date: /home/breath/f1tenth_ws/install/spacenav/share/ament_index/resource_index/rclcpp_components/spacenav
+[1.286s] -- Up-to-date: /home/breath/f1tenth_ws/install/spacenav/share/spacenav/cmake/spacenavConfig.cmake
+[1.286s] -- Up-to-date: /home/breath/f1tenth_ws/install/spacenav/share/spacenav/cmake/spacenavConfig-version.cmake
+[1.286s] -- Up-to-date: /home/breath/f1tenth_ws/install/spacenav/share/spacenav/package.xml
+[1.292s] Invoked command in '/home/breath/f1tenth_ws/build/spacenav' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop /usr/bin/cmake --install /home/breath/f1tenth_ws/build/spacenav

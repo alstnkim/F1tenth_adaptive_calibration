@@ -1,0 +1,50 @@
+[0.134s] Invoking command in '/home/breath/f1tenth_ws/build/diagnostic_updater': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop /usr/bin/cmake --build /home/breath/f1tenth_ws/build/diagnostic_updater -- -j8 -l8
+[0.333s] [ 16%] Built target gtest_main
+[0.422s] [ 33%] Built target gtest
+[0.470s] [ 50%] Built target example
+[0.627s] [ 66%] Built target diagnostic_updater_test
+[0.632s] [ 83%] Built target diagnostic_status_wrapper_test
+[0.645s] [100%] Built target status_msg_test
+[0.686s] Invoked command in '/home/breath/f1tenth_ws/build/diagnostic_updater' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop /usr/bin/cmake --build /home/breath/f1tenth_ws/build/diagnostic_updater -- -j8 -l8
+[0.838s] Invoking command in '/home/breath/f1tenth_ws/build/diagnostic_updater': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop /usr/bin/cmake --install /home/breath/f1tenth_ws/build/diagnostic_updater
+[0.878s] -- Install configuration: ""
+[0.879s] -- Up-to-date: /home/breath/f1tenth_ws/install/diagnostic_updater/share/diagnostic_updater/environment/pythonpath.sh
+[0.879s] -- Up-to-date: /home/breath/f1tenth_ws/install/diagnostic_updater/share/diagnostic_updater/environment/pythonpath.dsv
+[0.879s] -- Up-to-date: /home/breath/f1tenth_ws/install/diagnostic_updater/lib/python3.8/site-packages/diagnostic_updater
+[0.879s] -- Up-to-date: /home/breath/f1tenth_ws/install/diagnostic_updater/lib/python3.8/site-packages/diagnostic_updater/_diagnostic_updater.py
+[0.879s] -- Up-to-date: /home/breath/f1tenth_ws/install/diagnostic_updater/lib/python3.8/site-packages/diagnostic_updater/_update_functions.py
+[0.880s] -- Up-to-date: /home/breath/f1tenth_ws/install/diagnostic_updater/lib/python3.8/site-packages/diagnostic_updater/example.py
+[0.880s] -- Up-to-date: /home/breath/f1tenth_ws/install/diagnostic_updater/lib/python3.8/site-packages/diagnostic_updater/__init__.py
+[0.880s] -- Up-to-date: /home/breath/f1tenth_ws/install/diagnostic_updater/lib/python3.8/site-packages/diagnostic_updater/_publisher.py
+[0.880s] -- Up-to-date: /home/breath/f1tenth_ws/install/diagnostic_updater/lib/python3.8/site-packages/diagnostic_updater/_diagnostic_status_wrapper.py
+[0.977s] Listing '/home/breath/f1tenth_ws/install/diagnostic_updater/lib/python3.8/site-packages/diagnostic_updater'...
+[0.996s] -- Up-to-date: /home/breath/f1tenth_ws/install/diagnostic_updater/lib/diagnostic_updater/example.py
+[0.996s] -- Up-to-date: /home/breath/f1tenth_ws/install/diagnostic_updater/lib/diagnostic_updater/example
+[0.996s] -- Up-to-date: /home/breath/f1tenth_ws/install/diagnostic_updater/include
+[0.997s] -- Up-to-date: /home/breath/f1tenth_ws/install/diagnostic_updater/include/diagnostic_updater
+[0.997s] -- Up-to-date: /home/breath/f1tenth_ws/install/diagnostic_updater/include/diagnostic_updater/diagnostic_updater.hpp
+[0.997s] -- Up-to-date: /home/breath/f1tenth_ws/install/diagnostic_updater/include/diagnostic_updater/diagnostic_status_wrapper.hpp
+[0.997s] -- Up-to-date: /home/breath/f1tenth_ws/install/diagnostic_updater/include/diagnostic_updater/publisher.hpp
+[0.997s] -- Up-to-date: /home/breath/f1tenth_ws/install/diagnostic_updater/include/diagnostic_updater/update_functions.hpp
+[0.997s] -- Up-to-date: /home/breath/f1tenth_ws/install/diagnostic_updater/share/diagnostic_updater/environment/library_path.sh
+[0.997s] -- Up-to-date: /home/breath/f1tenth_ws/install/diagnostic_updater/share/diagnostic_updater/environment/library_path.dsv
+[0.997s] -- Up-to-date: /home/breath/f1tenth_ws/install/diagnostic_updater/share/ament_index/resource_index/package_run_dependencies/diagnostic_updater
+[0.997s] -- Up-to-date: /home/breath/f1tenth_ws/install/diagnostic_updater/share/ament_index/resource_index/parent_prefix_path/diagnostic_updater
+[0.998s] -- Up-to-date: /home/breath/f1tenth_ws/install/diagnostic_updater/share/diagnostic_updater/environment/ament_prefix_path.sh
+[0.998s] -- Up-to-date: /home/breath/f1tenth_ws/install/diagnostic_updater/share/diagnostic_updater/environment/ament_prefix_path.dsv
+[0.998s] -- Up-to-date: /home/breath/f1tenth_ws/install/diagnostic_updater/share/diagnostic_updater/environment/path.sh
+[0.998s] -- Up-to-date: /home/breath/f1tenth_ws/install/diagnostic_updater/share/diagnostic_updater/environment/path.dsv
+[0.998s] -- Up-to-date: /home/breath/f1tenth_ws/install/diagnostic_updater/share/diagnostic_updater/local_setup.bash
+[0.998s] -- Up-to-date: /home/breath/f1tenth_ws/install/diagnostic_updater/share/diagnostic_updater/local_setup.sh
+[0.998s] -- Up-to-date: /home/breath/f1tenth_ws/install/diagnostic_updater/share/diagnostic_updater/local_setup.zsh
+[0.998s] -- Up-to-date: /home/breath/f1tenth_ws/install/diagnostic_updater/share/diagnostic_updater/local_setup.dsv
+[0.998s] -- Installing: /home/breath/f1tenth_ws/install/diagnostic_updater/share/diagnostic_updater/package.dsv
+[1.001s] -- Up-to-date: /home/breath/f1tenth_ws/install/diagnostic_updater/share/ament_index/resource_index/packages/diagnostic_updater
+[1.001s] -- Up-to-date: /home/breath/f1tenth_ws/install/diagnostic_updater/share/diagnostic_updater/cmake/diagnostic_updaterTargetsExport.cmake
+[1.001s] -- Up-to-date: /home/breath/f1tenth_ws/install/diagnostic_updater/share/diagnostic_updater/cmake/ament_cmake_export_targets-extras.cmake
+[1.001s] -- Up-to-date: /home/breath/f1tenth_ws/install/diagnostic_updater/share/diagnostic_updater/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.002s] -- Up-to-date: /home/breath/f1tenth_ws/install/diagnostic_updater/share/diagnostic_updater/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.002s] -- Up-to-date: /home/breath/f1tenth_ws/install/diagnostic_updater/share/diagnostic_updater/cmake/diagnostic_updaterConfig.cmake
+[1.002s] -- Up-to-date: /home/breath/f1tenth_ws/install/diagnostic_updater/share/diagnostic_updater/cmake/diagnostic_updaterConfig-version.cmake
+[1.002s] -- Up-to-date: /home/breath/f1tenth_ws/install/diagnostic_updater/share/diagnostic_updater/package.xml
+[1.043s] Invoked command in '/home/breath/f1tenth_ws/build/diagnostic_updater' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop /usr/bin/cmake --install /home/breath/f1tenth_ws/build/diagnostic_updater

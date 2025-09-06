@@ -1,0 +1,15 @@
+[0.088s] Invoking command in '/home/breath/f1tenth_ws/build/rosbridge_test_msgs': /usr/bin/cmake --build /home/breath/f1tenth_ws/build/rosbridge_test_msgs -- -j8 -l8
+[0.296s] [  0%] Built target rosbridge_test_msgs__cpp
+[0.337s] [ 12%] Built target rosbridge_test_msgs__rosidl_generator_c
+[0.462s] [ 25%] Built target rosbridge_test_msgs__rosidl_typesupport_introspection_cpp
+[0.484s] [ 37%] Built target rosbridge_test_msgs__rosidl_typesupport_fastrtps_cpp
+[0.484s] [ 50%] Built target rosbridge_test_msgs__rosidl_typesupport_introspection_c
+[0.495s] [ 62%] Built target rosbridge_test_msgs__rosidl_typesupport_cpp
+[0.496s] [ 74%] Built target rosbridge_test_msgs__rosidl_typesupport_c
+[0.596s] [ 86%] Built target rosbridge_test_msgs__rosidl_typesupport_fastrtps_c
+[0.637s] [ 86%] Built target rosbridge_test_msgs
+[0.684s] [ 86%] Built target rosbridge_test_msgs__py
+[0.772s] [ 98%] Built target rosbridge_test_msgs__python
+[0.840s] [ 99%] Built target rosbridge_test_msgs__rosidl_typesupport_c__pyext
+[0.840s] [100%] Built target rosbridge_test_msgs__rosidl_typesupport_fastrtps_c__pyext
+[0.844s] [100%] Built target rosbridge_test_msgs__rosidl_typesupport_introspection_c__pyext

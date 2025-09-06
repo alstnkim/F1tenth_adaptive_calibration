@@ -1,0 +1,219 @@
+[0.032s] Invoking command in '/home/breath/f1tenth_ws/build/urg_node_msgs': /usr/bin/cmake /home/breath/f1tenth_ws/src/f1tenth_system/msgs/urg_node_msgs -DCMAKE_INSTALL_PREFIX=/home/breath/f1tenth_ws/install/urg_node_msgs
+[7.411s] -- The C compiler identification is GNU 9.4.0
+[7.412s] -- The CXX compiler identification is GNU 9.4.0
+[7.412s] -- Check for working C compiler: /usr/bin/cc
+[7.412s] -- Check for working C compiler: /usr/bin/cc -- works
+[7.412s] -- Detecting C compiler ABI info
+[7.412s] -- Detecting C compiler ABI info - done
+[7.412s] -- Detecting C compile features
+[7.412s] -- Detecting C compile features - done
+[7.412s] -- Check for working CXX compiler: /usr/bin/c++
+[7.412s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[7.413s] -- Detecting CXX compiler ABI info
+[7.413s] -- Detecting CXX compiler ABI info - done
+[7.413s] -- Detecting CXX compile features
+[7.413s] -- Detecting CXX compile features - done
+[7.413s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[7.413s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[7.413s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[7.413s] -- Found builtin_interfaces: 1.0.0 (/opt/ros/foxy/share/builtin_interfaces/cmake)
+[7.413s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[7.413s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[7.414s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "1.1.1f")  
+[7.414s] -- Found FastRTPS: /opt/ros/foxy/include  
+[7.414s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[7.414s] -- Found rosidl_default_generators: 1.0.1 (/opt/ros/foxy/share/rosidl_default_generators/cmake)
+[7.414s] -- Found std_msgs: 2.0.5 (/opt/ros/foxy/share/std_msgs/cmake)
+[7.414s] -- Found PythonInterp: /usr/bin/python3 (found version "3.8.10") 
+[7.414s] -- Found ament_cmake_cppcheck: 0.9.8 (/opt/ros/foxy/share/ament_cmake_cppcheck/cmake)
+[7.414s] -- Found ament_cmake_cpplint: 0.9.8 (/opt/ros/foxy/share/ament_cmake_cpplint/cmake)
+[7.414s] -- Found ament_cmake_uncrustify: 0.9.8 (/opt/ros/foxy/share/ament_cmake_uncrustify/cmake)
+[7.415s] -- Found ament_cmake_ros: 0.9.2 (/opt/ros/foxy/share/ament_cmake_ros/cmake)
+[7.415s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[7.415s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[7.415s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3.5") 
+[7.415s] -- Found python_cmake_module: 0.8.1 (/opt/ros/foxy/share/python_cmake_module/cmake)
+[7.415s] -- Found PythonLibs: /usr/lib/aarch64-linux-gnu/libpython3.8.so (found suitable version "3.8.10", minimum required is "3.5") 
+[7.415s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[7.415s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.8
+[7.415s] -- Using PYTHON_LIBRARIES: /usr/lib/aarch64-linux-gnu/libpython3.8.so
+[7.415s] -- Found PythonExtra: .so  
+[7.416s] -- Found ament_cmake_flake8: 0.9.8 (/opt/ros/foxy/share/ament_cmake_flake8/cmake)
+[7.416s] -- Found ament_cmake_pep257: 0.9.8 (/opt/ros/foxy/share/ament_cmake_pep257/cmake)
+[7.416s] -- Configuring done
+[7.416s] -- Generating done
+[7.416s] -- Build files have been written to: /home/breath/f1tenth_ws/build/urg_node_msgs
+[7.425s] Invoked command in '/home/breath/f1tenth_ws/build/urg_node_msgs' returned '0': /usr/bin/cmake /home/breath/f1tenth_ws/src/f1tenth_system/msgs/urg_node_msgs -DCMAKE_INSTALL_PREFIX=/home/breath/f1tenth_ws/install/urg_node_msgs
+[7.426s] Invoking command in '/home/breath/f1tenth_ws/build/urg_node_msgs': /usr/bin/cmake --build /home/breath/f1tenth_ws/build/urg_node_msgs -- -j8 -l8
+[7.539s] [35m[1mScanning dependencies of target urg_node_msgs__cpp[0m
+[7.565s] [  3%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[8.224s] [  3%] Built target urg_node_msgs__cpp
+[8.245s] [  6%] [34m[1mGenerating C code for ROS interfaces[0m
+[8.883s] [35m[1mScanning dependencies of target urg_node_msgs__rosidl_generator_c[0m
+[8.910s] [  9%] [32mBuilding C object CMakeFiles/urg_node_msgs__rosidl_generator_c.dir/rosidl_generator_c/urg_node_msgs/msg/detail/status__functions.c.o[0m
+[9.006s] [ 12%] [32m[1mLinking C shared library liburg_node_msgs__rosidl_generator_c.so[0m
+[9.078s] [ 12%] Built target urg_node_msgs__rosidl_generator_c
+[9.102s] [ 16%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[9.666s] [35m[1mScanning dependencies of target urg_node_msgs__rosidl_typesupport_introspection_cpp[0m
+[9.691s] [ 19%] [32mBuilding CXX object CMakeFiles/urg_node_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/urg_node_msgs/msg/detail/status__type_support.cpp.o[0m
+[10.273s] [ 22%] [32m[1mLinking CXX shared library liburg_node_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[10.350s] [ 22%] Built target urg_node_msgs__rosidl_typesupport_introspection_cpp
+[10.371s] [ 25%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[10.874s] [35m[1mScanning dependencies of target urg_node_msgs__rosidl_typesupport_c[0m
+[10.897s] [ 29%] [32mBuilding CXX object CMakeFiles/urg_node_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/urg_node_msgs/msg/status__type_support.cpp.o[0m
+[10.957s] [ 32%] [32m[1mLinking CXX shared library liburg_node_msgs__rosidl_typesupport_c.so[0m
+[11.030s] [ 32%] Built target urg_node_msgs__rosidl_typesupport_c
+[11.051s] [ 35%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[11.619s] [35m[1mScanning dependencies of target urg_node_msgs__rosidl_typesupport_introspection_c[0m
+[11.645s] [ 38%] [32mBuilding C object CMakeFiles/urg_node_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/urg_node_msgs/msg/detail/status__type_support.c.o[0m
+[11.711s] [ 41%] [32m[1mLinking C shared library liburg_node_msgs__rosidl_typesupport_introspection_c.so[0m
+[11.771s] [ 41%] Built target urg_node_msgs__rosidl_typesupport_introspection_c
+[11.792s] [ 45%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[12.359s] [35m[1mScanning dependencies of target urg_node_msgs__rosidl_typesupport_fastrtps_cpp[0m
+[12.395s] [ 48%] [32mBuilding CXX object CMakeFiles/urg_node_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/urg_node_msgs/msg/detail/dds_fastrtps/status__type_support.cpp.o[0m
+[13.300s] [ 51%] [32m[1mLinking CXX shared library liburg_node_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[13.500s] [ 51%] Built target urg_node_msgs__rosidl_typesupport_fastrtps_cpp
+[13.524s] [ 54%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[14.054s] [35m[1mScanning dependencies of target urg_node_msgs__rosidl_typesupport_cpp[0m
+[14.079s] [ 58%] [32mBuilding CXX object CMakeFiles/urg_node_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/urg_node_msgs/msg/status__type_support.cpp.o[0m
+[14.698s] [ 61%] [32m[1mLinking CXX shared library liburg_node_msgs__rosidl_typesupport_cpp.so[0m
+[14.778s] [ 61%] Built target urg_node_msgs__rosidl_typesupport_cpp
+[14.802s] [ 64%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[15.363s] [35m[1mScanning dependencies of target urg_node_msgs__rosidl_typesupport_fastrtps_c[0m
+[15.392s] [ 67%] [32mBuilding CXX object CMakeFiles/urg_node_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/urg_node_msgs/msg/detail/status__type_support_c.cpp.o[0m
+[16.124s] [ 70%] [32m[1mLinking CXX shared library liburg_node_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[16.309s] [ 70%] Built target urg_node_msgs__rosidl_typesupport_fastrtps_c
+[16.333s] [35m[1mScanning dependencies of target urg_node_msgs[0m
+[16.355s] [ 70%] Built target urg_node_msgs
+[16.374s] [35m[1mScanning dependencies of target urg_node_msgs__py[0m
+[16.395s] [ 74%] [34m[1mGenerating Python code for ROS interfaces[0m
+[17.571s] [ 74%] Built target urg_node_msgs__py
+[17.593s] [35m[1mScanning dependencies of target urg_node_msgs__python[0m
+[17.639s] [ 77%] [32mBuilding C object CMakeFiles/urg_node_msgs__python.dir/rosidl_generator_py/urg_node_msgs/msg/_status_s.c.o[0m
+[17.856s] [ 80%] [32m[1mLinking C shared library rosidl_generator_py/urg_node_msgs/liburg_node_msgs__python.so[0m
+[17.959s] [ 80%] Built target urg_node_msgs__python
+[17.988s] [35m[1mScanning dependencies of target urg_node_msgs__rosidl_typesupport_c__pyext[0m
+[18.037s] [ 83%] [32mBuilding C object CMakeFiles/urg_node_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/urg_node_msgs/_urg_node_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[18.203s] [ 87%] [32m[1mLinking C shared library rosidl_generator_py/urg_node_msgs/urg_node_msgs_s__rosidl_typesupport_c.cpython-38-aarch64-linux-gnu.so[0m
+[18.275s] [ 87%] Built target urg_node_msgs__rosidl_typesupport_c__pyext
+[18.297s] [35m[1mScanning dependencies of target urg_node_msgs__rosidl_typesupport_introspection_c__pyext[0m
+[18.335s] [ 90%] [32mBuilding C object CMakeFiles/urg_node_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/urg_node_msgs/_urg_node_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[18.492s] [ 93%] [32m[1mLinking C shared library rosidl_generator_py/urg_node_msgs/urg_node_msgs_s__rosidl_typesupport_introspection_c.cpython-38-aarch64-linux-gnu.so[0m
+[18.584s] [ 93%] Built target urg_node_msgs__rosidl_typesupport_introspection_c__pyext
+[18.606s] [35m[1mScanning dependencies of target urg_node_msgs__rosidl_typesupport_fastrtps_c__pyext[0m
+[18.650s] [ 96%] [32mBuilding C object CMakeFiles/urg_node_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/urg_node_msgs/_urg_node_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[18.808s] [100%] [32m[1mLinking CXX shared library rosidl_generator_py/urg_node_msgs/urg_node_msgs_s__rosidl_typesupport_fastrtps_c.cpython-38-aarch64-linux-gnu.so[0m
+[18.940s] [100%] Built target urg_node_msgs__rosidl_typesupport_fastrtps_c__pyext
+[18.973s] Invoked command in '/home/breath/f1tenth_ws/build/urg_node_msgs' returned '0': /usr/bin/cmake --build /home/breath/f1tenth_ws/build/urg_node_msgs -- -j8 -l8
+[19.119s] Invoking command in '/home/breath/f1tenth_ws/build/urg_node_msgs': /usr/bin/cmake --install /home/breath/f1tenth_ws/build/urg_node_msgs
+[22.719s] -- Install configuration: ""
+[22.727s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/share/ament_index/resource_index/rosidl_interfaces/urg_node_msgs
+[22.728s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/include/urg_node_msgs
+[22.728s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/include/urg_node_msgs/msg
+[22.728s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/include/urg_node_msgs/msg/rosidl_generator_c__visibility_control.h
+[22.728s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/include/urg_node_msgs/msg/status.h
+[22.728s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/include/urg_node_msgs/msg/detail
+[22.728s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/include/urg_node_msgs/msg/detail/status__functions.h
+[22.728s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/include/urg_node_msgs/msg/detail/status__struct.h
+[22.729s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/include/urg_node_msgs/msg/detail/status__functions.c
+[22.729s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/include/urg_node_msgs/msg/detail/status__type_support.h
+[22.729s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/share/urg_node_msgs/environment/library_path.sh
+[22.729s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/share/urg_node_msgs/environment/library_path.dsv
+[22.729s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/lib/liburg_node_msgs__rosidl_generator_c.so
+[22.729s] -- Set runtime path of "/home/breath/f1tenth_ws/install/urg_node_msgs/lib/liburg_node_msgs__rosidl_generator_c.so" to ""
+[22.729s] -- Up-to-date: /home/breath/f1tenth_ws/install/urg_node_msgs/include/urg_node_msgs
+[22.729s] -- Up-to-date: /home/breath/f1tenth_ws/install/urg_node_msgs/include/urg_node_msgs/msg
+[22.730s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/include/urg_node_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[22.731s] -- Up-to-date: /home/breath/f1tenth_ws/install/urg_node_msgs/include/urg_node_msgs/msg/detail
+[22.731s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/include/urg_node_msgs/msg/detail/status__rosidl_typesupport_fastrtps_c.h
+[22.731s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/lib/liburg_node_msgs__rosidl_typesupport_fastrtps_c.so
+[22.731s] -- Set runtime path of "/home/breath/f1tenth_ws/install/urg_node_msgs/lib/liburg_node_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[22.731s] -- Up-to-date: /home/breath/f1tenth_ws/install/urg_node_msgs/include/urg_node_msgs
+[22.731s] -- Up-to-date: /home/breath/f1tenth_ws/install/urg_node_msgs/include/urg_node_msgs/msg
+[22.732s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/include/urg_node_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[22.732s] -- Up-to-date: /home/breath/f1tenth_ws/install/urg_node_msgs/include/urg_node_msgs/msg/detail
+[22.732s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/include/urg_node_msgs/msg/detail/status__rosidl_typesupport_fastrtps_cpp.hpp
+[22.732s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/include/urg_node_msgs/msg/detail/dds_fastrtps
+[22.732s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/lib/liburg_node_msgs__rosidl_typesupport_fastrtps_cpp.so
+[22.732s] -- Set runtime path of "/home/breath/f1tenth_ws/install/urg_node_msgs/lib/liburg_node_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[22.732s] -- Up-to-date: /home/breath/f1tenth_ws/install/urg_node_msgs/include/urg_node_msgs
+[22.732s] -- Up-to-date: /home/breath/f1tenth_ws/install/urg_node_msgs/include/urg_node_msgs/msg
+[22.732s] -- Up-to-date: /home/breath/f1tenth_ws/install/urg_node_msgs/include/urg_node_msgs/msg/detail
+[22.733s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/include/urg_node_msgs/msg/detail/status__type_support.c
+[22.733s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/include/urg_node_msgs/msg/detail/status__rosidl_typesupport_introspection_c.h
+[22.733s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/include/urg_node_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[22.733s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/lib/liburg_node_msgs__rosidl_typesupport_introspection_c.so
+[22.733s] -- Set runtime path of "/home/breath/f1tenth_ws/install/urg_node_msgs/lib/liburg_node_msgs__rosidl_typesupport_introspection_c.so" to ""
+[22.733s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/lib/liburg_node_msgs__rosidl_typesupport_c.so
+[22.733s] -- Set runtime path of "/home/breath/f1tenth_ws/install/urg_node_msgs/lib/liburg_node_msgs__rosidl_typesupport_c.so" to ""
+[22.733s] -- Up-to-date: /home/breath/f1tenth_ws/install/urg_node_msgs/include/urg_node_msgs
+[22.733s] -- Up-to-date: /home/breath/f1tenth_ws/install/urg_node_msgs/include/urg_node_msgs/msg
+[22.734s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/include/urg_node_msgs/msg/status.hpp
+[22.734s] -- Up-to-date: /home/breath/f1tenth_ws/install/urg_node_msgs/include/urg_node_msgs/msg/detail
+[22.734s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/include/urg_node_msgs/msg/detail/status__traits.hpp
+[22.734s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/include/urg_node_msgs/msg/detail/status__type_support.hpp
+[22.734s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/include/urg_node_msgs/msg/detail/status__builder.hpp
+[22.735s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/include/urg_node_msgs/msg/detail/status__struct.hpp
+[22.735s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/include/urg_node_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[22.735s] -- Up-to-date: /home/breath/f1tenth_ws/install/urg_node_msgs/include/urg_node_msgs
+[22.735s] -- Up-to-date: /home/breath/f1tenth_ws/install/urg_node_msgs/include/urg_node_msgs/msg
+[22.735s] -- Up-to-date: /home/breath/f1tenth_ws/install/urg_node_msgs/include/urg_node_msgs/msg/detail
+[22.735s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/include/urg_node_msgs/msg/detail/status__rosidl_typesupport_introspection_cpp.hpp
+[22.735s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/include/urg_node_msgs/msg/detail/status__type_support.cpp
+[22.735s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/lib/liburg_node_msgs__rosidl_typesupport_introspection_cpp.so
+[22.736s] -- Set runtime path of "/home/breath/f1tenth_ws/install/urg_node_msgs/lib/liburg_node_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[22.736s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/lib/liburg_node_msgs__rosidl_typesupport_cpp.so
+[22.736s] -- Set runtime path of "/home/breath/f1tenth_ws/install/urg_node_msgs/lib/liburg_node_msgs__rosidl_typesupport_cpp.so" to ""
+[22.736s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/share/urg_node_msgs/environment/pythonpath.sh
+[22.736s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/share/urg_node_msgs/environment/pythonpath.dsv
+[22.736s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/lib/python3.8/site-packages/urg_node_msgs/__init__.py
+[22.736s] Compiling '/home/breath/f1tenth_ws/install/urg_node_msgs/lib/python3.8/site-packages/urg_node_msgs/__init__.py'...
+[22.736s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/lib/python3.8/site-packages/urg_node_msgs/msg
+[22.736s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/lib/python3.8/site-packages/urg_node_msgs/msg/_status_s.c
+[22.737s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/lib/python3.8/site-packages/urg_node_msgs/msg/__init__.py
+[22.737s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/lib/python3.8/site-packages/urg_node_msgs/msg/_status.py
+[22.737s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/lib/python3.8/site-packages/urg_node_msgs/urg_node_msgs_s__rosidl_typesupport_fastrtps_c.cpython-38-aarch64-linux-gnu.so
+[22.737s] -- Set runtime path of "/home/breath/f1tenth_ws/install/urg_node_msgs/lib/python3.8/site-packages/urg_node_msgs/urg_node_msgs_s__rosidl_typesupport_fastrtps_c.cpython-38-aarch64-linux-gnu.so" to ""
+[22.737s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/lib/python3.8/site-packages/urg_node_msgs/urg_node_msgs_s__rosidl_typesupport_introspection_c.cpython-38-aarch64-linux-gnu.so
+[22.737s] -- Set runtime path of "/home/breath/f1tenth_ws/install/urg_node_msgs/lib/python3.8/site-packages/urg_node_msgs/urg_node_msgs_s__rosidl_typesupport_introspection_c.cpython-38-aarch64-linux-gnu.so" to ""
+[22.737s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/lib/python3.8/site-packages/urg_node_msgs/urg_node_msgs_s__rosidl_typesupport_c.cpython-38-aarch64-linux-gnu.so
+[22.737s] -- Set runtime path of "/home/breath/f1tenth_ws/install/urg_node_msgs/lib/python3.8/site-packages/urg_node_msgs/urg_node_msgs_s__rosidl_typesupport_c.cpython-38-aarch64-linux-gnu.so" to ""
+[22.737s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/lib/liburg_node_msgs__python.so
+[22.738s] -- Set runtime path of "/home/breath/f1tenth_ws/install/urg_node_msgs/lib/liburg_node_msgs__python.so" to ""
+[22.738s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/share/urg_node_msgs/msg/Status.idl
+[22.738s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/share/urg_node_msgs/msg/Status.msg
+[22.738s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/share/urg_node_msgs/mapping_rules.yaml
+[22.738s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/share/ament_index/resource_index/package_run_dependencies/urg_node_msgs
+[22.738s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/share/ament_index/resource_index/parent_prefix_path/urg_node_msgs
+[22.738s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/share/urg_node_msgs/environment/ament_prefix_path.sh
+[22.738s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/share/urg_node_msgs/environment/ament_prefix_path.dsv
+[22.739s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/share/urg_node_msgs/environment/path.sh
+[22.739s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/share/urg_node_msgs/environment/path.dsv
+[22.739s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/share/urg_node_msgs/local_setup.bash
+[22.740s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/share/urg_node_msgs/local_setup.sh
+[22.740s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/share/urg_node_msgs/local_setup.zsh
+[22.740s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/share/urg_node_msgs/local_setup.dsv
+[22.740s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/share/urg_node_msgs/package.dsv
+[22.740s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/share/ament_index/resource_index/packages/urg_node_msgs
+[22.740s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/share/urg_node_msgs/cmake/urg_node_msgs__rosidl_generator_cExport.cmake
+[22.740s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/share/urg_node_msgs/cmake/urg_node_msgs__rosidl_generator_cExport-noconfig.cmake
+[22.740s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/share/urg_node_msgs/cmake/urg_node_msgs__rosidl_typesupport_introspection_cExport.cmake
+[22.740s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/share/urg_node_msgs/cmake/urg_node_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[22.741s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/share/urg_node_msgs/cmake/urg_node_msgs__rosidl_typesupport_cExport.cmake
+[22.741s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/share/urg_node_msgs/cmake/urg_node_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[22.741s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/share/urg_node_msgs/cmake/urg_node_msgs__rosidl_generator_cppExport.cmake
+[22.741s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/share/urg_node_msgs/cmake/urg_node_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[22.741s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/share/urg_node_msgs/cmake/urg_node_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[22.741s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/share/urg_node_msgs/cmake/urg_node_msgs__rosidl_typesupport_cppExport.cmake
+[22.741s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/share/urg_node_msgs/cmake/urg_node_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[22.741s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/share/urg_node_msgs/cmake/rosidl_cmake-extras.cmake
+[22.741s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/share/urg_node_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[22.742s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/share/urg_node_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[22.742s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/share/urg_node_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[22.742s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/share/urg_node_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[22.742s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/share/urg_node_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[22.742s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/share/urg_node_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[22.742s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/share/urg_node_msgs/cmake/urg_node_msgsConfig.cmake
+[22.742s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/share/urg_node_msgs/cmake/urg_node_msgsConfig-version.cmake
+[22.742s] -- Installing: /home/breath/f1tenth_ws/install/urg_node_msgs/share/urg_node_msgs/package.xml
+[22.767s] Invoked command in '/home/breath/f1tenth_ws/build/urg_node_msgs' returned '0': /usr/bin/cmake --install /home/breath/f1tenth_ws/build/urg_node_msgs

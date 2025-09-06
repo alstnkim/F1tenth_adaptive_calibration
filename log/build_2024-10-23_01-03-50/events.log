@@ -1,0 +1,95 @@
+[0.000000] (-) TimerEvent: {}
+[0.002243] (-) JobUnselected: {'identifier': 'ackermann_msgs'}
+[0.002402] (-) JobUnselected: {'identifier': 'ackermann_mux'}
+[0.002454] (-) JobUnselected: {'identifier': 'asio_cmake_module'}
+[0.002490] (-) JobUnselected: {'identifier': 'control_msgs'}
+[0.002521] (-) JobUnselected: {'identifier': 'diagnostic_updater'}
+[0.002551] (-) JobUnselected: {'identifier': 'f1tenth_stack'}
+[0.002581] (-) JobUnselected: {'identifier': 'icra_pure_pursuit'}
+[0.002609] (-) JobUnselected: {'identifier': 'io_context'}
+[0.002637] (-) JobUnselected: {'identifier': 'joy'}
+[0.002666] (-) JobUnselected: {'identifier': 'joy_linux'}
+[0.002694] (-) JobUnselected: {'identifier': 'joy_teleop'}
+[0.002722] (-) JobUnselected: {'identifier': 'key_teleop'}
+[0.002750] (-) JobUnselected: {'identifier': 'laser_proc'}
+[0.002781] (-) JobUnselected: {'identifier': 'mouse_teleop'}
+[0.002809] (-) JobUnselected: {'identifier': 'particle_filter'}
+[0.002839] (-) JobUnselected: {'identifier': 'pure_pursuit'}
+[0.002868] (-) JobUnselected: {'identifier': 'range_lib'}
+[0.002897] (-) JobUnselected: {'identifier': 'rosapi'}
+[0.002924] (-) JobUnselected: {'identifier': 'rosapi_msgs'}
+[0.002977] (-) JobUnselected: {'identifier': 'rosbridge_library'}
+[0.003018] (-) JobUnselected: {'identifier': 'rosbridge_msgs'}
+[0.003047] (-) JobUnselected: {'identifier': 'rosbridge_server'}
+[0.003075] (-) JobUnselected: {'identifier': 'rosbridge_suite'}
+[0.003104] (-) JobUnselected: {'identifier': 'rosbridge_test_msgs'}
+[0.003131] (-) JobUnselected: {'identifier': 'sdl2_vendor'}
+[0.003160] (-) JobUnselected: {'identifier': 'serial_driver'}
+[0.003188] (-) JobUnselected: {'identifier': 'spacenav'}
+[0.003216] (-) JobUnselected: {'identifier': 'teleop_tools'}
+[0.003244] (-) JobUnselected: {'identifier': 'teleop_tools_msgs'}
+[0.003271] (-) JobUnselected: {'identifier': 'test_interface_files'}
+[0.003298] (-) JobUnselected: {'identifier': 'test_msgs'}
+[0.003325] (-) JobUnselected: {'identifier': 'udp_driver'}
+[0.003351] (-) JobUnselected: {'identifier': 'udp_msgs'}
+[0.003379] (-) JobUnselected: {'identifier': 'urg_c'}
+[0.003406] (-) JobUnselected: {'identifier': 'urg_node'}
+[0.003434] (-) JobUnselected: {'identifier': 'urg_node_msgs'}
+[0.003462] (-) JobUnselected: {'identifier': 'vesc'}
+[0.003488] (-) JobUnselected: {'identifier': 'vesc_ackermann'}
+[0.003515] (-) JobUnselected: {'identifier': 'vesc_driver'}
+[0.003542] (-) JobUnselected: {'identifier': 'vesc_msgs'}
+[0.003570] (-) JobUnselected: {'identifier': 'waypoint_generator'}
+[0.003598] (-) JobUnselected: {'identifier': 'wiimote'}
+[0.003626] (-) JobUnselected: {'identifier': 'wiimote_msgs'}
+[0.003669] (stanley_avoidance) JobQueued: {'identifier': 'stanley_avoidance', 'dependencies': OrderedDict([('ackermann_msgs', '/home/breath/f1tenth_ws/install/ackermann_msgs')])}
+[0.003740] (stanley_avoidance) JobStarted: {'identifier': 'stanley_avoidance'}
+[0.100733] (-) TimerEvent: {}
+[0.201595] (-) TimerEvent: {}
+[0.302257] (-) TimerEvent: {}
+[0.402898] (-) TimerEvent: {}
+[0.503471] (-) TimerEvent: {}
+[0.604084] (-) TimerEvent: {}
+[0.704944] (-) TimerEvent: {}
+[0.805760] (-) TimerEvent: {}
+[0.906453] (-) TimerEvent: {}
+[1.007686] (-) TimerEvent: {}
+[1.108312] (-) TimerEvent: {}
+[1.208883] (-) TimerEvent: {}
+[1.309521] (-) TimerEvent: {}
+[1.410128] (-) TimerEvent: {}
+[1.510757] (-) TimerEvent: {}
+[1.611360] (-) TimerEvent: {}
+[1.647301] (stanley_avoidance) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/stanley_avoidance', 'build', '--build-base', '/home/breath/f1tenth_ws/build/stanley_avoidance/build', 'install', '--record', '/home/breath/f1tenth_ws/build/stanley_avoidance/install.log', '--install-scripts', '$base/lib/stanley_avoidance', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/breath/f1tenth_ws/src/stanley_avoidance', 'env': {'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'breath', 'LC_TIME': 'ko_KR.UTF-8', 'SSH_AGENT_PID': '2620', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/breath/f1tenth_ws/install/ackermann_msgs/lib:/usr/local/cuda-11.4/lib64:/home/breath/f1tenth_ws/install/wiimote/lib:/home/breath/f1tenth_ws/install/wiimote_msgs/lib:/home/breath/f1tenth_ws/install/vesc_driver/lib:/home/breath/f1tenth_ws/install/vesc_ackermann/lib:/home/breath/f1tenth_ws/install/vesc_msgs/lib:/home/breath/f1tenth_ws/install/urg_node/lib:/home/breath/f1tenth_ws/install/urg_node_msgs/lib:/home/breath/f1tenth_ws/install/urg_c/lib:/home/breath/f1tenth_ws/install/udp_driver/lib:/home/breath/f1tenth_ws/install/serial_driver/lib:/home/breath/f1tenth_ws/install/io_context/lib:/home/breath/f1tenth_ws/install/udp_msgs/lib:/home/breath/f1tenth_ws/install/test_msgs/lib:/home/breath/f1tenth_ws/install/teleop_tools_msgs/lib:/home/breath/f1tenth_ws/install/spacenav/lib:/home/breath/f1tenth_ws/install/joy/lib:/home/breath/f1tenth_ws/install/rosbridge_test_msgs/lib:/home/breath/f1tenth_ws/install/rosbridge_msgs/lib:/home/breath/f1tenth_ws/install/rosapi_msgs/lib:/home/breath/f1tenth_ws/install/laser_proc/lib:/home/breath/f1tenth_ws/install/diagnostic_updater/lib:/home/breath/f1tenth_ws/install/control_msgs/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib:/usr/local/cuda-11.4/lib64', 'HOME': '/home/breath', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'ko_KR.UTF-8', 'MANAGERPID': '1658', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator21a9d5db22c73a993ff0b42f64b396873', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '13233', 'IM_CONFIG_PHASE': '1', 'COLCON_PREFIX_PATH': '/home/breath/f1tenth_ws/install', 'ROS_DISTRO': 'foxy', 'LOGNAME': 'breath', 'JOURNAL_STREAM': '8:54971', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'breath', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'WINDOWPATH': '2', 'PATH': '/usr/local/cuda-11.4/bin:/home/breath/f1tenth_ws/install/urg_c/bin:/home/breath/f1tenth_ws/install/range_lib/bin:/opt/ros/foxy/bin:/usr/local/cuda-11.4/bin:/home/breath/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'SESSION_MANAGER': 'local/breath-desktop:@/tmp/.ICE-unix/2666,unix/breath-desktop:/tmp/.ICE-unix/2666', 'INVOCATION_ID': '3da4472099f84bd69966be4a53bee257', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'ko_KR.UTF-8', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'ko_KR.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/breath/f1tenth_ws/install/icra_pure_pursuit:/home/breath/f1tenth_ws/install/wiimote:/home/breath/f1tenth_ws/install/wiimote_msgs:/home/breath/f1tenth_ws/install/waypoint_generator:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/vesc:/home/breath/f1tenth_ws/install/vesc_driver:/home/breath/f1tenth_ws/install/vesc_ackermann:/home/breath/f1tenth_ws/install/vesc_msgs:/home/breath/f1tenth_ws/install/urg_node:/home/breath/f1tenth_ws/install/urg_node_msgs:/home/breath/f1tenth_ws/install/urg_c:/home/breath/f1tenth_ws/install/udp_driver:/home/breath/f1tenth_ws/install/serial_driver:/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/spacenav:/home/breath/f1tenth_ws/install/joy:/home/breath/f1tenth_ws/install/sdl2_vendor:/home/breath/f1tenth_ws/install/rosbridge_test_msgs:/home/breath/f1tenth_ws/install/rosbridge_suite:/home/breath/f1tenth_ws/install/rosbridge_server:/home/breath/f1tenth_ws/install/rosbridge_msgs:/home/breath/f1tenth_ws/install/rosapi:/home/breath/f1tenth_ws/install/rosbridge_library:/home/breath/f1tenth_ws/install/rosapi_msgs:/home/breath/f1tenth_ws/install/pure_pursuit:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/laser_proc:/home/breath/f1tenth_ws/install/key_teleop:/home/breath/f1tenth_ws/install/joy_linux:/home/breath/f1tenth_ws/install/ackermann_mux:/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/control_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:/home/breath/f1tenth_ws/install/ackermann_msgs:/opt/ros/foxy', 'SHELL': '/bin/bash', 'LC_NAME': 'ko_KR.UTF-8', 'TERMINATOR_UUID': 'urn:uuid:baf92ba2-e7ff-4971-8e15-b973cc159486', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'ko_KR.UTF-8', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', 'LC_IDENTIFICATION': 'ko_KR.UTF-8', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/breath/f1tenth_ws/build/stanley_avoidance', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/breath/f1tenth_ws/build/stanley_avoidance/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/breath/f1tenth_ws/install/stanley_avoidance/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/ackermann_msgs/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/icra_pure_pursuit/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/wiimote_msgs/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/f1tenth_stack/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/vesc_msgs/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/urg_node_msgs/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/udp_msgs/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/test_msgs/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/joy_teleop/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/teleop_tools_msgs/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/stanley_avoidance/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/rosbridge_test_msgs/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/rosbridge_server/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/rosbridge_msgs/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/rosapi/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/rosbridge_library/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/rosapi_msgs/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/particle_filter/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/mouse_teleop/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/key_teleop/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/diagnostic_updater/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/control_msgs/lib/python3.8/site-packages:/opt/ros/foxy/lib/python3.8/site-packages', 'LC_NUMERIC': 'ko_KR.UTF-8', 'LC_PAPER': 'ko_KR.UTF-8', 'COLCON': '1', 'VTE_VERSION': '6003', 'CMAKE_PREFIX_PATH': '/home/breath/f1tenth_ws/install/ackermann_msgs:/home/breath/f1tenth_ws/install/icra_pure_pursuit:/home/breath/f1tenth_ws/install/wiimote:/home/breath/f1tenth_ws/install/wiimote_msgs:/home/breath/f1tenth_ws/install/waypoint_generator:/home/breath/f1tenth_ws/install/vesc:/home/breath/f1tenth_ws/install/vesc_driver:/home/breath/f1tenth_ws/install/vesc_ackermann:/home/breath/f1tenth_ws/install/vesc_msgs:/home/breath/f1tenth_ws/install/urg_node:/home/breath/f1tenth_ws/install/urg_node_msgs:/home/breath/f1tenth_ws/install/urg_c:/home/breath/f1tenth_ws/install/udp_driver:/home/breath/f1tenth_ws/install/serial_driver:/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/spacenav:/home/breath/f1tenth_ws/install/joy:/home/breath/f1tenth_ws/install/sdl2_vendor:/home/breath/f1tenth_ws/install/rosbridge_test_msgs:/home/breath/f1tenth_ws/install/rosbridge_suite:/home/breath/f1tenth_ws/install/rosbridge_server:/home/breath/f1tenth_ws/install/rosbridge_msgs:/home/breath/f1tenth_ws/install/rosapi:/home/breath/f1tenth_ws/install/rosbridge_library:/home/breath/f1tenth_ws/install/rosapi_msgs:/home/breath/f1tenth_ws/install/range_lib:/home/breath/f1tenth_ws/install/pure_pursuit:/home/breath/f1tenth_ws/install/laser_proc:/home/breath/f1tenth_ws/install/joy_linux:/home/breath/f1tenth_ws/install/ackermann_mux:/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/control_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:/opt/ros/foxy:/opt/ros/foxy'}, 'shell': False}
+[1.713143] (-) TimerEvent: {}
+[1.813804] (-) TimerEvent: {}
+[1.914368] (-) TimerEvent: {}
+[2.015002] (-) TimerEvent: {}
+[2.115553] (-) TimerEvent: {}
+[2.130992] (stanley_avoidance) StdoutLine: {'line': b'running egg_info\n'}
+[2.132625] (stanley_avoidance) StdoutLine: {'line': b'writing ../../build/stanley_avoidance/stanley_avoidance.egg-info/PKG-INFO\n'}
+[2.133305] (stanley_avoidance) StdoutLine: {'line': b'writing dependency_links to ../../build/stanley_avoidance/stanley_avoidance.egg-info/dependency_links.txt\n'}
+[2.134464] (stanley_avoidance) StdoutLine: {'line': b'writing entry points to ../../build/stanley_avoidance/stanley_avoidance.egg-info/entry_points.txt\n'}
+[2.134885] (stanley_avoidance) StdoutLine: {'line': b'writing requirements to ../../build/stanley_avoidance/stanley_avoidance.egg-info/requires.txt\n'}
+[2.135493] (stanley_avoidance) StdoutLine: {'line': b'writing top-level names to ../../build/stanley_avoidance/stanley_avoidance.egg-info/top_level.txt\n'}
+[2.202729] (stanley_avoidance) StdoutLine: {'line': b"reading manifest file '../../build/stanley_avoidance/stanley_avoidance.egg-info/SOURCES.txt'\n"}
+[2.204385] (stanley_avoidance) StdoutLine: {'line': b"writing manifest file '../../build/stanley_avoidance/stanley_avoidance.egg-info/SOURCES.txt'\n"}
+[2.204794] (stanley_avoidance) StdoutLine: {'line': b'running build\n'}
+[2.204987] (stanley_avoidance) StdoutLine: {'line': b'running build_py\n'}
+[2.205186] (stanley_avoidance) StdoutLine: {'line': b'copying stanley_avoidance/stanley_avoidance.py -> /home/breath/f1tenth_ws/build/stanley_avoidance/build/lib/stanley_avoidance\n'}
+[2.205770] (stanley_avoidance) StdoutLine: {'line': b'running install\n'}
+[2.207979] (stanley_avoidance) StdoutLine: {'line': b'running install_lib\n'}
+[2.209837] (stanley_avoidance) StdoutLine: {'line': b'copying /home/breath/f1tenth_ws/build/stanley_avoidance/build/lib/stanley_avoidance/stanley_avoidance.py -> /home/breath/f1tenth_ws/install/stanley_avoidance/lib/python3.8/site-packages/stanley_avoidance\n'}
+[2.212465] (stanley_avoidance) StdoutLine: {'line': b'byte-compiling /home/breath/f1tenth_ws/install/stanley_avoidance/lib/python3.8/site-packages/stanley_avoidance/stanley_avoidance.py to stanley_avoidance.cpython-38.pyc\n'}
+[2.215757] (-) TimerEvent: {}
+[2.225349] (stanley_avoidance) StdoutLine: {'line': b'running install_data\n'}
+[2.225832] (stanley_avoidance) StdoutLine: {'line': b'running install_egg_info\n'}
+[2.230186] (stanley_avoidance) StdoutLine: {'line': b"removing '/home/breath/f1tenth_ws/install/stanley_avoidance/lib/python3.8/site-packages/stanley_avoidance-0.0.0-py3.8.egg-info' (and everything under it)\n"}
+[2.230917] (stanley_avoidance) StdoutLine: {'line': b'Copying ../../build/stanley_avoidance/stanley_avoidance.egg-info to /home/breath/f1tenth_ws/install/stanley_avoidance/lib/python3.8/site-packages/stanley_avoidance-0.0.0-py3.8.egg-info\n'}
+[2.232816] (stanley_avoidance) StdoutLine: {'line': b'running install_scripts\n'}
+[2.273619] (stanley_avoidance) StdoutLine: {'line': b'Installing stanley_avoidance script to /home/breath/f1tenth_ws/install/stanley_avoidance/lib/stanley_avoidance\n'}
+[2.274576] (stanley_avoidance) StdoutLine: {'line': b"writing list of installed files to '/home/breath/f1tenth_ws/build/stanley_avoidance/install.log'\n"}
+[2.315926] (-) TimerEvent: {}
+[2.353584] (stanley_avoidance) CommandEnded: {'returncode': 0}
+[2.379537] (stanley_avoidance) JobEnded: {'identifier': 'stanley_avoidance', 'rc': 0}
+[2.381034] (-) EventReactorShutdown: {}

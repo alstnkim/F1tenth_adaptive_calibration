@@ -1,0 +1,24 @@
+[3.048s] Invoking command in '/home/breath/f1tenth_ws/src/particle_filter': PYTHONPATH=/home/breath/f1tenth_ws/build/particle_filter/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/breath/f1tenth_ws/install/particle_filter/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../build/particle_filter build --build-base /home/breath/f1tenth_ws/build/particle_filter/build install --record /home/breath/f1tenth_ws/build/particle_filter/install.log --install-scripts $base/lib/particle_filter --single-version-externally-managed install_data
+[3.621s] running egg_info
+[3.622s] writing ../../build/particle_filter/particle_filter.egg-info/PKG-INFO
+[3.623s] writing dependency_links to ../../build/particle_filter/particle_filter.egg-info/dependency_links.txt
+[3.623s] writing entry points to ../../build/particle_filter/particle_filter.egg-info/entry_points.txt
+[3.623s] writing requirements to ../../build/particle_filter/particle_filter.egg-info/requires.txt
+[3.623s] writing top-level names to ../../build/particle_filter/particle_filter.egg-info/top_level.txt
+[3.688s] reading manifest file '../../build/particle_filter/particle_filter.egg-info/SOURCES.txt'
+[3.698s] writing manifest file '../../build/particle_filter/particle_filter.egg-info/SOURCES.txt'
+[3.698s] running build
+[3.698s] running build_py
+[3.699s] running install
+[3.700s] running install_lib
+[3.701s] running install_data
+[3.701s] copying maps/first.yaml -> /home/breath/f1tenth_ws/install/particle_filter/share/particle_filter/maps
+[3.701s] copying maps/first.pgm -> /home/breath/f1tenth_ws/install/particle_filter/share/particle_filter/maps
+[3.701s] copying config/localize.yaml -> /home/breath/f1tenth_ws/install/particle_filter/share/particle_filter/config
+[3.701s] running install_egg_info
+[3.707s] removing '/home/breath/f1tenth_ws/install/particle_filter/lib/python3.8/site-packages/particle_filter-0.2.0-py3.8.egg-info' (and everything under it)
+[3.707s] Copying ../../build/particle_filter/particle_filter.egg-info to /home/breath/f1tenth_ws/install/particle_filter/lib/python3.8/site-packages/particle_filter-0.2.0-py3.8.egg-info
+[3.708s] running install_scripts
+[3.780s] Installing particle_filter script to /home/breath/f1tenth_ws/install/particle_filter/lib/particle_filter
+[3.781s] writing list of installed files to '/home/breath/f1tenth_ws/build/particle_filter/install.log'
+[4.401s] Invoked command in '/home/breath/f1tenth_ws/src/particle_filter' returned '0': PYTHONPATH=/home/breath/f1tenth_ws/build/particle_filter/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/breath/f1tenth_ws/install/particle_filter/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../build/particle_filter build --build-base /home/breath/f1tenth_ws/build/particle_filter/build install --record /home/breath/f1tenth_ws/build/particle_filter/install.log --install-scripts $base/lib/particle_filter --single-version-externally-managed install_data

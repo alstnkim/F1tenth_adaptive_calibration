@@ -1,0 +1,6 @@
+Invoking command in '/home/breath/f1tenth_ws/build/laser_proc': /usr/bin/cmake /home/breath/f1tenth_ws/src/f1tenth_system/hardware/LiDAR/laser_proc -DCMAKE_INSTALL_PREFIX=/home/breath/f1tenth_ws/install/laser_proc
+Invoked command in '/home/breath/f1tenth_ws/build/laser_proc' returned '0': /usr/bin/cmake /home/breath/f1tenth_ws/src/f1tenth_system/hardware/LiDAR/laser_proc -DCMAKE_INSTALL_PREFIX=/home/breath/f1tenth_ws/install/laser_proc
+Invoking command in '/home/breath/f1tenth_ws/build/laser_proc': /usr/bin/cmake --build /home/breath/f1tenth_ws/build/laser_proc -- -j8 -l8
+Invoked command in '/home/breath/f1tenth_ws/build/laser_proc' returned '0': /usr/bin/cmake --build /home/breath/f1tenth_ws/build/laser_proc -- -j8 -l8
+Invoking command in '/home/breath/f1tenth_ws/build/laser_proc': /usr/bin/cmake --install /home/breath/f1tenth_ws/build/laser_proc
+Invoked command in '/home/breath/f1tenth_ws/build/laser_proc' returned '0': /usr/bin/cmake --install /home/breath/f1tenth_ws/build/laser_proc

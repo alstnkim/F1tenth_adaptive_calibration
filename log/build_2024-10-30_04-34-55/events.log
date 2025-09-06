@@ -1,0 +1,266 @@
+[0.000000] (-) TimerEvent: {}
+[0.000733] (-) JobUnselected: {'identifier': 'ackermann_msgs'}
+[0.001271] (-) JobUnselected: {'identifier': 'ackermann_mux'}
+[0.001596] (-) JobUnselected: {'identifier': 'asio_cmake_module'}
+[0.001804] (-) JobUnselected: {'identifier': 'control_msgs'}
+[0.001890] (-) JobUnselected: {'identifier': 'diagnostic_updater'}
+[0.001940] (-) JobUnselected: {'identifier': 'dummy_car'}
+[0.002086] (-) JobUnselected: {'identifier': 'f1tenth_stack'}
+[0.002159] (-) JobUnselected: {'identifier': 'icra_pure_pursuit'}
+[0.002199] (-) JobUnselected: {'identifier': 'io_context'}
+[0.002245] (-) JobUnselected: {'identifier': 'joy'}
+[0.002297] (-) JobUnselected: {'identifier': 'joy_linux'}
+[0.002332] (-) JobUnselected: {'identifier': 'joy_teleop'}
+[0.002364] (-) JobUnselected: {'identifier': 'key_teleop'}
+[0.002395] (-) JobUnselected: {'identifier': 'lane_follow'}
+[0.002448] (-) JobUnselected: {'identifier': 'laser_proc'}
+[0.002807] (-) JobUnselected: {'identifier': 'mouse_teleop'}
+[0.002872] (-) JobUnselected: {'identifier': 'opponent_predictor'}
+[0.002974] (-) JobUnselected: {'identifier': 'particle_filter'}
+[0.003032] (-) JobUnselected: {'identifier': 'range_lib'}
+[0.003081] (-) JobUnselected: {'identifier': 'rosapi'}
+[0.003130] (-) JobUnselected: {'identifier': 'rosapi_msgs'}
+[0.003164] (-) JobUnselected: {'identifier': 'rosbridge_library'}
+[0.003196] (-) JobUnselected: {'identifier': 'rosbridge_msgs'}
+[0.003243] (-) JobUnselected: {'identifier': 'rosbridge_server'}
+[0.003435] (-) JobUnselected: {'identifier': 'rosbridge_suite'}
+[0.003496] (-) JobUnselected: {'identifier': 'rosbridge_test_msgs'}
+[0.003593] (-) JobUnselected: {'identifier': 'sdl2_vendor'}
+[0.003647] (-) JobUnselected: {'identifier': 'serial_driver'}
+[0.003687] (-) JobUnselected: {'identifier': 'spacenav'}
+[0.003724] (-) JobUnselected: {'identifier': 'stanley_avoidance'}
+[0.003760] (-) JobUnselected: {'identifier': 'teleop_tools'}
+[0.003795] (-) JobUnselected: {'identifier': 'teleop_tools_msgs'}
+[0.003826] (-) JobUnselected: {'identifier': 'test_interface_files'}
+[0.003857] (-) JobUnselected: {'identifier': 'test_msgs'}
+[0.003887] (-) JobUnselected: {'identifier': 'udp_driver'}
+[0.003935] (-) JobUnselected: {'identifier': 'udp_msgs'}
+[0.004190] (-) JobUnselected: {'identifier': 'urg_c'}
+[0.004261] (-) JobUnselected: {'identifier': 'urg_node'}
+[0.004322] (-) JobUnselected: {'identifier': 'urg_node_msgs'}
+[0.004379] (-) JobUnselected: {'identifier': 'vesc'}
+[0.004434] (-) JobUnselected: {'identifier': 'vesc_ackermann'}
+[0.004490] (-) JobUnselected: {'identifier': 'vesc_driver'}
+[0.004538] (-) JobUnselected: {'identifier': 'vesc_msgs'}
+[0.004571] (-) JobUnselected: {'identifier': 'waypoint_generator'}
+[0.004602] (-) JobUnselected: {'identifier': 'wiimote'}
+[0.004633] (-) JobUnselected: {'identifier': 'wiimote_msgs'}
+[0.004703] (pure_pursuit) JobQueued: {'identifier': 'pure_pursuit', 'dependencies': OrderedDict([('ackermann_msgs', '/home/breath/f1tenth_ws/install/ackermann_msgs')])}
+[0.004767] (pure_pursuit) JobStarted: {'identifier': 'pure_pursuit'}
+[0.028737] (pure_pursuit) JobProgress: {'identifier': 'pure_pursuit', 'progress': 'cmake'}
+[0.030706] (pure_pursuit) JobProgress: {'identifier': 'pure_pursuit', 'progress': 'build'}
+[0.032015] (pure_pursuit) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/breath/f1tenth_ws/build/pure_pursuit', '--', '-j8', '-l8'], 'cwd': '/home/breath/f1tenth_ws/build/pure_pursuit', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'breath'), ('LC_TIME', 'ko_KR.UTF-8'), ('SSH_AGENT_PID', '2637'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/breath/f1tenth_ws/install/ackermann_msgs/lib:/usr/local/cuda-11.4/lib64'), ('HOME', '/home/breath'), ('OLDPWD', '/home/breath/f1tenth_ws/src/pure_pursuit/config'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/terminator.desktop'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'ko_KR.UTF-8'), ('MANAGERPID', '1843'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator21a9d5db22c73a993ff0b42f64b396873'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '4806'), ('IM_CONFIG_PHASE', '1'), ('LOGNAME', 'breath'), ('JOURNAL_STREAM', '8:58920'), ('_', '/usr/bin/colcon'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'breath'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('WINDOWPATH', '2'), ('PATH', '/usr/local/cuda-11.4/bin:/home/breath/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/breath-desktop:@/tmp/.ICE-unix/2680,unix/breath-desktop:/tmp/.ICE-unix/2680'), ('INVOCATION_ID', '2736271f67204038864f578da6499449'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'ko_KR.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'ko_KR.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/breath/f1tenth_ws/install/ackermann_msgs'), ('SHELL', '/bin/bash'), ('LC_NAME', 'ko_KR.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:47edf42d-795f-4180-a977-a1373c22d6ab'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'ko_KR.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'ko_KR.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/breath/f1tenth_ws/build/pure_pursuit'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('LC_NUMERIC', 'ko_KR.UTF-8'), ('PYTHONPATH', '/home/breath/f1tenth_ws/install/ackermann_msgs/lib/python3.8/site-packages'), ('LC_PAPER', 'ko_KR.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6003'), ('CMAKE_PREFIX_PATH', '/home/breath/f1tenth_ws/install/ackermann_msgs:/opt/ros/foxy')]), 'shell': False}
+[0.097599] (-) TimerEvent: {}
+[0.164241] (pure_pursuit) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target waypoint_visualizer\x1b[0m\n'}
+[0.170378] (pure_pursuit) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target pure_pursuit\x1b[0m\n'}
+[0.197727] (-) TimerEvent: {}
+[0.231416] (pure_pursuit) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/waypoint_visualizer.dir/src/waypoint_visualizer.cpp.o\x1b[0m\n'}
+[0.263634] (pure_pursuit) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/pure_pursuit.dir/src/pure_pursuit.cpp.o\x1b[0m\n'}
+[0.297881] (-) TimerEvent: {}
+[0.398735] (-) TimerEvent: {}
+[0.499747] (-) TimerEvent: {}
+[0.600360] (-) TimerEvent: {}
+[0.701080] (-) TimerEvent: {}
+[0.801775] (-) TimerEvent: {}
+[0.902488] (-) TimerEvent: {}
+[1.003097] (-) TimerEvent: {}
+[1.103729] (-) TimerEvent: {}
+[1.204351] (-) TimerEvent: {}
+[1.304957] (-) TimerEvent: {}
+[1.405614] (-) TimerEvent: {}
+[1.506304] (-) TimerEvent: {}
+[1.606929] (-) TimerEvent: {}
+[1.707552] (-) TimerEvent: {}
+[1.808188] (-) TimerEvent: {}
+[1.908814] (-) TimerEvent: {}
+[2.009424] (-) TimerEvent: {}
+[2.110006] (-) TimerEvent: {}
+[2.210589] (-) TimerEvent: {}
+[2.311227] (-) TimerEvent: {}
+[2.411851] (-) TimerEvent: {}
+[2.512476] (-) TimerEvent: {}
+[2.613118] (-) TimerEvent: {}
+[2.713814] (-) TimerEvent: {}
+[2.814450] (-) TimerEvent: {}
+[2.915101] (-) TimerEvent: {}
+[3.015764] (-) TimerEvent: {}
+[3.116425] (-) TimerEvent: {}
+[3.217064] (-) TimerEvent: {}
+[3.317737] (-) TimerEvent: {}
+[3.418385] (-) TimerEvent: {}
+[3.519036] (-) TimerEvent: {}
+[3.619879] (-) TimerEvent: {}
+[3.720510] (-) TimerEvent: {}
+[3.821155] (-) TimerEvent: {}
+[3.921794] (-) TimerEvent: {}
+[4.022434] (-) TimerEvent: {}
+[4.123078] (-) TimerEvent: {}
+[4.223727] (-) TimerEvent: {}
+[4.324371] (-) TimerEvent: {}
+[4.425207] (-) TimerEvent: {}
+[4.526682] (-) TimerEvent: {}
+[4.627536] (-) TimerEvent: {}
+[4.728177] (-) TimerEvent: {}
+[4.828792] (-) TimerEvent: {}
+[4.929571] (-) TimerEvent: {}
+[5.030118] (-) TimerEvent: {}
+[5.130724] (-) TimerEvent: {}
+[5.231366] (-) TimerEvent: {}
+[5.331998] (-) TimerEvent: {}
+[5.432641] (-) TimerEvent: {}
+[5.533317] (-) TimerEvent: {}
+[5.634084] (-) TimerEvent: {}
+[5.734759] (-) TimerEvent: {}
+[5.835415] (-) TimerEvent: {}
+[5.936042] (-) TimerEvent: {}
+[6.036829] (-) TimerEvent: {}
+[6.137511] (-) TimerEvent: {}
+[6.238439] (-) TimerEvent: {}
+[6.339623] (-) TimerEvent: {}
+[6.440288] (-) TimerEvent: {}
+[6.540893] (-) TimerEvent: {}
+[6.641492] (-) TimerEvent: {}
+[6.742106] (-) TimerEvent: {}
+[6.843080] (-) TimerEvent: {}
+[6.943841] (-) TimerEvent: {}
+[7.044439] (-) TimerEvent: {}
+[7.145084] (-) TimerEvent: {}
+[7.246998] (-) TimerEvent: {}
+[7.348041] (-) TimerEvent: {}
+[7.450301] (-) TimerEvent: {}
+[7.491383] (pure_pursuit) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX executable waypoint_visualizer\x1b[0m\n'}
+[7.550466] (-) TimerEvent: {}
+[7.651161] (-) TimerEvent: {}
+[7.752124] (-) TimerEvent: {}
+[7.854206] (-) TimerEvent: {}
+[7.855063] (pure_pursuit) StdoutLine: {'line': b'[ 75%] Built target waypoint_visualizer\n'}
+[7.954359] (-) TimerEvent: {}
+[8.055043] (-) TimerEvent: {}
+[8.155684] (-) TimerEvent: {}
+[8.256306] (-) TimerEvent: {}
+[8.357007] (-) TimerEvent: {}
+[8.457682] (-) TimerEvent: {}
+[8.558302] (-) TimerEvent: {}
+[8.658945] (-) TimerEvent: {}
+[8.759568] (-) TimerEvent: {}
+[8.860197] (-) TimerEvent: {}
+[8.960865] (-) TimerEvent: {}
+[9.061519] (-) TimerEvent: {}
+[9.162140] (-) TimerEvent: {}
+[9.262748] (-) TimerEvent: {}
+[9.363364] (-) TimerEvent: {}
+[9.463979] (-) TimerEvent: {}
+[9.564644] (-) TimerEvent: {}
+[9.665589] (-) TimerEvent: {}
+[9.766627] (-) TimerEvent: {}
+[9.867451] (-) TimerEvent: {}
+[9.968834] (-) TimerEvent: {}
+[10.069522] (-) TimerEvent: {}
+[10.170203] (-) TimerEvent: {}
+[10.271989] (-) TimerEvent: {}
+[10.372754] (-) TimerEvent: {}
+[10.473502] (-) TimerEvent: {}
+[10.574785] (-) TimerEvent: {}
+[10.675729] (-) TimerEvent: {}
+[10.776386] (-) TimerEvent: {}
+[10.877023] (-) TimerEvent: {}
+[10.977690] (-) TimerEvent: {}
+[11.078337] (-) TimerEvent: {}
+[11.178967] (-) TimerEvent: {}
+[11.279647] (-) TimerEvent: {}
+[11.380391] (-) TimerEvent: {}
+[11.481600] (-) TimerEvent: {}
+[11.582371] (-) TimerEvent: {}
+[11.682969] (-) TimerEvent: {}
+[11.783548] (-) TimerEvent: {}
+[11.884124] (-) TimerEvent: {}
+[11.984694] (-) TimerEvent: {}
+[12.085282] (-) TimerEvent: {}
+[12.185904] (-) TimerEvent: {}
+[12.286474] (-) TimerEvent: {}
+[12.387166] (-) TimerEvent: {}
+[12.487861] (-) TimerEvent: {}
+[12.588692] (-) TimerEvent: {}
+[12.689537] (-) TimerEvent: {}
+[12.790335] (-) TimerEvent: {}
+[12.891099] (-) TimerEvent: {}
+[12.991882] (-) TimerEvent: {}
+[13.092652] (-) TimerEvent: {}
+[13.193456] (-) TimerEvent: {}
+[13.294250] (-) TimerEvent: {}
+[13.394896] (-) TimerEvent: {}
+[13.495553] (-) TimerEvent: {}
+[13.596306] (-) TimerEvent: {}
+[13.696925] (-) TimerEvent: {}
+[13.797513] (-) TimerEvent: {}
+[13.898118] (-) TimerEvent: {}
+[13.998728] (-) TimerEvent: {}
+[14.099354] (-) TimerEvent: {}
+[14.199955] (-) TimerEvent: {}
+[14.300605] (-) TimerEvent: {}
+[14.401212] (-) TimerEvent: {}
+[14.501846] (-) TimerEvent: {}
+[14.602468] (-) TimerEvent: {}
+[14.703080] (-) TimerEvent: {}
+[14.803718] (-) TimerEvent: {}
+[14.904343] (-) TimerEvent: {}
+[15.005002] (-) TimerEvent: {}
+[15.105707] (-) TimerEvent: {}
+[15.206431] (-) TimerEvent: {}
+[15.307041] (-) TimerEvent: {}
+[15.407661] (-) TimerEvent: {}
+[15.508302] (-) TimerEvent: {}
+[15.609094] (-) TimerEvent: {}
+[15.710057] (-) TimerEvent: {}
+[15.810856] (-) TimerEvent: {}
+[15.911695] (-) TimerEvent: {}
+[16.012526] (-) TimerEvent: {}
+[16.113358] (-) TimerEvent: {}
+[16.214209] (-) TimerEvent: {}
+[16.314986] (-) TimerEvent: {}
+[16.415616] (-) TimerEvent: {}
+[16.484073] (pure_pursuit) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable pure_pursuit\x1b[0m\n'}
+[16.515778] (-) TimerEvent: {}
+[16.616415] (-) TimerEvent: {}
+[16.717049] (-) TimerEvent: {}
+[16.817832] (-) TimerEvent: {}
+[16.918435] (-) TimerEvent: {}
+[17.019048] (-) TimerEvent: {}
+[17.119702] (-) TimerEvent: {}
+[17.132639] (pure_pursuit) StdoutLine: {'line': b'[100%] Built target pure_pursuit\n'}
+[17.153948] (pure_pursuit) CommandEnded: {'returncode': 0}
+[17.208449] (pure_pursuit) JobProgress: {'identifier': 'pure_pursuit', 'progress': 'install'}
+[17.219910] (-) TimerEvent: {}
+[17.234623] (pure_pursuit) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/breath/f1tenth_ws/build/pure_pursuit'], 'cwd': '/home/breath/f1tenth_ws/build/pure_pursuit', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'breath'), ('LC_TIME', 'ko_KR.UTF-8'), ('SSH_AGENT_PID', '2637'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/breath/f1tenth_ws/install/ackermann_msgs/lib:/usr/local/cuda-11.4/lib64'), ('HOME', '/home/breath'), ('OLDPWD', '/home/breath/f1tenth_ws/src/pure_pursuit/config'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/terminator.desktop'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'ko_KR.UTF-8'), ('MANAGERPID', '1843'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator21a9d5db22c73a993ff0b42f64b396873'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '4806'), ('IM_CONFIG_PHASE', '1'), ('LOGNAME', 'breath'), ('JOURNAL_STREAM', '8:58920'), ('_', '/usr/bin/colcon'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'breath'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('WINDOWPATH', '2'), ('PATH', '/usr/local/cuda-11.4/bin:/home/breath/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/breath-desktop:@/tmp/.ICE-unix/2680,unix/breath-desktop:/tmp/.ICE-unix/2680'), ('INVOCATION_ID', '2736271f67204038864f578da6499449'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'ko_KR.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'ko_KR.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/breath/f1tenth_ws/install/ackermann_msgs'), ('SHELL', '/bin/bash'), ('LC_NAME', 'ko_KR.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:47edf42d-795f-4180-a977-a1373c22d6ab'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'ko_KR.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'ko_KR.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/breath/f1tenth_ws/build/pure_pursuit'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('LC_NUMERIC', 'ko_KR.UTF-8'), ('PYTHONPATH', '/home/breath/f1tenth_ws/install/ackermann_msgs/lib/python3.8/site-packages'), ('LC_PAPER', 'ko_KR.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6003'), ('CMAKE_PREFIX_PATH', '/home/breath/f1tenth_ws/install/ackermann_msgs:/opt/ros/foxy')]), 'shell': False}
+[17.251492] (pure_pursuit) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[17.252070] (pure_pursuit) StdoutLine: {'line': b'-- Installing: /home/breath/f1tenth_ws/install/pure_pursuit/lib/pure_pursuit/pure_pursuit\n'}
+[17.259520] (pure_pursuit) StdoutLine: {'line': b'-- Set runtime path of "/home/breath/f1tenth_ws/install/pure_pursuit/lib/pure_pursuit/pure_pursuit" to ""\n'}
+[17.260054] (pure_pursuit) StdoutLine: {'line': b'-- Installing: /home/breath/f1tenth_ws/install/pure_pursuit/lib/pure_pursuit/waypoint_visualizer\n'}
+[17.262995] (pure_pursuit) StdoutLine: {'line': b'-- Set runtime path of "/home/breath/f1tenth_ws/install/pure_pursuit/lib/pure_pursuit/waypoint_visualizer" to ""\n'}
+[17.263553] (pure_pursuit) StdoutLine: {'line': b'-- Up-to-date: /home/breath/f1tenth_ws/install/pure_pursuit/share/pure_pursuit/launch\n'}
+[17.263721] (pure_pursuit) StdoutLine: {'line': b'-- Up-to-date: /home/breath/f1tenth_ws/install/pure_pursuit/share/pure_pursuit/launch/sim_pure_pursuit.rviz\n'}
+[17.263863] (pure_pursuit) StdoutLine: {'line': b'-- Up-to-date: /home/breath/f1tenth_ws/install/pure_pursuit/share/pure_pursuit/launch/pure_pursuit.rviz\n'}
+[17.264079] (pure_pursuit) StdoutLine: {'line': b'-- Up-to-date: /home/breath/f1tenth_ws/install/pure_pursuit/share/pure_pursuit/launch/sim_pure_pursuit_launch.py\n'}
+[17.264270] (pure_pursuit) StdoutLine: {'line': b'-- Up-to-date: /home/breath/f1tenth_ws/install/pure_pursuit/share/pure_pursuit/launch/pure_pursuit_launch.py\n'}
+[17.264439] (pure_pursuit) StdoutLine: {'line': b'-- Up-to-date: /home/breath/f1tenth_ws/install/pure_pursuit/share/pure_pursuit/config\n'}
+[17.264642] (pure_pursuit) StdoutLine: {'line': b'-- Up-to-date: /home/breath/f1tenth_ws/install/pure_pursuit/share/pure_pursuit/config/sim_config.yaml\n'}
+[17.264845] (pure_pursuit) StdoutLine: {'line': b'-- Installing: /home/breath/f1tenth_ws/install/pure_pursuit/share/pure_pursuit/config/config.yaml\n'}
+[17.265041] (pure_pursuit) StdoutLine: {'line': b'-- Up-to-date: /home/breath/f1tenth_ws/install/pure_pursuit/share/ament_index/resource_index/package_run_dependencies/pure_pursuit\n'}
+[17.265171] (pure_pursuit) StdoutLine: {'line': b'-- Up-to-date: /home/breath/f1tenth_ws/install/pure_pursuit/share/ament_index/resource_index/parent_prefix_path/pure_pursuit\n'}
+[17.265294] (pure_pursuit) StdoutLine: {'line': b'-- Up-to-date: /home/breath/f1tenth_ws/install/pure_pursuit/share/pure_pursuit/environment/ament_prefix_path.sh\n'}
+[17.265445] (pure_pursuit) StdoutLine: {'line': b'-- Up-to-date: /home/breath/f1tenth_ws/install/pure_pursuit/share/pure_pursuit/environment/ament_prefix_path.dsv\n'}
+[17.265691] (pure_pursuit) StdoutLine: {'line': b'-- Up-to-date: /home/breath/f1tenth_ws/install/pure_pursuit/share/pure_pursuit/environment/path.sh\n'}
+[17.265851] (pure_pursuit) StdoutLine: {'line': b'-- Up-to-date: /home/breath/f1tenth_ws/install/pure_pursuit/share/pure_pursuit/environment/path.dsv\n'}
+[17.265991] (pure_pursuit) StdoutLine: {'line': b'-- Up-to-date: /home/breath/f1tenth_ws/install/pure_pursuit/share/pure_pursuit/local_setup.bash\n'}
+[17.266126] (pure_pursuit) StdoutLine: {'line': b'-- Up-to-date: /home/breath/f1tenth_ws/install/pure_pursuit/share/pure_pursuit/local_setup.sh\n'}
+[17.266250] (pure_pursuit) StdoutLine: {'line': b'-- Up-to-date: /home/breath/f1tenth_ws/install/pure_pursuit/share/pure_pursuit/local_setup.zsh\n'}
+[17.266371] (pure_pursuit) StdoutLine: {'line': b'-- Up-to-date: /home/breath/f1tenth_ws/install/pure_pursuit/share/pure_pursuit/local_setup.dsv\n'}
+[17.266488] (pure_pursuit) StdoutLine: {'line': b'-- Installing: /home/breath/f1tenth_ws/install/pure_pursuit/share/pure_pursuit/package.dsv\n'}
+[17.266602] (pure_pursuit) StdoutLine: {'line': b'-- Up-to-date: /home/breath/f1tenth_ws/install/pure_pursuit/share/ament_index/resource_index/packages/pure_pursuit\n'}
+[17.266718] (pure_pursuit) StdoutLine: {'line': b'-- Up-to-date: /home/breath/f1tenth_ws/install/pure_pursuit/share/pure_pursuit/cmake/pure_pursuitConfig.cmake\n'}
+[17.266832] (pure_pursuit) StdoutLine: {'line': b'-- Up-to-date: /home/breath/f1tenth_ws/install/pure_pursuit/share/pure_pursuit/cmake/pure_pursuitConfig-version.cmake\n'}
+[17.266952] (pure_pursuit) StdoutLine: {'line': b'-- Up-to-date: /home/breath/f1tenth_ws/install/pure_pursuit/share/pure_pursuit/package.xml\n'}
+[17.271077] (pure_pursuit) CommandEnded: {'returncode': 0}
+[17.320061] (-) TimerEvent: {}
+[17.356041] (pure_pursuit) JobEnded: {'identifier': 'pure_pursuit', 'rc': 0}
+[17.357530] (-) EventReactorShutdown: {}

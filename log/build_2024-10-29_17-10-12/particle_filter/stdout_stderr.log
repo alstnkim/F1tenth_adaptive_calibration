@@ -1,0 +1,16 @@
+running egg_info
+writing ../../build/particle_filter/particle_filter.egg-info/PKG-INFO
+writing dependency_links to ../../build/particle_filter/particle_filter.egg-info/dependency_links.txt
+writing entry points to ../../build/particle_filter/particle_filter.egg-info/entry_points.txt
+writing requirements to ../../build/particle_filter/particle_filter.egg-info/requires.txt
+writing top-level names to ../../build/particle_filter/particle_filter.egg-info/top_level.txt
+reading manifest file '../../build/particle_filter/particle_filter.egg-info/SOURCES.txt'
+writing manifest file '../../build/particle_filter/particle_filter.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+running install_data
+copying maps/ICCAS2024.pgm -> /home/breath/f1tenth_ws/install/particle_filter/share/particle_filter/maps
+copying maps/ICCAS2024.yaml -> /home/breath/f1tenth_ws/install/particle_filter/share/particle_filter/maps
+error: can't copy 'maps/legacy': doesn't exist or not a regular file

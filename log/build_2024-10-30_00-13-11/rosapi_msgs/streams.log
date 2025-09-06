@@ -1,0 +1,50 @@
+[0.113s] Invoking command in '/home/breath/f1tenth_ws/build/rosapi_msgs': CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/wiimote:/home/breath/f1tenth_ws/install/wiimote_msgs:/home/breath/f1tenth_ws/install/waypoint_generator:/home/breath/f1tenth_ws/install/vesc:/home/breath/f1tenth_ws/install/vesc_driver:/home/breath/f1tenth_ws/install/vesc_ackermann:/home/breath/f1tenth_ws/install/vesc_msgs:/home/breath/f1tenth_ws/install/urg_node:/home/breath/f1tenth_ws/install/urg_node_msgs:/home/breath/f1tenth_ws/install/urg_c:/home/breath/f1tenth_ws/install/udp_driver:/home/breath/f1tenth_ws/install/serial_driver:/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/spacenav:/home/breath/f1tenth_ws/install/joy:/home/breath/f1tenth_ws/install/sdl2_vendor:/home/breath/f1tenth_ws/install/rosbridge_test_msgs:/home/breath/f1tenth_ws/install/rosbridge_suite:/home/breath/f1tenth_ws/install/rosbridge_server:/home/breath/f1tenth_ws/install/rosbridge_msgs:/home/breath/f1tenth_ws/install/rosapi:/home/breath/f1tenth_ws/install/rosbridge_library:/home/breath/f1tenth_ws/install/rosapi_msgs:/home/breath/f1tenth_ws/install/range_lib:/home/breath/f1tenth_ws/install/pure_pursuit:/home/breath/f1tenth_ws/install/opponent_predictor:/home/breath/f1tenth_ws/install/laser_proc:/home/breath/f1tenth_ws/install/lane_follow:/home/breath/f1tenth_ws/install/joy_linux:/home/breath/f1tenth_ws/install/icra_pure_pursuit:/home/breath/f1tenth_ws/install/dummy_car:/home/breath/f1tenth_ws/install/ackermann_mux:/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/control_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:/home/breath/f1tenth_ws/install/ackermann_msgs::/opt/ros/foxy PS1=(raceline) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /usr/bin/cmake --build /home/breath/f1tenth_ws/build/rosapi_msgs -- -j8 -l8
+[0.472s] [  0%] Built target rosapi_msgs__cpp
+[0.492s] [ 12%] Built target rosapi_msgs__rosidl_generator_c
+[0.601s] [ 24%] Built target rosapi_msgs__rosidl_typesupport_cpp
+[0.651s] [ 36%] Built target rosapi_msgs__rosidl_typesupport_fastrtps_cpp
+[0.693s] [ 49%] Built target rosapi_msgs__rosidl_typesupport_introspection_cpp
+[0.717s] [ 61%] Built target rosapi_msgs__rosidl_typesupport_introspection_c
+[0.731s] [ 73%] Built target rosapi_msgs__rosidl_typesupport_c
+[0.745s] [ 85%] Built target rosapi_msgs__rosidl_typesupport_fastrtps_c
+[0.810s] [ 85%] Built target rosapi_msgs
+[0.892s] [ 85%] Built target rosapi_msgs__py
+[1.030s] [ 97%] Built target rosapi_msgs__python
+[1.140s] [ 98%] Built target rosapi_msgs__rosidl_typesupport_fastrtps_c__pyext
+[1.156s] [ 99%] Built target rosapi_msgs__rosidl_typesupport_introspection_c__pyext
+[1.216s] [100%] Built target rosapi_msgs__rosidl_typesupport_c__pyext
+[1.262s] Invoked command in '/home/breath/f1tenth_ws/build/rosapi_msgs' returned '0': CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/wiimote:/home/breath/f1tenth_ws/install/wiimote_msgs:/home/breath/f1tenth_ws/install/waypoint_generator:/home/breath/f1tenth_ws/install/vesc:/home/breath/f1tenth_ws/install/vesc_driver:/home/breath/f1tenth_ws/install/vesc_ackermann:/home/breath/f1tenth_ws/install/vesc_msgs:/home/breath/f1tenth_ws/install/urg_node:/home/breath/f1tenth_ws/install/urg_node_msgs:/home/breath/f1tenth_ws/install/urg_c:/home/breath/f1tenth_ws/install/udp_driver:/home/breath/f1tenth_ws/install/serial_driver:/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/spacenav:/home/breath/f1tenth_ws/install/joy:/home/breath/f1tenth_ws/install/sdl2_vendor:/home/breath/f1tenth_ws/install/rosbridge_test_msgs:/home/breath/f1tenth_ws/install/rosbridge_suite:/home/breath/f1tenth_ws/install/rosbridge_server:/home/breath/f1tenth_ws/install/rosbridge_msgs:/home/breath/f1tenth_ws/install/rosapi:/home/breath/f1tenth_ws/install/rosbridge_library:/home/breath/f1tenth_ws/install/rosapi_msgs:/home/breath/f1tenth_ws/install/range_lib:/home/breath/f1tenth_ws/install/pure_pursuit:/home/breath/f1tenth_ws/install/opponent_predictor:/home/breath/f1tenth_ws/install/laser_proc:/home/breath/f1tenth_ws/install/lane_follow:/home/breath/f1tenth_ws/install/joy_linux:/home/breath/f1tenth_ws/install/icra_pure_pursuit:/home/breath/f1tenth_ws/install/dummy_car:/home/breath/f1tenth_ws/install/ackermann_mux:/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/control_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:/home/breath/f1tenth_ws/install/ackermann_msgs::/opt/ros/foxy PS1=(raceline) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /usr/bin/cmake --build /home/breath/f1tenth_ws/build/rosapi_msgs -- -j8 -l8
+[1.466s] Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/colcon_parallel_executor/executor/parallel.py", line 75, in execute
+    loop.run_until_complete(future)
+  File "/usr/lib/python3.8/asyncio/base_events.py", line 603, in run_until_complete
+    self.run_forever()
+  File "/usr/lib/python3.8/asyncio/base_events.py", line 570, in run_forever
+    self._run_once()
+  File "/usr/lib/python3.8/asyncio/base_events.py", line 1823, in _run_once
+    event_list = self._selector.select(timeout)
+  File "/usr/lib/python3.8/selectors.py", line 468, in select
+    fd_event_list = self._selector.poll(timeout, max_ev)
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/colcon_core/executor/__init__.py", line 91, in __call__
+    rc = await self.task(*args, **kwargs)
+  File "/usr/lib/python3/dist-packages/colcon_core/task/__init__.py", line 93, in __call__
+    return await task_method(*args, **kwargs)
+  File "/usr/lib/python3/dist-packages/colcon_ros/task/ament_cmake/build.py", line 59, in build
+    rc = await extension.build(
+  File "/usr/lib/python3/dist-packages/colcon_cmake/task/cmake/build.py", line 110, in build
+    if await has_target(args.build_base, 'install'):
+  File "/usr/lib/python3/dist-packages/colcon_cmake/task/cmake/__init__.py", line 57, in has_target
+    return target in await get_makefile_targets(path)
+  File "/usr/lib/python3/dist-packages/colcon_cmake/task/cmake/__init__.py", line 77, in get_makefile_targets
+    output = await check_output([
+  File "/usr/lib/python3/dist-packages/colcon_core/subprocess.py", line 129, in check_output
+    assert not rc, f'Expected {args} to pass: {stderr_data}'
+AssertionError: Expected ['/usr/bin/cmake', '--build', '/home/breath/f1tenth_ws/build/rosapi_msgs', '--target', 'help'] to pass: make: *** wait: No child processes.  Stop.
+make: *** Waiting for unfinished jobs....
+make: *** wait: No child processes.  Stop.
+

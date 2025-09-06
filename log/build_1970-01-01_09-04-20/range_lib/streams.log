@@ -1,0 +1,19 @@
+[0.205s] Invoking command in '/home/breath/f1tenth_ws/build/range_lib': /usr/bin/cmake --build /home/breath/f1tenth_ws/build/range_lib -- -j8 -l8
+[0.255s] make: Warning: File 'Makefile' has modification time 1729409889 s in the future
+[0.324s] make[1]: Warning: File 'CMakeFiles/Makefile2' has modification time 1729409889 s in the future
+[0.324s] make[2]: Warning: File 'vendor/gflags/CMakeFiles/gflags_static.dir/flags.make' has modification time 1729409437 s in the future
+[0.324s] make[2]: Warning: File 'vendor/gflags/CMakeFiles/gflags_nothreads_static.dir/flags.make' has modification time 1729409437 s in the future
+[0.354s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.356s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.363s] make[2]: Warning: File 'vendor/gflags/CMakeFiles/gflags_static.dir/flags.make' has modification time 1729409436 s in the future
+[0.363s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.377s] make[2]: Warning: File 'vendor/gflags/CMakeFiles/gflags_nothreads_static.dir/flags.make' has modification time 1729409436 s in the future
+[0.377s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.410s] [ 41%] Built target gflags_static
+[0.410s] [ 66%] Built target gflags_nothreads_static
+[0.418s] make[2]: Warning: File 'CMakeFiles/range_lib.dir/flags.make' has modification time 1729409436 s in the future
+[0.467s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.472s] make[2]: Warning: File 'CMakeFiles/range_lib.dir/flags.make' has modification time 1729409436 s in the future
+[0.487s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.518s] make[1]: *** [CMakeFiles/Makefile2:99: CMakeFiles/range_lib.dir/all] Interrupt
+[0.518s] make: *** [Makefile:130: all] Interrupt

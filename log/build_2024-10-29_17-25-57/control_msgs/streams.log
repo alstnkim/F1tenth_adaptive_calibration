@@ -1,0 +1,15 @@
+[0.089s] Invoking command in '/home/breath/f1tenth_ws/build/control_msgs': /usr/bin/cmake --build /home/breath/f1tenth_ws/build/control_msgs -- -j8 -l8
+[0.204s] [  0%] Built target control_msgs__cpp
+[0.218s] [ 12%] Built target control_msgs__rosidl_generator_c
+[0.341s] [ 24%] Built target control_msgs__rosidl_typesupport_cpp
+[0.359s] [ 37%] Built target control_msgs__rosidl_typesupport_introspection_c
+[0.362s] [ 48%] Built target control_msgs__rosidl_typesupport_c
+[0.365s] [ 60%] Built target control_msgs__rosidl_typesupport_fastrtps_cpp
+[0.369s] [ 72%] Built target control_msgs__rosidl_typesupport_introspection_cpp
+[0.466s] [ 84%] Built target control_msgs__rosidl_typesupport_fastrtps_c
+[0.508s] [ 84%] Built target control_msgs
+[0.549s] [ 85%] Built target control_msgs__py
+[0.615s] [ 96%] Built target control_msgs__python
+[0.664s] [ 99%] Built target control_msgs__rosidl_typesupport_c__pyext
+[0.665s] [ 99%] Built target control_msgs__rosidl_typesupport_fastrtps_c__pyext
+[0.665s] [100%] Built target control_msgs__rosidl_typesupport_introspection_c__pyext

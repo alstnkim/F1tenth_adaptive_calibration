@@ -1,0 +1,15 @@
+/home/breath/f1tenth_ws/src/install/rosbridge_suite/share/ament_index/resource_index/package_run_dependencies/rosbridge_suite
+/home/breath/f1tenth_ws/src/install/rosbridge_suite/share/ament_index/resource_index/parent_prefix_path/rosbridge_suite
+/home/breath/f1tenth_ws/src/install/rosbridge_suite/share/rosbridge_suite/environment/ament_prefix_path.sh
+/home/breath/f1tenth_ws/src/install/rosbridge_suite/share/rosbridge_suite/environment/ament_prefix_path.dsv
+/home/breath/f1tenth_ws/src/install/rosbridge_suite/share/rosbridge_suite/environment/path.sh
+/home/breath/f1tenth_ws/src/install/rosbridge_suite/share/rosbridge_suite/environment/path.dsv
+/home/breath/f1tenth_ws/src/install/rosbridge_suite/share/rosbridge_suite/local_setup.bash
+/home/breath/f1tenth_ws/src/install/rosbridge_suite/share/rosbridge_suite/local_setup.sh
+/home/breath/f1tenth_ws/src/install/rosbridge_suite/share/rosbridge_suite/local_setup.zsh
+/home/breath/f1tenth_ws/src/install/rosbridge_suite/share/rosbridge_suite/local_setup.dsv
+/home/breath/f1tenth_ws/src/install/rosbridge_suite/share/rosbridge_suite/package.dsv
+/home/breath/f1tenth_ws/src/install/rosbridge_suite/share/ament_index/resource_index/packages/rosbridge_suite
+/home/breath/f1tenth_ws/src/install/rosbridge_suite/share/rosbridge_suite/cmake/rosbridge_suiteConfig.cmake
+/home/breath/f1tenth_ws/src/install/rosbridge_suite/share/rosbridge_suite/cmake/rosbridge_suiteConfig-version.cmake
+/home/breath/f1tenth_ws/src/install/rosbridge_suite/share/rosbridge_suite/package.xml

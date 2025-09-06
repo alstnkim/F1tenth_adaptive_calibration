@@ -1,0 +1,18 @@
+[2.308s] Invoking command in '/home/breath/f1tenth_ws/src/particle_filter': PYTHONPATH=/home/breath/f1tenth_ws/build/particle_filter/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/breath/f1tenth_ws/install/particle_filter/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../build/particle_filter build --build-base /home/breath/f1tenth_ws/build/particle_filter/build install --record /home/breath/f1tenth_ws/build/particle_filter/install.log --install-scripts $base/lib/particle_filter --single-version-externally-managed install_data
+[2.744s] running egg_info
+[2.745s] writing ../../build/particle_filter/particle_filter.egg-info/PKG-INFO
+[2.745s] writing dependency_links to ../../build/particle_filter/particle_filter.egg-info/dependency_links.txt
+[2.746s] writing entry points to ../../build/particle_filter/particle_filter.egg-info/entry_points.txt
+[2.746s] writing requirements to ../../build/particle_filter/particle_filter.egg-info/requires.txt
+[2.746s] writing top-level names to ../../build/particle_filter/particle_filter.egg-info/top_level.txt
+[2.804s] reading manifest file '../../build/particle_filter/particle_filter.egg-info/SOURCES.txt'
+[2.807s] writing manifest file '../../build/particle_filter/particle_filter.egg-info/SOURCES.txt'
+[2.807s] running build
+[2.807s] running build_py
+[2.807s] running install
+[2.809s] running install_lib
+[2.812s] running install_data
+[2.812s] copying maps/ICCAS2024.pgm -> /home/breath/f1tenth_ws/install/particle_filter/share/particle_filter/maps
+[2.814s] copying maps/ICCAS2024.yaml -> /home/breath/f1tenth_ws/install/particle_filter/share/particle_filter/maps
+[2.814s] error: can't copy 'maps/legacy': doesn't exist or not a regular file
+[2.908s] Invoked command in '/home/breath/f1tenth_ws/src/particle_filter' returned '1': PYTHONPATH=/home/breath/f1tenth_ws/build/particle_filter/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/breath/f1tenth_ws/install/particle_filter/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../build/particle_filter build --build-base /home/breath/f1tenth_ws/build/particle_filter/build install --record /home/breath/f1tenth_ws/build/particle_filter/install.log --install-scripts $base/lib/particle_filter --single-version-externally-managed install_data

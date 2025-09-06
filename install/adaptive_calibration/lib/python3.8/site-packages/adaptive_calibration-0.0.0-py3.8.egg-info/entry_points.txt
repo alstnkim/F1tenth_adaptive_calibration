@@ -1,0 +1,3 @@
+[console_scripts]
+adaptive_calibration = adaptive_calibration.run:main
+

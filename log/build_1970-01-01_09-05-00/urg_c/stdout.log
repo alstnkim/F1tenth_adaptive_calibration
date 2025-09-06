@@ -1,0 +1,17 @@
+[ 29%] Built target urg_c
+[ 35%] Built target open_urg_sensor
+[ 41%] Built target sync_time_stamp
+[ 47%] Built target timeout_test
+[ 52%] Built target sensor_parameter
+[ 58%] Built target get_distance_intensity
+[ 67%] Built target get_distance
+[ 70%] Built target angle_convert_test
+[ 76%] Built target calculate_xy
+[ 88%] Built target get_multiecho
+[ 88%] Built target reboot_test
+[ 94%] Built target get_multiecho_intensity
+[100%] Built target find_port
+-- Install configuration: ""
+-- Up-to-date: /home/breath/f1tenth_ws/install/urg_c/lib/liburg_c.so
+-- Up-to-date: /home/breath/f1tenth_ws/install/urg_c/lib/libopen_urg_sensor.a
+-- Up-to-date: /home/breath/f1tenth_ws/install/urg_c/bin/angle_convert_test

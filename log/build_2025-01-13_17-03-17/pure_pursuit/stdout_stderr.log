@@ -1,0 +1,16 @@
+[35m[1mScanning dependencies of target pure_pursuit[0m
+[ 50%] Built target waypoint_visualizer
+[ 75%] [32mBuilding CXX object CMakeFiles/pure_pursuit.dir/src/pure_pursuit.cpp.o[0m
+[01m[K/home/breath/f1tenth_ws/src/pure_pursuit/src/pure_pursuit.cpp:[m[K In constructor ‘[01m[KPurePursuit::PurePursuit()[m[K’:
+[01m[K/home/breath/f1tenth_ws/src/pure_pursuit/src/pure_pursuit.cpp:31:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kpp_state_publisher_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcreate_publisher[m[K’?
+   31 |     [01;31m[Kpp_state_publisher_[m[K = this->create_publisher<std_msgs::msg::Bool>("/pure_pursuit/state", 10);
+      |     [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+      |     [32m[Kcreate_publisher[m[K
+[01m[K/home/breath/f1tenth_ws/src/pure_pursuit/src/pure_pursuit.cpp:[m[K In member function ‘[01m[Kvoid PurePursuit::odom_callback(nav_msgs::msg::Odometry_<std::allocator<void> >::ConstSharedPtr)[m[K’:
+[01m[K/home/breath/f1tenth_ws/src/pure_pursuit/src/pure_pursuit.cpp:329:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kpp_state_publisher_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcreate_publisher[m[K’?
+  329 |     [01;31m[Kpp_state_publisher_[m[K->publish(bool_msg);
+      |     [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+      |     [32m[Kcreate_publisher[m[K
+make[2]: *** [CMakeFiles/pure_pursuit.dir/build.make:63: CMakeFiles/pure_pursuit.dir/src/pure_pursuit.cpp.o] Error 1
+make[1]: *** [CMakeFiles/Makefile2:107: CMakeFiles/pure_pursuit.dir/all] Error 2
+make: *** [Makefile:141: all] Error 2

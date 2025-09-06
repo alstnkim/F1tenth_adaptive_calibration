@@ -1,0 +1,7 @@
+[01m[K/home/breath/f1tenth_ws/src/pure_pursuit/src/pure_pursuit.cpp:[m[K In member function ‘[01m[Kvoid PurePursuit::get_waypoint()[m[K’:
+[01m[K/home/breath/f1tenth_ws/src/pure_pursuit/src/pure_pursuit.cpp:181:22:[m[K [01;31m[Kerror: [m[K‘[01m[Kcurrent_yaw[m[K’ was not declared in this scope
+  181 |     double car_yaw = [01;31m[Kcurrent_yaw[m[K; // [예시: 이미 어딘가에서 계산된 차량의 yaw(rad)]
+      |                      [01;31m[K^~~~~~~~~~~[m[K
+make[2]: *** [CMakeFiles/pure_pursuit.dir/build.make:63: CMakeFiles/pure_pursuit.dir/src/pure_pursuit.cpp.o] Error 1
+make[1]: *** [CMakeFiles/Makefile2:107: CMakeFiles/pure_pursuit.dir/all] Error 2
+make: *** [Makefile:141: all] Error 2

@@ -1,0 +1,1 @@
+/usr/bin/cc    CMakeFiles/sensor_parameter.dir/current/samples/sensor_parameter.c.o  -o sensor_parameter  -Wl,-rpath,/home/breath/f1tenth_ws/src/build/urg_c: libopen_urg_sensor.a liburg_c.so -lrt -lm 

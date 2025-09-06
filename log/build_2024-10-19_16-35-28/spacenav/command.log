@@ -1,0 +1,6 @@
+Invoking command in '/home/breath/f1tenth_ws/build/spacenav': /usr/bin/cmake /home/breath/f1tenth_ws/src/f1tenth_system/drivers/joystick_drivers/spacenav -DCMAKE_INSTALL_PREFIX=/home/breath/f1tenth_ws/install/spacenav
+Invoked command in '/home/breath/f1tenth_ws/build/spacenav' returned '0': /usr/bin/cmake /home/breath/f1tenth_ws/src/f1tenth_system/drivers/joystick_drivers/spacenav -DCMAKE_INSTALL_PREFIX=/home/breath/f1tenth_ws/install/spacenav
+Invoking command in '/home/breath/f1tenth_ws/build/spacenav': /usr/bin/cmake --build /home/breath/f1tenth_ws/build/spacenav -- -j8 -l8
+Invoked command in '/home/breath/f1tenth_ws/build/spacenav' returned '0': /usr/bin/cmake --build /home/breath/f1tenth_ws/build/spacenav -- -j8 -l8
+Invoking command in '/home/breath/f1tenth_ws/build/spacenav': /usr/bin/cmake --install /home/breath/f1tenth_ws/build/spacenav
+Invoked command in '/home/breath/f1tenth_ws/build/spacenav' returned '0': /usr/bin/cmake --install /home/breath/f1tenth_ws/build/spacenav

@@ -1,0 +1,67 @@
+-- Found ament_cmake_auto: 0.9.12 (/opt/ros/foxy/share/ament_cmake_auto/cmake)
+-- Using PYTHON_EXECUTABLE: /usr/bin/python3
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 1.0.4 (/opt/ros/foxy/share/rmw_implementation_cmake/cmake)
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found ament_lint_auto: 0.9.8 (/opt/ros/foxy/share/ament_lint_auto/cmake)
+-- Found gtest sources under '/opt/ros/foxy/src/gtest_vendor': C++ tests using 'Google Test' will be built
+-- Added test 'copyright' to check source files copyright and LICENSE
+-- Added test 'cppcheck' to perform static code analysis on C / C++ code
+-- Configured cppcheck include dirs: /home/breath/f1tenth_ws/src/f1tenth_system/drivers/transport_drivers/udp_driver/include
+-- Configured cppcheck exclude dirs and/or files: 
+-- Added test 'cpplint' to check C / C++ code against the Google style
+-- Configured cpplint exclude dirs and/or files: 
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'uncrustify' to check C / C++ code style
+-- Configured uncrustify additional arguments: 
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/breath/f1tenth_ws/build/udp_driver
+[  8%] Built target gtest_main
+[ 16%] Built target gtest
+[ 37%] Built target udp_receiver_node_exe
+[ 37%] Built target udp_driver
+[ 45%] Built target udp_sender_node_exe
+[ 58%] Built target udp_driver_nodes
+[ 66%] Built target test_udp_data
+[ 91%] Built target test_udp_driver_nodes
+[ 91%] Built target test_udp_driver
+[ 91%] Built target test_udp_socket
+[100%] Built target udp_bridge_node_exe
+-- Install configuration: ""
+-- Up-to-date: /home/breath/f1tenth_ws/install/udp_driver/lib/udp_driver/udp_receiver_node_exe
+-- Up-to-date: /home/breath/f1tenth_ws/install/udp_driver/lib/udp_driver/udp_sender_node_exe
+-- Up-to-date: /home/breath/f1tenth_ws/install/udp_driver/include
+-- Up-to-date: /home/breath/f1tenth_ws/install/udp_driver/include/udp_driver
+-- Up-to-date: /home/breath/f1tenth_ws/install/udp_driver/include/udp_driver/udp_receiver_node.hpp
+-- Up-to-date: /home/breath/f1tenth_ws/install/udp_driver/include/udp_driver/udp_driver.hpp
+-- Up-to-date: /home/breath/f1tenth_ws/install/udp_driver/include/udp_driver/udp_socket.hpp
+-- Up-to-date: /home/breath/f1tenth_ws/install/udp_driver/include/udp_driver/udp_sender_node.hpp
+-- Up-to-date: /home/breath/f1tenth_ws/install/udp_driver/include/udp_driver/visibility_control.hpp
+-- Up-to-date: /home/breath/f1tenth_ws/install/udp_driver/share/udp_driver/environment/library_path.sh
+-- Installing: /home/breath/f1tenth_ws/install/udp_driver/share/udp_driver/environment/library_path.dsv
+-- Up-to-date: /home/breath/f1tenth_ws/install/udp_driver/lib/libudp_driver.so
+-- Up-to-date: /home/breath/f1tenth_ws/install/udp_driver/lib/libudp_driver_nodes.so
+-- Up-to-date: /home/breath/f1tenth_ws/install/udp_driver/lib/udp_driver/udp_bridge_node_exe
+-- Up-to-date: /home/breath/f1tenth_ws/install/udp_driver/share/ament_index/resource_index/package_run_dependencies/udp_driver
+-- Up-to-date: /home/breath/f1tenth_ws/install/udp_driver/share/ament_index/resource_index/parent_prefix_path/udp_driver
+-- Up-to-date: /home/breath/f1tenth_ws/install/udp_driver/share/udp_driver/environment/ament_prefix_path.sh
+-- Installing: /home/breath/f1tenth_ws/install/udp_driver/share/udp_driver/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/breath/f1tenth_ws/install/udp_driver/share/udp_driver/environment/path.sh
+-- Installing: /home/breath/f1tenth_ws/install/udp_driver/share/udp_driver/environment/path.dsv
+-- Up-to-date: /home/breath/f1tenth_ws/install/udp_driver/share/udp_driver/local_setup.bash
+-- Up-to-date: /home/breath/f1tenth_ws/install/udp_driver/share/udp_driver/local_setup.sh
+-- Up-to-date: /home/breath/f1tenth_ws/install/udp_driver/share/udp_driver/local_setup.zsh
+-- Installing: /home/breath/f1tenth_ws/install/udp_driver/share/udp_driver/local_setup.dsv
+-- Installing: /home/breath/f1tenth_ws/install/udp_driver/share/udp_driver/package.dsv
+-- Up-to-date: /home/breath/f1tenth_ws/install/udp_driver/share/ament_index/resource_index/packages/udp_driver
+-- Up-to-date: /home/breath/f1tenth_ws/install/udp_driver/share/ament_index/resource_index/rclcpp_components/udp_driver
+-- Up-to-date: /home/breath/f1tenth_ws/install/udp_driver/share/udp_driver/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Up-to-date: /home/breath/f1tenth_ws/install/udp_driver/share/udp_driver/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Up-to-date: /home/breath/f1tenth_ws/install/udp_driver/share/udp_driver/cmake/ament_cmake_export_libraries-extras.cmake
+-- Up-to-date: /home/breath/f1tenth_ws/install/udp_driver/share/udp_driver/cmake/udp_driverConfig.cmake
+-- Up-to-date: /home/breath/f1tenth_ws/install/udp_driver/share/udp_driver/cmake/udp_driverConfig-version.cmake
+-- Up-to-date: /home/breath/f1tenth_ws/install/udp_driver/share/udp_driver/package.xml

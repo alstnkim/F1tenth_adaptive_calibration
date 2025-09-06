@@ -1,0 +1,143 @@
+[0.021s] Invoking command in '/home/breath/f1tenth_ws/build/urg_c': /usr/bin/cmake /home/breath/f1tenth_ws/src/f1tenth_system/hardware/LiDAR/urg_c -DCMAKE_INSTALL_PREFIX=/home/breath/f1tenth_ws/install/urg_c
+[3.583s] -- The C compiler identification is GNU 9.4.0
+[3.595s] -- The CXX compiler identification is GNU 9.4.0
+[3.601s] -- Check for working C compiler: /usr/bin/cc
+[3.602s] -- Check for working C compiler: /usr/bin/cc -- works
+[3.602s] -- Detecting C compiler ABI info
+[3.602s] -- Detecting C compiler ABI info - done
+[3.602s] -- Detecting C compile features
+[3.603s] -- Detecting C compile features - done
+[3.603s] -- Check for working CXX compiler: /usr/bin/c++
+[3.603s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[3.603s] -- Detecting CXX compiler ABI info
+[3.603s] -- Detecting CXX compiler ABI info - done
+[3.603s] -- Detecting CXX compile features
+[3.603s] -- Detecting CXX compile features - done
+[3.603s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[3.604s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[3.604s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[3.604s] -- Configuring done
+[3.604s] -- Generating done
+[3.604s] -- Build files have been written to: /home/breath/f1tenth_ws/build/urg_c
+[3.613s] Invoked command in '/home/breath/f1tenth_ws/build/urg_c' returned '0': /usr/bin/cmake /home/breath/f1tenth_ws/src/f1tenth_system/hardware/LiDAR/urg_c -DCMAKE_INSTALL_PREFIX=/home/breath/f1tenth_ws/install/urg_c
+[3.614s] Invoking command in '/home/breath/f1tenth_ws/build/urg_c': /usr/bin/cmake --build /home/breath/f1tenth_ws/build/urg_c -- -j8 -l8
+[11.067s] [35m[1mScanning dependencies of target urg_c[0m
+[11.068s] [  2%] [32mBuilding C object CMakeFiles/urg_c.dir/current/src/urg_sensor.c.o[0m
+[11.068s] [  5%] [32mBuilding C object CMakeFiles/urg_c.dir/current/src/urg_tcpclient.c.o[0m
+[11.068s] [  8%] [32mBuilding C object CMakeFiles/urg_c.dir/current/src/urg_time.c.o[0m
+[11.068s] [ 11%] [32mBuilding C object CMakeFiles/urg_c.dir/current/src/urg_serial_utils.c.o[0m
+[11.068s] [ 14%] [32mBuilding C object CMakeFiles/urg_c.dir/current/src/urg_serial.c.o[0m
+[11.068s] [ 17%] [32mBuilding C object CMakeFiles/urg_c.dir/current/src/urg_ring_buffer.c.o[0m
+[11.068s] [ 20%] [32mBuilding C object CMakeFiles/urg_c.dir/current/src/urg_connection.c.o[0m
+[11.069s] [ 23%] [32mBuilding C object CMakeFiles/urg_c.dir/current/src/urg_debug.c.o[0m
+[11.069s] [ 26%] [32mBuilding C object CMakeFiles/urg_c.dir/current/src/urg_utils.c.o[0m
+[11.069s] [ 29%] [32m[1mLinking C shared library liburg_c.so[0m
+[11.069s] [ 29%] Built target urg_c
+[11.069s] [35m[1mScanning dependencies of target open_urg_sensor[0m
+[11.069s] [ 32%] [32mBuilding C object CMakeFiles/open_urg_sensor.dir/current/samples/open_urg_sensor.c.o[0m
+[11.069s] [ 35%] [32m[1mLinking C static library libopen_urg_sensor.a[0m
+[11.069s] [ 35%] Built target open_urg_sensor
+[11.069s] [35m[1mScanning dependencies of target timeout_test[0m
+[11.070s] [ 38%] [32mBuilding C object CMakeFiles/timeout_test.dir/current/samples/timeout_test.c.o[0m
+[11.070s] [ 41%] [32m[1mLinking C executable timeout_test[0m
+[11.070s] [ 41%] Built target timeout_test
+[11.070s] [35m[1mScanning dependencies of target get_multiecho[0m
+[11.070s] [ 44%] [32mBuilding C object CMakeFiles/get_multiecho.dir/current/samples/get_multiecho.c.o[0m
+[11.070s] [ 47%] [32m[1mLinking C executable get_multiecho[0m
+[11.070s] [ 47%] Built target get_multiecho
+[11.070s] [35m[1mScanning dependencies of target get_multiecho_intensity[0m
+[11.070s] [ 50%] [32mBuilding C object CMakeFiles/get_multiecho_intensity.dir/current/samples/get_multiecho_intensity.c.o[0m
+[11.070s] [ 52%] [32m[1mLinking C executable get_multiecho_intensity[0m
+[11.071s] [ 52%] Built target get_multiecho_intensity
+[11.071s] [35m[1mScanning dependencies of target find_port[0m
+[11.071s] [ 55%] [32mBuilding C object CMakeFiles/find_port.dir/current/samples/find_port.c.o[0m
+[11.071s] [ 58%] [32m[1mLinking C executable find_port[0m
+[11.071s] [ 58%] Built target find_port
+[11.071s] [35m[1mScanning dependencies of target reboot_test[0m
+[11.071s] [ 61%] [32mBuilding C object CMakeFiles/reboot_test.dir/current/samples/reboot_test.c.o[0m
+[11.071s] [ 64%] [32m[1mLinking C executable reboot_test[0m
+[11.071s] [ 64%] Built target reboot_test
+[11.072s] [35m[1mScanning dependencies of target calculate_xy[0m
+[11.072s] [ 67%] [32mBuilding C object CMakeFiles/calculate_xy.dir/current/samples/calculate_xy.c.o[0m
+[11.072s] [ 70%] [32m[1mLinking C executable calculate_xy[0m
+[11.072s] [ 70%] Built target calculate_xy
+[11.079s] [35m[1mScanning dependencies of target angle_convert_test[0m
+[11.080s] [ 73%] [32mBuilding C object CMakeFiles/angle_convert_test.dir/current/samples/angle_convert_test.c.o[0m
+[11.081s] [ 76%] [32m[1mLinking C executable angle_convert_test[0m
+[11.081s] [ 76%] Built target angle_convert_test
+[11.081s] [35m[1mScanning dependencies of target get_distance[0m
+[11.081s] [ 79%] [32mBuilding C object CMakeFiles/get_distance.dir/current/samples/get_distance.c.o[0m
+[11.081s] [ 82%] [32m[1mLinking C executable get_distance[0m
+[11.081s] [ 82%] Built target get_distance
+[11.081s] [35m[1mScanning dependencies of target sensor_parameter[0m
+[11.082s] [ 85%] [32mBuilding C object CMakeFiles/sensor_parameter.dir/current/samples/sensor_parameter.c.o[0m
+[11.082s] [ 88%] [32m[1mLinking C executable sensor_parameter[0m
+[11.082s] [ 88%] Built target sensor_parameter
+[11.082s] [35m[1mScanning dependencies of target get_distance_intensity[0m
+[11.082s] [ 91%] [32mBuilding C object CMakeFiles/get_distance_intensity.dir/current/samples/get_distance_intensity.c.o[0m
+[11.082s] [ 94%] [32m[1mLinking C executable get_distance_intensity[0m
+[11.082s] [ 94%] Built target get_distance_intensity
+[11.082s] [35m[1mScanning dependencies of target sync_time_stamp[0m
+[11.082s] [ 97%] [32mBuilding C object CMakeFiles/sync_time_stamp.dir/current/samples/sync_time_stamp.c.o[0m
+[11.083s] [100%] [32m[1mLinking C executable sync_time_stamp[0m
+[11.083s] [100%] Built target sync_time_stamp
+[11.117s] Invoked command in '/home/breath/f1tenth_ws/build/urg_c' returned '0': /usr/bin/cmake --build /home/breath/f1tenth_ws/build/urg_c -- -j8 -l8
+[11.369s] Invoking command in '/home/breath/f1tenth_ws/build/urg_c': /usr/bin/cmake --install /home/breath/f1tenth_ws/build/urg_c
+[15.629s] -- Install configuration: ""
+[15.636s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/lib/liburg_c.so
+[15.637s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/lib/libopen_urg_sensor.a
+[15.637s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/bin/angle_convert_test
+[15.637s] -- Set runtime path of "/home/breath/f1tenth_ws/install/urg_c/bin/angle_convert_test" to ""
+[15.637s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/bin/calculate_xy
+[15.637s] -- Set runtime path of "/home/breath/f1tenth_ws/install/urg_c/bin/calculate_xy" to ""
+[15.638s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/bin/find_port
+[15.638s] -- Set runtime path of "/home/breath/f1tenth_ws/install/urg_c/bin/find_port" to ""
+[15.638s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/bin/get_distance
+[15.638s] -- Set runtime path of "/home/breath/f1tenth_ws/install/urg_c/bin/get_distance" to ""
+[15.638s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/bin/get_distance_intensity
+[15.638s] -- Set runtime path of "/home/breath/f1tenth_ws/install/urg_c/bin/get_distance_intensity" to ""
+[15.638s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/bin/get_multiecho
+[15.638s] -- Set runtime path of "/home/breath/f1tenth_ws/install/urg_c/bin/get_multiecho" to ""
+[15.639s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/bin/get_multiecho_intensity
+[15.639s] -- Set runtime path of "/home/breath/f1tenth_ws/install/urg_c/bin/get_multiecho_intensity" to ""
+[15.639s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/bin/reboot_test
+[15.639s] -- Set runtime path of "/home/breath/f1tenth_ws/install/urg_c/bin/reboot_test" to ""
+[15.639s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/bin/sensor_parameter
+[15.639s] -- Set runtime path of "/home/breath/f1tenth_ws/install/urg_c/bin/sensor_parameter" to ""
+[15.639s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/bin/sync_time_stamp
+[15.639s] -- Set runtime path of "/home/breath/f1tenth_ws/install/urg_c/bin/sync_time_stamp" to ""
+[15.639s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/bin/timeout_test
+[15.640s] -- Set runtime path of "/home/breath/f1tenth_ws/install/urg_c/bin/timeout_test" to ""
+[15.640s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/include
+[15.640s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/include/urg_c
+[15.641s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/include/urg_c/urg_errno.h
+[15.641s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/include/urg_c/urg_connection.h
+[15.642s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/include/urg_c/urg_debug.h
+[15.642s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/include/urg_c/urg_utils.h
+[15.642s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/include/urg_c/urg_serial_utils.h
+[15.642s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/include/urg_c/urg_time.h
+[15.642s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/include/urg_c/urg_detect_os.h
+[15.642s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/include/urg_c/urg_serial.h
+[15.642s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/include/urg_c/urg_sensor.h
+[15.642s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/include/urg_c/urg_tcpclient.h
+[15.642s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/include/urg_c/urg_ring_buffer.h
+[15.643s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/share/urg_c/environment/library_path.sh
+[15.643s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/share/urg_c/environment/library_path.dsv
+[15.643s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/share/ament_index/resource_index/package_run_dependencies/urg_c
+[15.643s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/share/ament_index/resource_index/parent_prefix_path/urg_c
+[15.643s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/share/urg_c/environment/ament_prefix_path.sh
+[15.643s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/share/urg_c/environment/ament_prefix_path.dsv
+[15.643s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/share/urg_c/environment/path.sh
+[15.643s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/share/urg_c/environment/path.dsv
+[15.643s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/share/urg_c/local_setup.bash
+[15.644s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/share/urg_c/local_setup.sh
+[15.644s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/share/urg_c/local_setup.zsh
+[15.644s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/share/urg_c/local_setup.dsv
+[15.644s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/share/urg_c/package.dsv
+[15.647s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/share/ament_index/resource_index/packages/urg_c
+[15.647s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/share/urg_c/cmake/ament_cmake_export_include_directories-extras.cmake
+[15.648s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/share/urg_c/cmake/ament_cmake_export_libraries-extras.cmake
+[15.648s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/share/urg_c/cmake/urg_cConfig.cmake
+[15.649s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/share/urg_c/cmake/urg_cConfig-version.cmake
+[15.649s] -- Installing: /home/breath/f1tenth_ws/install/urg_c/share/urg_c/package.xml
+[15.698s] Invoked command in '/home/breath/f1tenth_ws/build/urg_c' returned '0': /usr/bin/cmake --install /home/breath/f1tenth_ws/build/urg_c

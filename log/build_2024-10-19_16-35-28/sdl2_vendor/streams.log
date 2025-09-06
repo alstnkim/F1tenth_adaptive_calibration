@@ -1,0 +1,46 @@
+[0.023s] Invoking command in '/home/breath/f1tenth_ws/build/sdl2_vendor': /usr/bin/cmake /home/breath/f1tenth_ws/src/f1tenth_system/drivers/joystick_drivers/sdl2_vendor -DCMAKE_INSTALL_PREFIX=/home/breath/f1tenth_ws/install/sdl2_vendor
+[6.997s] -- The C compiler identification is GNU 9.4.0
+[7.001s] -- The CXX compiler identification is GNU 9.4.0
+[7.003s] -- Check for working C compiler: /usr/bin/cc
+[7.004s] -- Check for working C compiler: /usr/bin/cc -- works
+[7.004s] -- Detecting C compiler ABI info
+[7.004s] -- Detecting C compiler ABI info - done
+[7.004s] -- Detecting C compile features
+[7.004s] -- Detecting C compile features - done
+[7.004s] -- Check for working CXX compiler: /usr/bin/c++
+[7.004s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[7.004s] -- Detecting CXX compiler ABI info
+[7.005s] -- Detecting CXX compiler ABI info - done
+[7.005s] -- Detecting CXX compile features
+[7.005s] -- Detecting CXX compile features - done
+[7.005s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[7.005s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[7.005s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[7.005s] -- Configuring done
+[7.005s] -- Generating done
+[7.005s] -- Build files have been written to: /home/breath/f1tenth_ws/build/sdl2_vendor
+[7.043s] Invoked command in '/home/breath/f1tenth_ws/build/sdl2_vendor' returned '0': /usr/bin/cmake /home/breath/f1tenth_ws/src/f1tenth_system/drivers/joystick_drivers/sdl2_vendor -DCMAKE_INSTALL_PREFIX=/home/breath/f1tenth_ws/install/sdl2_vendor
+[7.048s] Invoking command in '/home/breath/f1tenth_ws/build/sdl2_vendor': /usr/bin/cmake --build /home/breath/f1tenth_ws/build/sdl2_vendor -- -j8 -l8
+[7.154s] Invoked command in '/home/breath/f1tenth_ws/build/sdl2_vendor' returned '0': /usr/bin/cmake --build /home/breath/f1tenth_ws/build/sdl2_vendor -- -j8 -l8
+[7.218s] Invoking command in '/home/breath/f1tenth_ws/build/sdl2_vendor': /usr/bin/cmake --install /home/breath/f1tenth_ws/build/sdl2_vendor
+[10.919s] -- Install configuration: ""
+[10.923s] -- Installing: /home/breath/f1tenth_ws/install/sdl2_vendor/share/sdl2_vendor/cmake
+[10.924s] -- Installing: /home/breath/f1tenth_ws/install/sdl2_vendor/share/sdl2_vendor/cmake/Modules
+[10.925s] -- Installing: /home/breath/f1tenth_ws/install/sdl2_vendor/share/sdl2_vendor/cmake/Modules/Findsdl2_custom.cmake
+[10.925s] -- Installing: /home/breath/f1tenth_ws/install/sdl2_vendor/share/ament_index/resource_index/package_run_dependencies/sdl2_vendor
+[10.925s] -- Installing: /home/breath/f1tenth_ws/install/sdl2_vendor/share/ament_index/resource_index/parent_prefix_path/sdl2_vendor
+[10.925s] -- Installing: /home/breath/f1tenth_ws/install/sdl2_vendor/share/sdl2_vendor/environment/ament_prefix_path.sh
+[10.925s] -- Installing: /home/breath/f1tenth_ws/install/sdl2_vendor/share/sdl2_vendor/environment/ament_prefix_path.dsv
+[10.925s] -- Installing: /home/breath/f1tenth_ws/install/sdl2_vendor/share/sdl2_vendor/environment/path.sh
+[10.926s] -- Installing: /home/breath/f1tenth_ws/install/sdl2_vendor/share/sdl2_vendor/environment/path.dsv
+[10.926s] -- Installing: /home/breath/f1tenth_ws/install/sdl2_vendor/share/sdl2_vendor/local_setup.bash
+[10.926s] -- Installing: /home/breath/f1tenth_ws/install/sdl2_vendor/share/sdl2_vendor/local_setup.sh
+[10.926s] -- Installing: /home/breath/f1tenth_ws/install/sdl2_vendor/share/sdl2_vendor/local_setup.zsh
+[10.926s] -- Installing: /home/breath/f1tenth_ws/install/sdl2_vendor/share/sdl2_vendor/local_setup.dsv
+[10.926s] -- Installing: /home/breath/f1tenth_ws/install/sdl2_vendor/share/sdl2_vendor/package.dsv
+[10.926s] -- Installing: /home/breath/f1tenth_ws/install/sdl2_vendor/share/ament_index/resource_index/packages/sdl2_vendor
+[10.926s] -- Installing: /home/breath/f1tenth_ws/install/sdl2_vendor/share/sdl2_vendor/cmake/sdl2_vendor-extras.cmake
+[10.926s] -- Installing: /home/breath/f1tenth_ws/install/sdl2_vendor/share/sdl2_vendor/cmake/sdl2_vendorConfig.cmake
+[10.927s] -- Installing: /home/breath/f1tenth_ws/install/sdl2_vendor/share/sdl2_vendor/cmake/sdl2_vendorConfig-version.cmake
+[10.927s] -- Installing: /home/breath/f1tenth_ws/install/sdl2_vendor/share/sdl2_vendor/package.xml
+[10.954s] Invoked command in '/home/breath/f1tenth_ws/build/sdl2_vendor' returned '0': /usr/bin/cmake --install /home/breath/f1tenth_ws/build/sdl2_vendor

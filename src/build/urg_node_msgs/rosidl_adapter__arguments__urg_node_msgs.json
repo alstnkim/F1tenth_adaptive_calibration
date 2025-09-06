@@ -1,0 +1,6 @@
+{
+  "package_name": "urg_node_msgs",
+  "non_idl_tuples": [
+    "/home/breath/f1tenth_ws/src/f1tenth_system/msgs/urg_node_msgs:msg/Status.msg"
+  ]
+}

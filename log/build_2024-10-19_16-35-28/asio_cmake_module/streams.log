@@ -1,0 +1,50 @@
+[0.086s] Invoking command in '/home/breath/f1tenth_ws/build/asio_cmake_module': /usr/bin/cmake /home/breath/f1tenth_ws/src/f1tenth_system/drivers/transport_drivers/asio_cmake_module -DCMAKE_INSTALL_PREFIX=/home/breath/f1tenth_ws/install/asio_cmake_module
+[0.248s] -- The C compiler identification is GNU 9.4.0
+[0.376s] -- The CXX compiler identification is GNU 9.4.0
+[0.384s] -- Check for working C compiler: /usr/bin/cc
+[0.536s] -- Check for working C compiler: /usr/bin/cc -- works
+[0.538s] -- Detecting C compiler ABI info
+[0.690s] -- Detecting C compiler ABI info - done
+[0.705s] -- Detecting C compile features
+[0.705s] -- Detecting C compile features - done
+[0.710s] -- Check for working CXX compiler: /usr/bin/c++
+[0.876s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[0.880s] -- Detecting CXX compiler ABI info
+[1.046s] -- Detecting CXX compiler ABI info - done
+[1.065s] -- Detecting CXX compile features
+[1.065s] -- Detecting CXX compile features - done
+[1.069s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[1.120s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[1.123s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.505s] -- Found ament_lint_auto: 0.9.8 (/opt/ros/foxy/share/ament_lint_auto/cmake)
+[1.656s] -- Added test 'copyright' to check source files copyright and LICENSE
+[1.660s] -- Added test 'lint_cmake' to check CMake code style
+[1.663s] -- Added test 'xmllint' to check XML markup files
+[1.668s] -- Configuring done
+[1.672s] -- Generating done
+[1.673s] -- Build files have been written to: /home/breath/f1tenth_ws/build/asio_cmake_module
+[1.691s] Invoked command in '/home/breath/f1tenth_ws/build/asio_cmake_module' returned '0': /usr/bin/cmake /home/breath/f1tenth_ws/src/f1tenth_system/drivers/transport_drivers/asio_cmake_module -DCMAKE_INSTALL_PREFIX=/home/breath/f1tenth_ws/install/asio_cmake_module
+[1.692s] Invoking command in '/home/breath/f1tenth_ws/build/asio_cmake_module': /usr/bin/cmake --build /home/breath/f1tenth_ws/build/asio_cmake_module -- -j8 -l8
+[3.211s] Invoked command in '/home/breath/f1tenth_ws/build/asio_cmake_module' returned '0': /usr/bin/cmake --build /home/breath/f1tenth_ws/build/asio_cmake_module -- -j8 -l8
+[3.326s] Invoking command in '/home/breath/f1tenth_ws/build/asio_cmake_module': /usr/bin/cmake --install /home/breath/f1tenth_ws/build/asio_cmake_module
+[4.292s] -- Install configuration: ""
+[4.293s] -- Installing: /home/breath/f1tenth_ws/install/asio_cmake_module/share/ament_index/resource_index/package_run_dependencies/asio_cmake_module
+[4.293s] -- Installing: /home/breath/f1tenth_ws/install/asio_cmake_module/share/ament_index/resource_index/parent_prefix_path/asio_cmake_module
+[4.293s] -- Installing: /home/breath/f1tenth_ws/install/asio_cmake_module/share/asio_cmake_module/environment/ament_prefix_path.sh
+[4.293s] -- Installing: /home/breath/f1tenth_ws/install/asio_cmake_module/share/asio_cmake_module/environment/ament_prefix_path.dsv
+[4.294s] -- Installing: /home/breath/f1tenth_ws/install/asio_cmake_module/share/asio_cmake_module/environment/path.sh
+[4.294s] -- Installing: /home/breath/f1tenth_ws/install/asio_cmake_module/share/asio_cmake_module/environment/path.dsv
+[4.294s] -- Installing: /home/breath/f1tenth_ws/install/asio_cmake_module/share/asio_cmake_module/local_setup.bash
+[4.294s] -- Installing: /home/breath/f1tenth_ws/install/asio_cmake_module/share/asio_cmake_module/local_setup.sh
+[4.294s] -- Installing: /home/breath/f1tenth_ws/install/asio_cmake_module/share/asio_cmake_module/local_setup.zsh
+[4.294s] -- Installing: /home/breath/f1tenth_ws/install/asio_cmake_module/share/asio_cmake_module/local_setup.dsv
+[4.294s] -- Installing: /home/breath/f1tenth_ws/install/asio_cmake_module/share/asio_cmake_module/package.dsv
+[4.295s] -- Installing: /home/breath/f1tenth_ws/install/asio_cmake_module/share/ament_index/resource_index/packages/asio_cmake_module
+[4.295s] -- Installing: /home/breath/f1tenth_ws/install/asio_cmake_module/share/asio_cmake_module/cmake/asio_cmake_module-extras.cmake
+[4.295s] -- Installing: /home/breath/f1tenth_ws/install/asio_cmake_module/share/asio_cmake_module/cmake/asio_cmake_moduleConfig.cmake
+[4.295s] -- Installing: /home/breath/f1tenth_ws/install/asio_cmake_module/share/asio_cmake_module/cmake/asio_cmake_moduleConfig-version.cmake
+[4.295s] -- Installing: /home/breath/f1tenth_ws/install/asio_cmake_module/share/asio_cmake_module/package.xml
+[4.295s] -- Up-to-date: /home/breath/f1tenth_ws/install/asio_cmake_module/share/asio_cmake_module/cmake
+[4.295s] -- Installing: /home/breath/f1tenth_ws/install/asio_cmake_module/share/asio_cmake_module/cmake/Modules
+[4.295s] -- Installing: /home/breath/f1tenth_ws/install/asio_cmake_module/share/asio_cmake_module/cmake/Modules/FindASIO.cmake
+[4.339s] Invoked command in '/home/breath/f1tenth_ws/build/asio_cmake_module' returned '0': /usr/bin/cmake --install /home/breath/f1tenth_ws/build/asio_cmake_module

@@ -1,0 +1,7 @@
+[0.088s] Invoking command in '/home/breath/f1tenth_ws/build/diagnostic_updater': PS1=(raceline) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /usr/bin/cmake --build /home/breath/f1tenth_ws/build/diagnostic_updater -- -j8 -l8
+[0.254s] [ 16%] Built target gtest
+[0.259s] [ 33%] Built target gtest_main
+[0.269s] [ 50%] Built target example
+[0.357s] [ 66%] Built target diagnostic_status_wrapper_test
+[0.401s] [ 83%] Built target status_msg_test
+[0.410s] [100%] Built target diagnostic_updater_test

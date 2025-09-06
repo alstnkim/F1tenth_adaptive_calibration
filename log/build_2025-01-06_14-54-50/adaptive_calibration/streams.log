@@ -1,0 +1,33 @@
+[1.430s] Invoking command in '/home/breath/f1tenth_ws/src/adaptive_calibration': PYTHONPATH=/home/breath/f1tenth_ws/build/adaptive_calibration/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/breath/f1tenth_ws/install/adaptive_calibration/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../build/adaptive_calibration build --build-base /home/breath/f1tenth_ws/build/adaptive_calibration/build install --record /home/breath/f1tenth_ws/build/adaptive_calibration/install.log --install-scripts $base/lib/adaptive_calibration --single-version-externally-managed install_data
+[1.876s] running egg_info
+[1.876s] creating ../../build/adaptive_calibration/adaptive_calibration.egg-info
+[1.877s] writing ../../build/adaptive_calibration/adaptive_calibration.egg-info/PKG-INFO
+[1.877s] writing dependency_links to ../../build/adaptive_calibration/adaptive_calibration.egg-info/dependency_links.txt
+[1.878s] writing entry points to ../../build/adaptive_calibration/adaptive_calibration.egg-info/entry_points.txt
+[1.878s] writing requirements to ../../build/adaptive_calibration/adaptive_calibration.egg-info/requires.txt
+[1.878s] writing top-level names to ../../build/adaptive_calibration/adaptive_calibration.egg-info/top_level.txt
+[1.882s] writing manifest file '../../build/adaptive_calibration/adaptive_calibration.egg-info/SOURCES.txt'
+[1.940s] reading manifest file '../../build/adaptive_calibration/adaptive_calibration.egg-info/SOURCES.txt'
+[1.941s] writing manifest file '../../build/adaptive_calibration/adaptive_calibration.egg-info/SOURCES.txt'
+[1.942s] running build
+[1.942s] running build_py
+[1.942s] creating /home/breath/f1tenth_ws/build/adaptive_calibration/build
+[1.943s] creating /home/breath/f1tenth_ws/build/adaptive_calibration/build/lib
+[1.945s] creating /home/breath/f1tenth_ws/build/adaptive_calibration/build/lib/adaptive_calibration
+[1.945s] copying adaptive_calibration/__init__.py -> /home/breath/f1tenth_ws/build/adaptive_calibration/build/lib/adaptive_calibration
+[1.945s] running install
+[1.946s] running install_lib
+[1.948s] creating /home/breath/f1tenth_ws/install/adaptive_calibration/lib/python3.8/site-packages/adaptive_calibration
+[1.948s] copying /home/breath/f1tenth_ws/build/adaptive_calibration/build/lib/adaptive_calibration/__init__.py -> /home/breath/f1tenth_ws/install/adaptive_calibration/lib/python3.8/site-packages/adaptive_calibration
+[1.949s] byte-compiling /home/breath/f1tenth_ws/install/adaptive_calibration/lib/python3.8/site-packages/adaptive_calibration/__init__.py to __init__.cpython-38.pyc
+[1.951s] running install_data
+[1.952s] creating /home/breath/f1tenth_ws/install/adaptive_calibration/share/ament_index
+[1.952s] creating /home/breath/f1tenth_ws/install/adaptive_calibration/share/ament_index/resource_index
+[1.952s] creating /home/breath/f1tenth_ws/install/adaptive_calibration/share/ament_index/resource_index/packages
+[1.953s] copying resource/adaptive_calibration -> /home/breath/f1tenth_ws/install/adaptive_calibration/share/ament_index/resource_index/packages
+[1.953s] copying package.xml -> /home/breath/f1tenth_ws/install/adaptive_calibration/share/adaptive_calibration
+[1.953s] running install_egg_info
+[1.956s] Copying ../../build/adaptive_calibration/adaptive_calibration.egg-info to /home/breath/f1tenth_ws/install/adaptive_calibration/lib/python3.8/site-packages/adaptive_calibration-0.0.0-py3.8.egg-info
+[1.959s] running install_scripts
+[1.994s] writing list of installed files to '/home/breath/f1tenth_ws/build/adaptive_calibration/install.log'
+[2.049s] Invoked command in '/home/breath/f1tenth_ws/src/adaptive_calibration' returned '0': PYTHONPATH=/home/breath/f1tenth_ws/build/adaptive_calibration/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/breath/f1tenth_ws/install/adaptive_calibration/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../build/adaptive_calibration build --build-base /home/breath/f1tenth_ws/build/adaptive_calibration/build install --record /home/breath/f1tenth_ws/build/adaptive_calibration/install.log --install-scripts $base/lib/adaptive_calibration --single-version-externally-managed install_data

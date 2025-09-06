@@ -1,0 +1,109 @@
+[0.104s] Invoking command in '/home/breath/f1tenth_ws/build/vesc_msgs': CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/wiimote:/home/breath/f1tenth_ws/install/wiimote_msgs:/home/breath/f1tenth_ws/install/waypoint_generator:/home/breath/f1tenth_ws/install/vesc:/home/breath/f1tenth_ws/install/vesc_driver:/home/breath/f1tenth_ws/install/vesc_ackermann:/home/breath/f1tenth_ws/install/vesc_msgs:/home/breath/f1tenth_ws/install/urg_node:/home/breath/f1tenth_ws/install/urg_node_msgs:/home/breath/f1tenth_ws/install/urg_c:/home/breath/f1tenth_ws/install/udp_driver:/home/breath/f1tenth_ws/install/serial_driver:/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop:/home/breath/f1tenth_ws/install/adaptive_calibration:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/spacenav:/home/breath/f1tenth_ws/install/joy:/home/breath/f1tenth_ws/install/sdl2_vendor:/home/breath/f1tenth_ws/install/rosbridge_test_msgs:/home/breath/f1tenth_ws/install/rosbridge_suite:/home/breath/f1tenth_ws/install/rosbridge_server:/home/breath/f1tenth_ws/install/rosbridge_msgs:/home/breath/f1tenth_ws/install/rosapi:/home/breath/f1tenth_ws/install/rosbridge_library:/home/breath/f1tenth_ws/install/rosapi_msgs:/home/breath/f1tenth_ws/install/range_lib:/home/breath/f1tenth_ws/install/pure_pursuit:/home/breath/f1tenth_ws/install/opponent_predictor:/home/breath/f1tenth_ws/install/laser_proc:/home/breath/f1tenth_ws/install/lane_follow:/home/breath/f1tenth_ws/install/joy_linux:/home/breath/f1tenth_ws/install/icra_pure_pursuit:/home/breath/f1tenth_ws/install/dummy_car:/home/breath/f1tenth_ws/install/ackermann_mux:/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/control_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:/home/breath/f1tenth_ws/install/ackermann_msgs::/opt/ros/foxy /usr/bin/cmake --build /home/breath/f1tenth_ws/build/vesc_msgs -- -j8 -l8
+[0.168s] make: Warning: File 'Makefile' has modification time 1729322894 s in the future
+[0.262s] make[1]: Warning: File 'CMakeFiles/Makefile2' has modification time 1729322894 s in the future
+[0.274s] make[2]: Warning: File 'CMakeFiles/vesc_msgs__rosidl_generator_c.dir/flags.make' has modification time 1729322894 s in the future
+[0.278s] make[2]: Warning: File 'CMakeFiles/vesc_msgs__cpp.dir/progress.make' has modification time 1729322894 s in the future
+[0.333s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.333s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.337s] make[2]: Warning: File 'CMakeFiles/vesc_msgs__cpp.dir/progress.make' has modification time 1729322894 s in the future
+[0.338s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.344s] make[2]: Warning: File 'CMakeFiles/vesc_msgs__rosidl_generator_c.dir/flags.make' has modification time 1729322894 s in the future
+[0.357s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.371s] [  1%] Built target vesc_msgs__cpp
+[0.384s] make[2]: Warning: File 'CMakeFiles/vesc_msgs__rosidl_typesupport_cpp.dir/flags.make' has modification time 1729322894 s in the future
+[0.388s] make[2]: Warning: File 'CMakeFiles/vesc_msgs__rosidl_typesupport_introspection_cpp.dir/flags.make' has modification time 1729322894 s in the future
+[0.395s] [ 12%] Built target vesc_msgs__rosidl_generator_c
+[0.398s] make[2]: Warning: File 'CMakeFiles/vesc_msgs__rosidl_typesupport_fastrtps_cpp.dir/flags.make' has modification time 1729322894 s in the future
+[0.404s] make[2]: Warning: File 'CMakeFiles/vesc_msgs__rosidl_typesupport_c.dir/flags.make' has modification time 1729322894 s in the future
+[0.412s] make[2]: Warning: File 'CMakeFiles/vesc_msgs__rosidl_typesupport_introspection_c.dir/flags.make' has modification time 1729322894 s in the future
+[0.446s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.453s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.457s] make[2]: Warning: File 'CMakeFiles/vesc_msgs__rosidl_typesupport_introspection_cpp.dir/flags.make' has modification time 1729322894 s in the future
+[0.461s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.462s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.463s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.465s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.471s] make[2]: Warning: File 'CMakeFiles/vesc_msgs__rosidl_typesupport_cpp.dir/flags.make' has modification time 1729322894 s in the future
+[0.475s] make[2]: Warning: File 'CMakeFiles/vesc_msgs__rosidl_typesupport_c.dir/flags.make' has modification time 1729322894 s in the future
+[0.477s] make[2]: Warning: File 'CMakeFiles/vesc_msgs__rosidl_typesupport_introspection_c.dir/flags.make' has modification time 1729322894 s in the future
+[0.478s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.481s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.481s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.485s] make[2]: Warning: File 'CMakeFiles/vesc_msgs__rosidl_typesupport_fastrtps_cpp.dir/flags.make' has modification time 1729322894 s in the future
+[0.509s] [ 27%] Built target vesc_msgs__rosidl_typesupport_introspection_cpp
+[0.509s] [ 34%] Built target vesc_msgs__rosidl_typesupport_cpp
+[0.511s] [ 45%] Built target vesc_msgs__rosidl_typesupport_introspection_c
+[0.517s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.519s] [ 56%] Built target vesc_msgs__rosidl_typesupport_c
+[0.579s] [ 67%] Built target vesc_msgs__rosidl_typesupport_fastrtps_cpp
+[0.593s] make[2]: Warning: File 'CMakeFiles/vesc_msgs__rosidl_typesupport_fastrtps_c.dir/flags.make' has modification time 1729322894 s in the future
+[0.613s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.620s] make[2]: Warning: File 'CMakeFiles/vesc_msgs__rosidl_typesupport_fastrtps_c.dir/flags.make' has modification time 1729322894 s in the future
+[0.633s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.668s] [ 78%] Built target vesc_msgs__rosidl_typesupport_fastrtps_c
+[0.675s] make[2]: Warning: File 'CMakeFiles/vesc_msgs.dir/progress.make' has modification time 1729322894 s in the future
+[0.702s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.711s] make[2]: Warning: File 'CMakeFiles/vesc_msgs.dir/progress.make' has modification time 1729322894 s in the future
+[0.718s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.756s] [ 78%] Built target vesc_msgs
+[0.771s] make[2]: Warning: File 'vesc_msgs__py/CMakeFiles/vesc_msgs__py.dir/progress.make' has modification time 1729322894 s in the future
+[0.816s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.820s] make[2]: Warning: File 'vesc_msgs__py/CMakeFiles/vesc_msgs__py.dir/progress.make' has modification time 1729322894 s in the future
+[0.821s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.865s] [ 80%] Built target vesc_msgs__py
+[0.869s] make[2]: Warning: File 'CMakeFiles/vesc_msgs__python.dir/flags.make' has modification time 1729322894 s in the future
+[0.892s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.897s] make[2]: Warning: File 'CMakeFiles/vesc_msgs__python.dir/flags.make' has modification time 1729322893 s in the future
+[0.906s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.936s] [ 89%] Built target vesc_msgs__python
+[0.947s] make[2]: Warning: File 'CMakeFiles/vesc_msgs__rosidl_typesupport_c__pyext.dir/flags.make' has modification time 1729322893 s in the future
+[0.953s] make[2]: Warning: File 'CMakeFiles/vesc_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/flags.make' has modification time 1729322893 s in the future
+[0.964s] make[2]: Warning: File 'CMakeFiles/vesc_msgs__rosidl_typesupport_introspection_c__pyext.dir/flags.make' has modification time 1729322893 s in the future
+[0.991s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[1.004s] make[2]: Warning: File 'CMakeFiles/vesc_msgs__rosidl_typesupport_c__pyext.dir/flags.make' has modification time 1729322893 s in the future
+[1.006s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[1.014s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[1.019s] make[2]: Warning: File 'CMakeFiles/vesc_msgs__rosidl_typesupport_introspection_c__pyext.dir/flags.make' has modification time 1729322893 s in the future
+[1.025s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[1.032s] make[2]: Warning: File 'CMakeFiles/vesc_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/flags.make' has modification time 1729322893 s in the future
+[1.034s] [ 92%] Built target vesc_msgs__rosidl_typesupport_c__pyext
+[1.037s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[1.045s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[1.073s] [ 96%] Built target vesc_msgs__rosidl_typesupport_introspection_c__pyext
+[1.083s] [100%] Built target vesc_msgs__rosidl_typesupport_fastrtps_c__pyext
+[1.089s] make[1]: warning:  Clock skew detected.  Your build may be incomplete.
+[1.117s] make: warning:  Clock skew detected.  Your build may be incomplete.
+[1.128s] Invoked command in '/home/breath/f1tenth_ws/build/vesc_msgs' returned '0': CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/wiimote:/home/breath/f1tenth_ws/install/wiimote_msgs:/home/breath/f1tenth_ws/install/waypoint_generator:/home/breath/f1tenth_ws/install/vesc:/home/breath/f1tenth_ws/install/vesc_driver:/home/breath/f1tenth_ws/install/vesc_ackermann:/home/breath/f1tenth_ws/install/vesc_msgs:/home/breath/f1tenth_ws/install/urg_node:/home/breath/f1tenth_ws/install/urg_node_msgs:/home/breath/f1tenth_ws/install/urg_c:/home/breath/f1tenth_ws/install/udp_driver:/home/breath/f1tenth_ws/install/serial_driver:/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop:/home/breath/f1tenth_ws/install/adaptive_calibration:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/spacenav:/home/breath/f1tenth_ws/install/joy:/home/breath/f1tenth_ws/install/sdl2_vendor:/home/breath/f1tenth_ws/install/rosbridge_test_msgs:/home/breath/f1tenth_ws/install/rosbridge_suite:/home/breath/f1tenth_ws/install/rosbridge_server:/home/breath/f1tenth_ws/install/rosbridge_msgs:/home/breath/f1tenth_ws/install/rosapi:/home/breath/f1tenth_ws/install/rosbridge_library:/home/breath/f1tenth_ws/install/rosapi_msgs:/home/breath/f1tenth_ws/install/range_lib:/home/breath/f1tenth_ws/install/pure_pursuit:/home/breath/f1tenth_ws/install/opponent_predictor:/home/breath/f1tenth_ws/install/laser_proc:/home/breath/f1tenth_ws/install/lane_follow:/home/breath/f1tenth_ws/install/joy_linux:/home/breath/f1tenth_ws/install/icra_pure_pursuit:/home/breath/f1tenth_ws/install/dummy_car:/home/breath/f1tenth_ws/install/ackermann_mux:/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/control_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:/home/breath/f1tenth_ws/install/ackermann_msgs::/opt/ros/foxy /usr/bin/cmake --build /home/breath/f1tenth_ws/build/vesc_msgs -- -j8 -l8
+[1.483s] Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/colcon_parallel_executor/executor/parallel.py", line 75, in execute
+    loop.run_until_complete(future)
+  File "/usr/lib/python3.8/asyncio/base_events.py", line 603, in run_until_complete
+    self.run_forever()
+  File "/usr/lib/python3.8/asyncio/base_events.py", line 570, in run_forever
+    self._run_once()
+  File "/usr/lib/python3.8/asyncio/base_events.py", line 1824, in _run_once
+    self._process_events(event_list)
+  File "/usr/lib/python3.8/asyncio/selector_events.py", line 593, in _process_events
+    self._add_callback(reader)
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/colcon_core/executor/__init__.py", line 91, in __call__
+    rc = await self.task(*args, **kwargs)
+  File "/usr/lib/python3/dist-packages/colcon_core/task/__init__.py", line 93, in __call__
+    return await task_method(*args, **kwargs)
+  File "/usr/lib/python3/dist-packages/colcon_ros/task/ament_cmake/build.py", line 59, in build
+    rc = await extension.build(
+  File "/usr/lib/python3/dist-packages/colcon_cmake/task/cmake/build.py", line 110, in build
+    if await has_target(args.build_base, 'install'):
+  File "/usr/lib/python3/dist-packages/colcon_cmake/task/cmake/__init__.py", line 57, in has_target
+    return target in await get_makefile_targets(path)
+  File "/usr/lib/python3/dist-packages/colcon_cmake/task/cmake/__init__.py", line 77, in get_makefile_targets
+    output = await check_output([
+  File "/usr/lib/python3/dist-packages/colcon_core/subprocess.py", line 129, in check_output
+    assert not rc, f'Expected {args} to pass: {stderr_data}'
+AssertionError: Expected ['/usr/bin/cmake', '--build', '/home/breath/f1tenth_ws/build/vesc_msgs', '--target', 'help'] to pass: make: Warning: File 'Makefile' has modification time 1729322893 s in the future
+make: *** [Makefile:1420: help] Interrupt
+

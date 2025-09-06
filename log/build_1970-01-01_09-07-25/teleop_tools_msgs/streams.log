@@ -1,0 +1,76 @@
+[0.080s] Invoking command in '/home/breath/f1tenth_ws/build/teleop_tools_msgs': CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/wiimote:/home/breath/f1tenth_ws/install/wiimote_msgs:/home/breath/f1tenth_ws/install/waypoint_generator:/home/breath/f1tenth_ws/install/vesc:/home/breath/f1tenth_ws/install/vesc_driver:/home/breath/f1tenth_ws/install/vesc_ackermann:/home/breath/f1tenth_ws/install/vesc_msgs:/home/breath/f1tenth_ws/install/urg_node:/home/breath/f1tenth_ws/install/urg_node_msgs:/home/breath/f1tenth_ws/install/urg_c:/home/breath/f1tenth_ws/install/udp_driver:/home/breath/f1tenth_ws/install/serial_driver:/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop:/home/breath/f1tenth_ws/install/adaptive_calibration:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/spacenav:/home/breath/f1tenth_ws/install/joy:/home/breath/f1tenth_ws/install/sdl2_vendor:/home/breath/f1tenth_ws/install/rosbridge_test_msgs:/home/breath/f1tenth_ws/install/rosbridge_suite:/home/breath/f1tenth_ws/install/rosbridge_server:/home/breath/f1tenth_ws/install/rosbridge_msgs:/home/breath/f1tenth_ws/install/rosapi:/home/breath/f1tenth_ws/install/rosbridge_library:/home/breath/f1tenth_ws/install/rosapi_msgs:/home/breath/f1tenth_ws/install/range_lib:/home/breath/f1tenth_ws/install/pure_pursuit:/home/breath/f1tenth_ws/install/opponent_predictor:/home/breath/f1tenth_ws/install/laser_proc:/home/breath/f1tenth_ws/install/lane_follow:/home/breath/f1tenth_ws/install/joy_linux:/home/breath/f1tenth_ws/install/icra_pure_pursuit:/home/breath/f1tenth_ws/install/dummy_car:/home/breath/f1tenth_ws/install/ackermann_mux:/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/control_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:/home/breath/f1tenth_ws/install/ackermann_msgs::/opt/ros/foxy /usr/bin/cmake --build /home/breath/f1tenth_ws/build/teleop_tools_msgs -- -j8 -l8
+[0.155s] make: Warning: File 'Makefile' has modification time 1729322923 s in the future
+[0.244s] make[1]: Warning: File 'CMakeFiles/Makefile2' has modification time 1729322923 s in the future
+[0.251s] make[2]: Warning: File 'CMakeFiles/teleop_tools_msgs__cpp.dir/progress.make' has modification time 1729322923 s in the future
+[0.278s] make[2]: Warning: File 'CMakeFiles/teleop_tools_msgs__rosidl_generator_c.dir/flags.make' has modification time 1729322922 s in the future
+[0.284s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.289s] make[2]: Warning: File 'CMakeFiles/teleop_tools_msgs__cpp.dir/progress.make' has modification time 1729322923 s in the future
+[0.289s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.316s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.323s] [  3%] Built target teleop_tools_msgs__cpp
+[0.324s] make[2]: Warning: File 'CMakeFiles/teleop_tools_msgs__rosidl_generator_c.dir/flags.make' has modification time 1729322922 s in the future
+[0.325s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.332s] make[2]: Warning: File 'CMakeFiles/teleop_tools_msgs__rosidl_typesupport_cpp.dir/flags.make' has modification time 1729322922 s in the future
+[0.334s] make[2]: Warning: File 'CMakeFiles/teleop_tools_msgs__rosidl_typesupport_introspection_cpp.dir/flags.make' has modification time 1729322922 s in the future
+[0.335s] make[2]: Warning: File 'CMakeFiles/teleop_tools_msgs__rosidl_typesupport_fastrtps_cpp.dir/flags.make' has modification time 1729322922 s in the future
+[0.360s] [ 12%] Built target teleop_tools_msgs__rosidl_generator_c
+[0.365s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.366s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.367s] make[2]: Warning: File 'CMakeFiles/teleop_tools_msgs__rosidl_typesupport_introspection_c.dir/flags.make' has modification time 1729322922 s in the future
+[0.370s] make[2]: Warning: File 'CMakeFiles/teleop_tools_msgs__rosidl_typesupport_c.dir/flags.make' has modification time 1729322922 s in the future
+[0.376s] make[2]: Warning: File 'CMakeFiles/teleop_tools_msgs__rosidl_typesupport_introspection_cpp.dir/flags.make' has modification time 1729322922 s in the future
+[0.376s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.384s] make[2]: Warning: File 'CMakeFiles/teleop_tools_msgs__rosidl_typesupport_fastrtps_cpp.dir/flags.make' has modification time 1729322922 s in the future
+[0.394s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.394s] make[2]: Warning: File 'CMakeFiles/teleop_tools_msgs__rosidl_typesupport_cpp.dir/flags.make' has modification time 1729322922 s in the future
+[0.394s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.405s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.406s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.410s] make[2]: Warning: File 'CMakeFiles/teleop_tools_msgs__rosidl_typesupport_introspection_c.dir/flags.make' has modification time 1729322922 s in the future
+[0.412s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.416s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.420s] make[2]: Warning: File 'CMakeFiles/teleop_tools_msgs__rosidl_typesupport_c.dir/flags.make' has modification time 1729322922 s in the future
+[0.422s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.432s] [ 22%] Built target teleop_tools_msgs__rosidl_typesupport_introspection_cpp
+[0.447s] [ 41%] Built target teleop_tools_msgs__rosidl_typesupport_c
+[0.447s] [ 41%] Built target teleop_tools_msgs__rosidl_typesupport_cpp
+[0.448s] [ 51%] Built target teleop_tools_msgs__rosidl_typesupport_fastrtps_cpp
+[0.449s] [ 61%] Built target teleop_tools_msgs__rosidl_typesupport_introspection_c
+[0.460s] make[2]: Warning: File 'CMakeFiles/teleop_tools_msgs__rosidl_typesupport_fastrtps_c.dir/flags.make' has modification time 1729322922 s in the future
+[0.513s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.513s] make[2]: Warning: File 'CMakeFiles/teleop_tools_msgs__rosidl_typesupport_fastrtps_c.dir/flags.make' has modification time 1729322922 s in the future
+[0.519s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.564s] [ 70%] Built target teleop_tools_msgs__rosidl_typesupport_fastrtps_c
+[0.572s] make[2]: Warning: File 'CMakeFiles/teleop_tools_msgs.dir/progress.make' has modification time 1729322922 s in the future
+[0.603s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.607s] make[2]: Warning: File 'CMakeFiles/teleop_tools_msgs.dir/progress.make' has modification time 1729322922 s in the future
+[0.610s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.648s] [ 70%] Built target teleop_tools_msgs
+[0.657s] make[2]: Warning: File 'teleop_tools_msgs__py/CMakeFiles/teleop_tools_msgs__py.dir/progress.make' has modification time 1729322922 s in the future
+[0.696s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.717s] make[2]: Warning: File 'teleop_tools_msgs__py/CMakeFiles/teleop_tools_msgs__py.dir/progress.make' has modification time 1729322922 s in the future
+[0.717s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.773s] [ 74%] Built target teleop_tools_msgs__py
+[0.781s] make[2]: Warning: File 'CMakeFiles/teleop_tools_msgs__python.dir/flags.make' has modification time 1729322922 s in the future
+[0.825s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.833s] make[2]: Warning: File 'CMakeFiles/teleop_tools_msgs__python.dir/flags.make' has modification time 1729322922 s in the future
+[0.844s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.877s] [ 80%] Built target teleop_tools_msgs__python
+[0.881s] make[2]: Warning: File 'CMakeFiles/teleop_tools_msgs__rosidl_typesupport_c__pyext.dir/flags.make' has modification time 1729322922 s in the future
+[0.895s] make[2]: Warning: File 'CMakeFiles/teleop_tools_msgs__rosidl_typesupport_introspection_c__pyext.dir/flags.make' has modification time 1729322922 s in the future
+[0.896s] make[2]: Warning: File 'CMakeFiles/teleop_tools_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/flags.make' has modification time 1729322922 s in the future
+[0.925s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.925s] make[2]: Warning: File 'CMakeFiles/teleop_tools_msgs__rosidl_typesupport_c__pyext.dir/flags.make' has modification time 1729322922 s in the future
+[0.930s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.940s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.941s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.944s] make[2]: Warning: File 'CMakeFiles/teleop_tools_msgs__rosidl_typesupport_introspection_c__pyext.dir/flags.make' has modification time 1729322922 s in the future
+[0.948s] make[2]: Warning: File 'CMakeFiles/teleop_tools_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/flags.make' has modification time 1729322922 s in the future
+[0.952s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.955s] [ 87%] Built target teleop_tools_msgs__rosidl_typesupport_c__pyext
+[0.956s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.983s] [ 93%] Built target teleop_tools_msgs__rosidl_typesupport_introspection_c__pyext
+[0.991s] [100%] Built target teleop_tools_msgs__rosidl_typesupport_fastrtps_c__pyext
+[0.993s] make[1]: warning:  Clock skew detected.  Your build may be incomplete.
+[1.021s] make: warning:  Clock skew detected.  Your build may be incomplete.
+[1.031s] Invoked command in '/home/breath/f1tenth_ws/build/teleop_tools_msgs' returned '0': CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/wiimote:/home/breath/f1tenth_ws/install/wiimote_msgs:/home/breath/f1tenth_ws/install/waypoint_generator:/home/breath/f1tenth_ws/install/vesc:/home/breath/f1tenth_ws/install/vesc_driver:/home/breath/f1tenth_ws/install/vesc_ackermann:/home/breath/f1tenth_ws/install/vesc_msgs:/home/breath/f1tenth_ws/install/urg_node:/home/breath/f1tenth_ws/install/urg_node_msgs:/home/breath/f1tenth_ws/install/urg_c:/home/breath/f1tenth_ws/install/udp_driver:/home/breath/f1tenth_ws/install/serial_driver:/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop:/home/breath/f1tenth_ws/install/adaptive_calibration:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/spacenav:/home/breath/f1tenth_ws/install/joy:/home/breath/f1tenth_ws/install/sdl2_vendor:/home/breath/f1tenth_ws/install/rosbridge_test_msgs:/home/breath/f1tenth_ws/install/rosbridge_suite:/home/breath/f1tenth_ws/install/rosbridge_server:/home/breath/f1tenth_ws/install/rosbridge_msgs:/home/breath/f1tenth_ws/install/rosapi:/home/breath/f1tenth_ws/install/rosbridge_library:/home/breath/f1tenth_ws/install/rosapi_msgs:/home/breath/f1tenth_ws/install/range_lib:/home/breath/f1tenth_ws/install/pure_pursuit:/home/breath/f1tenth_ws/install/opponent_predictor:/home/breath/f1tenth_ws/install/laser_proc:/home/breath/f1tenth_ws/install/lane_follow:/home/breath/f1tenth_ws/install/joy_linux:/home/breath/f1tenth_ws/install/icra_pure_pursuit:/home/breath/f1tenth_ws/install/dummy_car:/home/breath/f1tenth_ws/install/ackermann_mux:/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/control_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:/home/breath/f1tenth_ws/install/ackermann_msgs::/opt/ros/foxy /usr/bin/cmake --build /home/breath/f1tenth_ws/build/teleop_tools_msgs -- -j8 -l8

@@ -1,0 +1,11 @@
+source;share/icra_pure_pursuit/hook/cmake_prefix_path.ps1
+source;share/icra_pure_pursuit/hook/cmake_prefix_path.dsv
+source;share/icra_pure_pursuit/hook/cmake_prefix_path.sh
+source;share/icra_pure_pursuit/hook/pythonpath.ps1
+source;share/icra_pure_pursuit/hook/pythonpath.dsv
+source;share/icra_pure_pursuit/hook/pythonpath.sh
+source;share/icra_pure_pursuit/local_setup.bash
+source;share/icra_pure_pursuit/local_setup.dsv
+source;share/icra_pure_pursuit/local_setup.ps1
+source;share/icra_pure_pursuit/local_setup.sh
+source;share/icra_pure_pursuit/local_setup.zsh

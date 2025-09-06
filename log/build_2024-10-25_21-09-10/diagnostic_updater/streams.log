@@ -1,0 +1,7 @@
+[0.095s] Invoking command in '/home/breath/f1tenth_ws/build/diagnostic_updater': /usr/bin/cmake --build /home/breath/f1tenth_ws/build/diagnostic_updater -- -j8 -l8
+[0.263s] [ 16%] Built target gtest
+[0.299s] [ 33%] Built target example
+[0.318s] [ 50%] Built target gtest_main
+[0.466s] [ 66%] Built target diagnostic_updater_test
+[0.481s] [ 83%] Built target diagnostic_status_wrapper_test
+[0.489s] [100%] Built target status_msg_test

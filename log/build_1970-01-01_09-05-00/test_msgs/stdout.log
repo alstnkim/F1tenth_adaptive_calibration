@@ -1,0 +1,18 @@
+[  2%] Built target test_msgs__cpp
+[  2%] Built target gtest
+[ 14%] Built target test_msgs__rosidl_generator_c
+[ 15%] Built target gtest_main
+[ 27%] Built target test_msgs__rosidl_typesupport_cpp
+[ 39%] Built target test_msgs__rosidl_typesupport_introspection_cpp
+[ 50%] Built target test_msgs__rosidl_typesupport_c
+[ 62%] Built target test_msgs__rosidl_typesupport_fastrtps_cpp
+[ 73%] Built target test_msgs__rosidl_typesupport_introspection_c
+[ 74%] Built target test_action_typesupport_c_builds
+[ 75%] Built target test_action_typesupport_cpp_builds
+[ 86%] Built target test_msgs__rosidl_typesupport_fastrtps_c
+[ 86%] Built target test_msgs
+[ 86%] Built target test_msgs__py
+[ 97%] Built target test_msgs__python
+[ 99%] Built target test_msgs__rosidl_typesupport_fastrtps_c__pyext
+[ 99%] Built target test_msgs__rosidl_typesupport_c__pyext
+[100%] Built target test_msgs__rosidl_typesupport_introspection_c__pyext

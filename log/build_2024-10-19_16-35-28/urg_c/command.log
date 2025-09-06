@@ -1,0 +1,6 @@
+Invoking command in '/home/breath/f1tenth_ws/build/urg_c': /usr/bin/cmake /home/breath/f1tenth_ws/src/f1tenth_system/hardware/LiDAR/urg_c -DCMAKE_INSTALL_PREFIX=/home/breath/f1tenth_ws/install/urg_c
+Invoked command in '/home/breath/f1tenth_ws/build/urg_c' returned '0': /usr/bin/cmake /home/breath/f1tenth_ws/src/f1tenth_system/hardware/LiDAR/urg_c -DCMAKE_INSTALL_PREFIX=/home/breath/f1tenth_ws/install/urg_c
+Invoking command in '/home/breath/f1tenth_ws/build/urg_c': /usr/bin/cmake --build /home/breath/f1tenth_ws/build/urg_c -- -j8 -l8
+Invoked command in '/home/breath/f1tenth_ws/build/urg_c' returned '0': /usr/bin/cmake --build /home/breath/f1tenth_ws/build/urg_c -- -j8 -l8
+Invoking command in '/home/breath/f1tenth_ws/build/urg_c': /usr/bin/cmake --install /home/breath/f1tenth_ws/build/urg_c
+Invoked command in '/home/breath/f1tenth_ws/build/urg_c' returned '0': /usr/bin/cmake --install /home/breath/f1tenth_ws/build/urg_c

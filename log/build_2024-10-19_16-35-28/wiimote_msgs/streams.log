@@ -1,0 +1,271 @@
+[0.032s] Invoking command in '/home/breath/f1tenth_ws/build/wiimote_msgs': /usr/bin/cmake /home/breath/f1tenth_ws/src/f1tenth_system/drivers/joystick_drivers/wiimote_msgs -DCMAKE_INSTALL_PREFIX=/home/breath/f1tenth_ws/install/wiimote_msgs
+[3.682s] -- The C compiler identification is GNU 9.4.0
+[3.683s] -- The CXX compiler identification is GNU 9.4.0
+[3.683s] -- Check for working C compiler: /usr/bin/cc
+[3.684s] -- Check for working C compiler: /usr/bin/cc -- works
+[3.684s] -- Detecting C compiler ABI info
+[3.684s] -- Detecting C compiler ABI info - done
+[3.684s] -- Detecting C compile features
+[3.684s] -- Detecting C compile features - done
+[3.684s] -- Check for working CXX compiler: /usr/bin/c++
+[3.684s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[3.684s] -- Detecting CXX compiler ABI info
+[3.684s] -- Detecting CXX compiler ABI info - done
+[3.685s] -- Detecting CXX compile features
+[3.685s] -- Detecting CXX compile features - done
+[3.685s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[3.686s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[3.686s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[3.686s] -- Found ament_cmake_auto: 0.9.12 (/opt/ros/foxy/share/ament_cmake_auto/cmake)
+[3.686s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.686s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[3.686s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "1.1.1f")  
+[3.686s] -- Found FastRTPS: /opt/ros/foxy/include  
+[3.686s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.687s] -- Found ament_lint_auto: 0.9.8 (/opt/ros/foxy/share/ament_lint_auto/cmake)
+[3.687s] -- Found PythonInterp: /usr/bin/python3 (found version "3.8.10") 
+[3.687s] -- Found ament_cmake_ros: 0.9.2 (/opt/ros/foxy/share/ament_cmake_ros/cmake)
+[3.687s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.687s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.687s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3.5") 
+[3.687s] -- Found python_cmake_module: 0.8.1 (/opt/ros/foxy/share/python_cmake_module/cmake)
+[3.687s] -- Found PythonLibs: /usr/lib/aarch64-linux-gnu/libpython3.8.so (found suitable version "3.8.10", minimum required is "3.5") 
+[3.687s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[3.687s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.8
+[3.688s] -- Using PYTHON_LIBRARIES: /usr/lib/aarch64-linux-gnu/libpython3.8.so
+[3.688s] -- Found PythonExtra: .so  
+[3.688s] -- Added test 'copyright' to check source files copyright and LICENSE
+[3.688s] -- Added test 'lint_cmake' to check CMake code style
+[3.688s] -- Added test 'xmllint' to check XML markup files
+[3.688s] -- Configuring done
+[3.688s] -- Generating done
+[3.688s] -- Build files have been written to: /home/breath/f1tenth_ws/build/wiimote_msgs
+[3.704s] Invoked command in '/home/breath/f1tenth_ws/build/wiimote_msgs' returned '0': /usr/bin/cmake /home/breath/f1tenth_ws/src/f1tenth_system/drivers/joystick_drivers/wiimote_msgs -DCMAKE_INSTALL_PREFIX=/home/breath/f1tenth_ws/install/wiimote_msgs
+[3.706s] Invoking command in '/home/breath/f1tenth_ws/build/wiimote_msgs': /usr/bin/cmake --build /home/breath/f1tenth_ws/build/wiimote_msgs -- -j8 -l8
+[6.059s] [35m[1mScanning dependencies of target wiimote_msgs__cpp[0m
+[6.059s] [  2%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[6.059s] [  2%] Built target wiimote_msgs__cpp
+[6.059s] [  4%] [34m[1mGenerating C code for ROS interfaces[0m
+[7.215s] [35m[1mScanning dependencies of target wiimote_msgs__rosidl_generator_c[0m
+[7.246s] [  6%] [32mBuilding C object CMakeFiles/wiimote_msgs__rosidl_generator_c.dir/rosidl_generator_c/wiimote_msgs/msg/detail/ir_source_info__functions.c.o[0m
+[7.344s] [  8%] [32mBuilding C object CMakeFiles/wiimote_msgs__rosidl_generator_c.dir/rosidl_generator_c/wiimote_msgs/msg/detail/timed_switch__functions.c.o[0m
+[7.440s] [ 10%] [32mBuilding C object CMakeFiles/wiimote_msgs__rosidl_generator_c.dir/rosidl_generator_c/wiimote_msgs/msg/detail/state__functions.c.o[0m
+[7.551s] [ 12%] [32m[1mLinking C shared library libwiimote_msgs__rosidl_generator_c.so[0m
+[7.624s] [ 12%] Built target wiimote_msgs__rosidl_generator_c
+[7.647s] [ 14%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[9.002s] [35m[1mScanning dependencies of target wiimote_msgs__rosidl_typesupport_introspection_cpp[0m
+[9.033s] [ 17%] [32mBuilding CXX object CMakeFiles/wiimote_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/wiimote_msgs/msg/detail/ir_source_info__type_support.cpp.o[0m
+[9.712s] [ 19%] [32mBuilding CXX object CMakeFiles/wiimote_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/wiimote_msgs/msg/detail/timed_switch__type_support.cpp.o[0m
+[10.442s] [ 21%] [32mBuilding CXX object CMakeFiles/wiimote_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/wiimote_msgs/msg/detail/state__type_support.cpp.o[0m
+[11.230s] [ 23%] [32m[1mLinking CXX shared library libwiimote_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[11.395s] [ 23%] Built target wiimote_msgs__rosidl_typesupport_introspection_cpp
+[11.421s] [ 25%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[12.677s] [35m[1mScanning dependencies of target wiimote_msgs__rosidl_typesupport_c[0m
+[12.705s] [ 27%] [32mBuilding CXX object CMakeFiles/wiimote_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/wiimote_msgs/msg/ir_source_info__type_support.cpp.o[0m
+[12.768s] [ 29%] [32mBuilding CXX object CMakeFiles/wiimote_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/wiimote_msgs/msg/timed_switch__type_support.cpp.o[0m
+[12.829s] [ 31%] [32mBuilding CXX object CMakeFiles/wiimote_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/wiimote_msgs/msg/state__type_support.cpp.o[0m
+[12.895s] [ 34%] [32m[1mLinking CXX shared library libwiimote_msgs__rosidl_typesupport_c.so[0m
+[12.976s] [ 34%] Built target wiimote_msgs__rosidl_typesupport_c
+[12.999s] [ 36%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[14.346s] [35m[1mScanning dependencies of target wiimote_msgs__rosidl_typesupport_introspection_c[0m
+[14.376s] [ 38%] [32mBuilding C object CMakeFiles/wiimote_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/wiimote_msgs/msg/detail/ir_source_info__type_support.c.o[0m
+[14.438s] [ 40%] [32mBuilding C object CMakeFiles/wiimote_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/wiimote_msgs/msg/detail/timed_switch__type_support.c.o[0m
+[14.502s] [ 42%] [32mBuilding C object CMakeFiles/wiimote_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/wiimote_msgs/msg/detail/state__type_support.c.o[0m
+[14.577s] [ 44%] [32m[1mLinking C shared library libwiimote_msgs__rosidl_typesupport_introspection_c.so[0m
+[14.638s] [ 44%] Built target wiimote_msgs__rosidl_typesupport_introspection_c
+[14.660s] [ 46%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[16.021s] [35m[1mScanning dependencies of target wiimote_msgs__rosidl_typesupport_fastrtps_cpp[0m
+[16.051s] [ 48%] [32mBuilding CXX object CMakeFiles/wiimote_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/wiimote_msgs/msg/detail/dds_fastrtps/ir_source_info__type_support.cpp.o[0m
+[16.903s] [ 51%] [32mBuilding CXX object CMakeFiles/wiimote_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/wiimote_msgs/msg/detail/dds_fastrtps/timed_switch__type_support.cpp.o[0m
+[17.865s] [ 53%] [32mBuilding CXX object CMakeFiles/wiimote_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/wiimote_msgs/msg/detail/dds_fastrtps/state__type_support.cpp.o[0m
+[18.905s] [ 55%] [32m[1mLinking CXX shared library libwiimote_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[19.083s] [ 55%] Built target wiimote_msgs__rosidl_typesupport_fastrtps_cpp
+[19.105s] [ 57%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[20.350s] [35m[1mScanning dependencies of target wiimote_msgs__rosidl_typesupport_cpp[0m
+[20.379s] [ 59%] [32mBuilding CXX object CMakeFiles/wiimote_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/wiimote_msgs/msg/ir_source_info__type_support.cpp.o[0m
+[20.957s] [ 61%] [32mBuilding CXX object CMakeFiles/wiimote_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/wiimote_msgs/msg/timed_switch__type_support.cpp.o[0m
+[21.542s] [ 63%] [32mBuilding CXX object CMakeFiles/wiimote_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/wiimote_msgs/msg/state__type_support.cpp.o[0m
+[22.149s] [ 65%] [32m[1mLinking CXX shared library libwiimote_msgs__rosidl_typesupport_cpp.so[0m
+[22.228s] [ 65%] Built target wiimote_msgs__rosidl_typesupport_cpp
+[22.249s] [ 68%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[23.636s] [35m[1mScanning dependencies of target wiimote_msgs__rosidl_typesupport_fastrtps_c[0m
+[23.670s] [ 70%] [32mBuilding CXX object CMakeFiles/wiimote_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/wiimote_msgs/msg/detail/ir_source_info__type_support_c.cpp.o[0m
+[24.377s] [ 72%] [32mBuilding CXX object CMakeFiles/wiimote_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/wiimote_msgs/msg/detail/timed_switch__type_support_c.cpp.o[0m
+[25.089s] [ 74%] [32mBuilding CXX object CMakeFiles/wiimote_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/wiimote_msgs/msg/detail/state__type_support_c.cpp.o[0m
+[25.844s] [ 76%] [32m[1mLinking CXX shared library libwiimote_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[26.021s] [ 76%] Built target wiimote_msgs__rosidl_typesupport_fastrtps_c
+[26.043s] [35m[1mScanning dependencies of target wiimote_msgs[0m
+[26.065s] [ 76%] Built target wiimote_msgs
+[26.088s] [35m[1mScanning dependencies of target wiimote_msgs__py[0m
+[26.118s] [ 78%] [34m[1mGenerating Python code for ROS interfaces[0m
+[28.806s] [ 78%] Built target wiimote_msgs__py
+[28.824s] [35m[1mScanning dependencies of target wiimote_msgs__python[0m
+[28.866s] [ 80%] [32mBuilding C object CMakeFiles/wiimote_msgs__python.dir/rosidl_generator_py/wiimote_msgs/msg/_ir_source_info_s.c.o[0m
+[29.033s] [ 82%] [32mBuilding C object CMakeFiles/wiimote_msgs__python.dir/rosidl_generator_py/wiimote_msgs/msg/_timed_switch_s.c.o[0m
+[29.218s] [ 85%] [32mBuilding C object CMakeFiles/wiimote_msgs__python.dir/rosidl_generator_py/wiimote_msgs/msg/_state_s.c.o[0m
+[29.506s] [ 87%] [32m[1mLinking C shared library rosidl_generator_py/wiimote_msgs/libwiimote_msgs__python.so[0m
+[29.586s] [ 87%] Built target wiimote_msgs__python
+[29.609s] [35m[1mScanning dependencies of target wiimote_msgs__rosidl_typesupport_c__pyext[0m
+[29.650s] [ 89%] [32mBuilding C object CMakeFiles/wiimote_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/wiimote_msgs/_wiimote_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[29.818s] [ 91%] [32m[1mLinking C shared library rosidl_generator_py/wiimote_msgs/wiimote_msgs_s__rosidl_typesupport_c.cpython-38-aarch64-linux-gnu.so[0m
+[29.913s] [ 91%] Built target wiimote_msgs__rosidl_typesupport_c__pyext
+[29.942s] [35m[1mScanning dependencies of target wiimote_msgs__rosidl_typesupport_fastrtps_c__pyext[0m
+[29.981s] [ 93%] [32mBuilding C object CMakeFiles/wiimote_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/wiimote_msgs/_wiimote_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[30.150s] [ 95%] [32m[1mLinking CXX shared library rosidl_generator_py/wiimote_msgs/wiimote_msgs_s__rosidl_typesupport_fastrtps_c.cpython-38-aarch64-linux-gnu.so[0m
+[30.281s] [ 95%] Built target wiimote_msgs__rosidl_typesupport_fastrtps_c__pyext
+[30.304s] [35m[1mScanning dependencies of target wiimote_msgs__rosidl_typesupport_introspection_c__pyext[0m
+[30.347s] [ 97%] [32mBuilding C object CMakeFiles/wiimote_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/wiimote_msgs/_wiimote_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[30.513s] [100%] [32m[1mLinking C shared library rosidl_generator_py/wiimote_msgs/wiimote_msgs_s__rosidl_typesupport_introspection_c.cpython-38-aarch64-linux-gnu.so[0m
+[30.598s] [100%] Built target wiimote_msgs__rosidl_typesupport_introspection_c__pyext
+[30.626s] Invoked command in '/home/breath/f1tenth_ws/build/wiimote_msgs' returned '0': /usr/bin/cmake --build /home/breath/f1tenth_ws/build/wiimote_msgs -- -j8 -l8
+[30.871s] Invoking command in '/home/breath/f1tenth_ws/build/wiimote_msgs': /usr/bin/cmake --install /home/breath/f1tenth_ws/build/wiimote_msgs
+[35.175s] -- Install configuration: ""
+[35.176s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/ament_index/resource_index/rosidl_interfaces/wiimote_msgs
+[35.177s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs
+[35.177s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg
+[35.177s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/rosidl_generator_c__visibility_control.h
+[35.177s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/ir_source_info.h
+[35.177s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail
+[35.177s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/state__struct.h
+[35.177s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/timed_switch__functions.h
+[35.177s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/state__type_support.h
+[35.178s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/state__functions.h
+[35.178s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/ir_source_info__functions.h
+[35.181s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/timed_switch__type_support.h
+[35.183s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/ir_source_info__type_support.h
+[35.183s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/timed_switch__struct.h
+[35.183s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/state__functions.c
+[35.183s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/timed_switch__functions.c
+[35.183s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/ir_source_info__functions.c
+[35.183s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/ir_source_info__struct.h
+[35.183s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/state.h
+[35.184s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/timed_switch.h
+[35.184s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/environment/library_path.sh
+[35.184s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/environment/library_path.dsv
+[35.184s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/lib/libwiimote_msgs__rosidl_generator_c.so
+[35.184s] -- Set runtime path of "/home/breath/f1tenth_ws/install/wiimote_msgs/lib/libwiimote_msgs__rosidl_generator_c.so" to ""
+[35.184s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs
+[35.184s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg
+[35.184s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[35.185s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail
+[35.185s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/timed_switch__rosidl_typesupport_fastrtps_c.h
+[35.185s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/state__rosidl_typesupport_fastrtps_c.h
+[35.185s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/ir_source_info__rosidl_typesupport_fastrtps_c.h
+[35.185s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/lib/libwiimote_msgs__rosidl_typesupport_fastrtps_c.so
+[35.185s] -- Set runtime path of "/home/breath/f1tenth_ws/install/wiimote_msgs/lib/libwiimote_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[35.185s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs
+[35.185s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg
+[35.185s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[35.186s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail
+[35.186s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/timed_switch__rosidl_typesupport_fastrtps_cpp.hpp
+[35.186s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/state__rosidl_typesupport_fastrtps_cpp.hpp
+[35.186s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/ir_source_info__rosidl_typesupport_fastrtps_cpp.hpp
+[35.186s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/dds_fastrtps
+[35.186s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/lib/libwiimote_msgs__rosidl_typesupport_fastrtps_cpp.so
+[35.186s] -- Set runtime path of "/home/breath/f1tenth_ws/install/wiimote_msgs/lib/libwiimote_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[35.186s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs
+[35.186s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg
+[35.187s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail
+[35.187s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/state__rosidl_typesupport_introspection_c.h
+[35.187s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/timed_switch__rosidl_typesupport_introspection_c.h
+[35.187s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/ir_source_info__type_support.c
+[35.187s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/timed_switch__type_support.c
+[35.187s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/state__type_support.c
+[35.187s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/ir_source_info__rosidl_typesupport_introspection_c.h
+[35.187s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[35.187s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/lib/libwiimote_msgs__rosidl_typesupport_introspection_c.so
+[35.188s] -- Set runtime path of "/home/breath/f1tenth_ws/install/wiimote_msgs/lib/libwiimote_msgs__rosidl_typesupport_introspection_c.so" to ""
+[35.188s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/lib/libwiimote_msgs__rosidl_typesupport_c.so
+[35.188s] -- Set runtime path of "/home/breath/f1tenth_ws/install/wiimote_msgs/lib/libwiimote_msgs__rosidl_typesupport_c.so" to ""
+[35.188s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs
+[35.188s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg
+[35.188s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/state.hpp
+[35.188s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/ir_source_info.hpp
+[35.188s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail
+[35.188s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/ir_source_info__type_support.hpp
+[35.189s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/timed_switch__type_support.hpp
+[35.189s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/timed_switch__builder.hpp
+[35.189s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/state__traits.hpp
+[35.189s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/timed_switch__traits.hpp
+[35.189s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/ir_source_info__builder.hpp
+[35.189s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/ir_source_info__struct.hpp
+[35.189s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/state__type_support.hpp
+[35.189s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/timed_switch__struct.hpp
+[35.189s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/state__builder.hpp
+[35.190s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/ir_source_info__traits.hpp
+[35.190s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/state__struct.hpp
+[35.190s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/timed_switch.hpp
+[35.190s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[35.190s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs
+[35.190s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg
+[35.190s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail
+[35.190s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/state__rosidl_typesupport_introspection_cpp.hpp
+[35.190s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/ir_source_info__type_support.cpp
+[35.190s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/state__type_support.cpp
+[35.191s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/timed_switch__rosidl_typesupport_introspection_cpp.hpp
+[35.191s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/timed_switch__type_support.cpp
+[35.191s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/ir_source_info__rosidl_typesupport_introspection_cpp.hpp
+[35.191s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/lib/libwiimote_msgs__rosidl_typesupport_introspection_cpp.so
+[35.191s] -- Set runtime path of "/home/breath/f1tenth_ws/install/wiimote_msgs/lib/libwiimote_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[35.191s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/lib/libwiimote_msgs__rosidl_typesupport_cpp.so
+[35.191s] -- Set runtime path of "/home/breath/f1tenth_ws/install/wiimote_msgs/lib/libwiimote_msgs__rosidl_typesupport_cpp.so" to ""
+[35.191s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/environment/pythonpath.sh
+[35.191s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/environment/pythonpath.dsv
+[35.192s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/lib/python3.8/site-packages/wiimote_msgs/__init__.py
+[35.192s] Compiling '/home/breath/f1tenth_ws/install/wiimote_msgs/lib/python3.8/site-packages/wiimote_msgs/__init__.py'...
+[35.192s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/lib/python3.8/site-packages/wiimote_msgs/msg
+[35.192s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/lib/python3.8/site-packages/wiimote_msgs/msg/_state.py
+[35.192s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/lib/python3.8/site-packages/wiimote_msgs/msg/_state_s.c
+[35.192s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/lib/python3.8/site-packages/wiimote_msgs/msg/__init__.py
+[35.192s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/lib/python3.8/site-packages/wiimote_msgs/msg/_timed_switch.py
+[35.192s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/lib/python3.8/site-packages/wiimote_msgs/msg/_ir_source_info_s.c
+[35.193s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/lib/python3.8/site-packages/wiimote_msgs/msg/_timed_switch_s.c
+[35.193s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/lib/python3.8/site-packages/wiimote_msgs/msg/_ir_source_info.py
+[35.193s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/lib/python3.8/site-packages/wiimote_msgs/wiimote_msgs_s__rosidl_typesupport_fastrtps_c.cpython-38-aarch64-linux-gnu.so
+[35.194s] -- Set runtime path of "/home/breath/f1tenth_ws/install/wiimote_msgs/lib/python3.8/site-packages/wiimote_msgs/wiimote_msgs_s__rosidl_typesupport_fastrtps_c.cpython-38-aarch64-linux-gnu.so" to ""
+[35.194s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/lib/python3.8/site-packages/wiimote_msgs/wiimote_msgs_s__rosidl_typesupport_introspection_c.cpython-38-aarch64-linux-gnu.so
+[35.194s] -- Set runtime path of "/home/breath/f1tenth_ws/install/wiimote_msgs/lib/python3.8/site-packages/wiimote_msgs/wiimote_msgs_s__rosidl_typesupport_introspection_c.cpython-38-aarch64-linux-gnu.so" to ""
+[35.194s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/lib/python3.8/site-packages/wiimote_msgs/wiimote_msgs_s__rosidl_typesupport_c.cpython-38-aarch64-linux-gnu.so
+[35.194s] -- Set runtime path of "/home/breath/f1tenth_ws/install/wiimote_msgs/lib/python3.8/site-packages/wiimote_msgs/wiimote_msgs_s__rosidl_typesupport_c.cpython-38-aarch64-linux-gnu.so" to ""
+[35.194s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/lib/libwiimote_msgs__python.so
+[35.194s] -- Set runtime path of "/home/breath/f1tenth_ws/install/wiimote_msgs/lib/libwiimote_msgs__python.so" to ""
+[35.194s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/msg/IrSourceInfo.idl
+[35.194s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/msg/State.idl
+[35.195s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/msg/TimedSwitch.idl
+[35.195s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/msg/IrSourceInfo.msg
+[35.195s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/msg/State.msg
+[35.195s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/msg/TimedSwitch.msg
+[35.195s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/ament_index/resource_index/package_run_dependencies/wiimote_msgs
+[35.195s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/ament_index/resource_index/parent_prefix_path/wiimote_msgs
+[35.195s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/environment/ament_prefix_path.sh
+[35.195s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/environment/ament_prefix_path.dsv
+[35.196s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/environment/path.sh
+[35.196s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/environment/path.dsv
+[35.196s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/local_setup.bash
+[35.196s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/local_setup.sh
+[35.196s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/local_setup.zsh
+[35.196s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/local_setup.dsv
+[35.196s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/package.dsv
+[35.196s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/ament_index/resource_index/packages/wiimote_msgs
+[35.196s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/cmake/wiimote_msgs__rosidl_generator_cExport.cmake
+[35.196s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/cmake/wiimote_msgs__rosidl_generator_cExport-noconfig.cmake
+[35.197s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/cmake/wiimote_msgs__rosidl_typesupport_introspection_cExport.cmake
+[35.197s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/cmake/wiimote_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[35.197s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/cmake/wiimote_msgs__rosidl_typesupport_cExport.cmake
+[35.197s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/cmake/wiimote_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[35.197s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/cmake/wiimote_msgs__rosidl_generator_cppExport.cmake
+[35.197s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/cmake/wiimote_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[35.197s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/cmake/wiimote_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[35.197s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/cmake/wiimote_msgs__rosidl_typesupport_cppExport.cmake
+[35.197s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/cmake/wiimote_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[35.198s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/cmake/rosidl_cmake-extras.cmake
+[35.198s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[35.198s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[35.198s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[35.198s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[35.198s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[35.198s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[35.198s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/cmake/wiimote_msgsConfig.cmake
+[35.198s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/cmake/wiimote_msgsConfig-version.cmake
+[35.199s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/package.xml
+[35.204s] Invoked command in '/home/breath/f1tenth_ws/build/wiimote_msgs' returned '0': /usr/bin/cmake --install /home/breath/f1tenth_ws/build/wiimote_msgs

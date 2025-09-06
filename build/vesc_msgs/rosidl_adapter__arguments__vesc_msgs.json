@@ -1,0 +1,9 @@
+{
+  "package_name": "vesc_msgs",
+  "non_idl_tuples": [
+    "/home/breath/f1tenth_ws/src/f1tenth_system/hardware/vesc/vesc_msgs:msg/VescState.msg",
+    "/home/breath/f1tenth_ws/src/f1tenth_system/hardware/vesc/vesc_msgs:msg/VescStateStamped.msg",
+    "/home/breath/f1tenth_ws/src/f1tenth_system/hardware/vesc/vesc_msgs:msg/VescImu.msg",
+    "/home/breath/f1tenth_ws/src/f1tenth_system/hardware/vesc/vesc_msgs:msg/VescImuStamped.msg"
+  ]
+}

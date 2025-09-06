@@ -1,0 +1,94 @@
+[0.045s] Invoking command in '/home/breath/f1tenth_ws/build/spacenav': /usr/bin/cmake /home/breath/f1tenth_ws/src/f1tenth_system/drivers/joystick_drivers/spacenav -DCMAKE_INSTALL_PREFIX=/home/breath/f1tenth_ws/install/spacenav
+[0.235s] -- The C compiler identification is GNU 9.4.0
+[0.270s] -- The CXX compiler identification is GNU 9.4.0
+[0.278s] -- Check for working C compiler: /usr/bin/cc
+[0.439s] -- Check for working C compiler: /usr/bin/cc -- works
+[0.440s] -- Detecting C compiler ABI info
+[0.604s] -- Detecting C compiler ABI info - done
+[0.620s] -- Detecting C compile features
+[0.620s] -- Detecting C compile features - done
+[0.627s] -- Check for working CXX compiler: /usr/bin/c++
+[0.804s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[0.804s] -- Detecting CXX compiler ABI info
+[0.998s] -- Detecting CXX compiler ABI info - done
+[1.012s] -- Detecting CXX compile features
+[1.014s] -- Detecting CXX compile features - done
+[1.020s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[1.075s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[1.076s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.485s] -- Found geometry_msgs: 2.0.5 (/opt/ros/foxy/share/geometry_msgs/cmake)
+[1.545s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.549s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[1.724s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "1.1.1f")  
+[1.787s] -- Found FastRTPS: /opt/ros/foxy/include  
+[1.936s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.091s] -- Found rclcpp: 2.4.3 (/opt/ros/foxy/share/rclcpp/cmake)
+[2.170s] -- Found rmw_implementation_cmake: 1.0.4 (/opt/ros/foxy/share/rmw_implementation_cmake/cmake)
+[2.173s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.174s] -- Looking for pthread.h
+[2.327s] -- Looking for pthread.h - found
+[2.327s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[2.496s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+[2.496s] -- Looking for pthread_create in pthreads
+[2.629s] -- Looking for pthread_create in pthreads - not found
+[2.639s] -- Looking for pthread_create in pthread
+[2.769s] -- Looking for pthread_create in pthread - found
+[2.771s] -- Found Threads: TRUE  
+[3.018s] -- Found rclcpp_components: 2.4.3 (/opt/ros/foxy/share/rclcpp_components/cmake)
+[3.135s] -- Found sensor_msgs: 2.0.5 (/opt/ros/foxy/share/sensor_msgs/cmake)
+[3.263s] -- Found SPNAV: /usr/lib/libspnav.so  
+[3.271s] -- Found ament_lint_auto: 0.9.8 (/opt/ros/foxy/share/ament_lint_auto/cmake)
+[3.438s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[3.439s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/breath/f1tenth_ws/src/f1tenth_system/drivers/joystick_drivers/spacenav/include>
+[3.439s] -- Configured cppcheck exclude dirs and/or files: 
+[3.441s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[3.441s] -- Configured cpplint exclude dirs and/or files: 
+[3.442s] -- Added test 'flake8' to check Python code syntax and style conventions
+[3.443s] -- Added test 'lint_cmake' to check CMake code style
+[3.444s] -- Added test 'pep257' to check Python code against some of the style conventions in PEP 257
+[3.446s] -- Added test 'uncrustify' to check C / C++ code style
+[3.446s] -- Configured uncrustify additional arguments: 
+[3.447s] -- Added test 'xmllint' to check XML markup files
+[3.454s] -- Configuring done
+[3.479s] -- Generating done
+[3.483s] -- Build files have been written to: /home/breath/f1tenth_ws/build/spacenav
+[3.527s] Invoked command in '/home/breath/f1tenth_ws/build/spacenav' returned '0': /usr/bin/cmake /home/breath/f1tenth_ws/src/f1tenth_system/drivers/joystick_drivers/spacenav -DCMAKE_INSTALL_PREFIX=/home/breath/f1tenth_ws/install/spacenav
+[3.529s] Invoking command in '/home/breath/f1tenth_ws/build/spacenav': /usr/bin/cmake --build /home/breath/f1tenth_ws/build/spacenav -- -j8 -l8
+[4.039s] [35m[1mScanning dependencies of target spacenav_node[0m
+[4.040s] [ 25%] [32mBuilding CXX object CMakeFiles/spacenav_node.dir/rclcpp_components/node_main_spacenav_node.cpp.o[0m
+[8.948s] [ 50%] [32m[1mLinking CXX executable spacenav_node[0m
+[9.202s] [ 50%] Built target spacenav_node
+[9.222s] [35m[1mScanning dependencies of target spacenav[0m
+[9.293s] [ 75%] [32mBuilding CXX object CMakeFiles/spacenav.dir/src/spacenav.cpp.o[0m
+[18.817s] [100%] [32m[1mLinking CXX shared library libspacenav.so[0m
+[19.238s] [100%] Built target spacenav
+[19.264s] Invoked command in '/home/breath/f1tenth_ws/build/spacenav' returned '0': /usr/bin/cmake --build /home/breath/f1tenth_ws/build/spacenav -- -j8 -l8
+[19.347s] Invoking command in '/home/breath/f1tenth_ws/build/spacenav': /usr/bin/cmake --install /home/breath/f1tenth_ws/build/spacenav
+[19.379s] -- Install configuration: ""
+[19.379s] -- Installing: /home/breath/f1tenth_ws/install/spacenav/lib/spacenav/libspacenav.so
+[19.379s] -- Set runtime path of "/home/breath/f1tenth_ws/install/spacenav/lib/spacenav/libspacenav.so" to ""
+[19.379s] -- Installing: /home/breath/f1tenth_ws/install/spacenav/share/spacenav//launch
+[19.379s] -- Installing: /home/breath/f1tenth_ws/install/spacenav/share/spacenav//launch/static_deadband-launch.py
+[19.390s] -- Installing: /home/breath/f1tenth_ws/install/spacenav/share/spacenav//launch/no_deadband-launch.py
+[19.390s] -- Installing: /home/breath/f1tenth_ws/install/spacenav/share/spacenav//launch/classic-launch.py
+[19.391s] -- Installing: /home/breath/f1tenth_ws/install/spacenav/lib/spacenav/spacenav_node
+[19.392s] -- Set runtime path of "/home/breath/f1tenth_ws/install/spacenav/lib/spacenav/spacenav_node" to ""
+[19.392s] -- Installing: /home/breath/f1tenth_ws/install/spacenav/lib/libspacenav.so
+[19.397s] -- Set runtime path of "/home/breath/f1tenth_ws/install/spacenav/lib/libspacenav.so" to ""
+[19.397s] -- Installing: /home/breath/f1tenth_ws/install/spacenav/share/ament_index/resource_index/package_run_dependencies/spacenav
+[19.397s] -- Installing: /home/breath/f1tenth_ws/install/spacenav/share/ament_index/resource_index/parent_prefix_path/spacenav
+[19.397s] -- Installing: /home/breath/f1tenth_ws/install/spacenav/share/spacenav/environment/ament_prefix_path.sh
+[19.398s] -- Installing: /home/breath/f1tenth_ws/install/spacenav/share/spacenav/environment/ament_prefix_path.dsv
+[19.398s] -- Installing: /home/breath/f1tenth_ws/install/spacenav/share/spacenav/environment/path.sh
+[19.398s] -- Installing: /home/breath/f1tenth_ws/install/spacenav/share/spacenav/environment/path.dsv
+[19.398s] -- Installing: /home/breath/f1tenth_ws/install/spacenav/share/spacenav/local_setup.bash
+[19.399s] -- Installing: /home/breath/f1tenth_ws/install/spacenav/share/spacenav/local_setup.sh
+[19.399s] -- Installing: /home/breath/f1tenth_ws/install/spacenav/share/spacenav/local_setup.zsh
+[19.399s] -- Installing: /home/breath/f1tenth_ws/install/spacenav/share/spacenav/local_setup.dsv
+[19.399s] -- Installing: /home/breath/f1tenth_ws/install/spacenav/share/spacenav/package.dsv
+[19.400s] -- Installing: /home/breath/f1tenth_ws/install/spacenav/share/ament_index/resource_index/packages/spacenav
+[19.400s] -- Installing: /home/breath/f1tenth_ws/install/spacenav/share/ament_index/resource_index/rclcpp_components/spacenav
+[19.400s] -- Installing: /home/breath/f1tenth_ws/install/spacenav/share/spacenav/cmake/spacenavConfig.cmake
+[19.401s] -- Installing: /home/breath/f1tenth_ws/install/spacenav/share/spacenav/cmake/spacenavConfig-version.cmake
+[19.401s] -- Installing: /home/breath/f1tenth_ws/install/spacenav/share/spacenav/package.xml
+[19.429s] Invoked command in '/home/breath/f1tenth_ws/build/spacenav' returned '0': /usr/bin/cmake --install /home/breath/f1tenth_ws/build/spacenav

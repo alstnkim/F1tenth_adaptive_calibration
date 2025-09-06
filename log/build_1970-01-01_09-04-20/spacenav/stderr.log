@@ -1,0 +1,12 @@
+make: Warning: File 'Makefile' has modification time 1729323192 s in the future
+make[1]: Warning: File 'CMakeFiles/Makefile2' has modification time 1729323191 s in the future
+make[2]: Warning: File 'CMakeFiles/spacenav.dir/flags.make' has modification time 1729323191 s in the future
+make[2]: Warning: File 'CMakeFiles/spacenav_node.dir/flags.make' has modification time 1729323191 s in the future
+make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+make[2]: Warning: File 'CMakeFiles/spacenav_node.dir/flags.make' has modification time 1729323191 s in the future
+make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+make[1]: *** [CMakeFiles/Makefile2:80: CMakeFiles/spacenav_node.dir/all] Interrupt
+make[1]: *** wait: No child processes.  Stop.
+make[1]: *** Waiting for unfinished jobs....
+make[1]: *** wait: No child processes.  Stop.
+make: *** [Makefile:141: all] Error 2

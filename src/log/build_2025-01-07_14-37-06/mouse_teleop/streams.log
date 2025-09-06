@@ -1,0 +1,41 @@
+[1.836s] Invoking command in '/home/breath/f1tenth_ws/src/f1tenth_system/teleop_tools/mouse_teleop': PYTHONPATH=/home/breath/f1tenth_ws/src/build/mouse_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/breath/f1tenth_ws/src/install/mouse_teleop/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../../build/mouse_teleop build --build-base /home/breath/f1tenth_ws/src/build/mouse_teleop/build install --record /home/breath/f1tenth_ws/src/build/mouse_teleop/install.log --install-scripts $base/lib/mouse_teleop --single-version-externally-managed install_data
+[2.348s] running egg_info
+[2.349s] creating ../../../build/mouse_teleop/mouse_teleop.egg-info
+[2.350s] writing ../../../build/mouse_teleop/mouse_teleop.egg-info/PKG-INFO
+[2.352s] writing dependency_links to ../../../build/mouse_teleop/mouse_teleop.egg-info/dependency_links.txt
+[2.353s] writing entry points to ../../../build/mouse_teleop/mouse_teleop.egg-info/entry_points.txt
+[2.354s] writing requirements to ../../../build/mouse_teleop/mouse_teleop.egg-info/requires.txt
+[2.355s] writing top-level names to ../../../build/mouse_teleop/mouse_teleop.egg-info/top_level.txt
+[2.360s] writing manifest file '../../../build/mouse_teleop/mouse_teleop.egg-info/SOURCES.txt'
+[2.435s] reading manifest file '../../../build/mouse_teleop/mouse_teleop.egg-info/SOURCES.txt'
+[2.437s] writing manifest file '../../../build/mouse_teleop/mouse_teleop.egg-info/SOURCES.txt'
+[2.439s] running build
+[2.440s] running build_py
+[2.441s] creating /home/breath/f1tenth_ws/src/build/mouse_teleop/build
+[2.442s] creating /home/breath/f1tenth_ws/src/build/mouse_teleop/build/lib
+[2.443s] creating /home/breath/f1tenth_ws/src/build/mouse_teleop/build/lib/mouse_teleop
+[2.445s] copying mouse_teleop/mouse_teleop.py -> /home/breath/f1tenth_ws/src/build/mouse_teleop/build/lib/mouse_teleop
+[2.447s] copying mouse_teleop/__init__.py -> /home/breath/f1tenth_ws/src/build/mouse_teleop/build/lib/mouse_teleop
+[2.449s] running install
+[2.453s] running install_lib
+[2.457s] creating /home/breath/f1tenth_ws/src/install/mouse_teleop/lib/python3.8/site-packages/mouse_teleop
+[2.459s] copying /home/breath/f1tenth_ws/src/build/mouse_teleop/build/lib/mouse_teleop/mouse_teleop.py -> /home/breath/f1tenth_ws/src/install/mouse_teleop/lib/python3.8/site-packages/mouse_teleop
+[2.460s] copying /home/breath/f1tenth_ws/src/build/mouse_teleop/build/lib/mouse_teleop/__init__.py -> /home/breath/f1tenth_ws/src/install/mouse_teleop/lib/python3.8/site-packages/mouse_teleop
+[2.463s] byte-compiling /home/breath/f1tenth_ws/src/install/mouse_teleop/lib/python3.8/site-packages/mouse_teleop/mouse_teleop.py to mouse_teleop.cpython-38.pyc
+[2.470s] byte-compiling /home/breath/f1tenth_ws/src/install/mouse_teleop/lib/python3.8/site-packages/mouse_teleop/__init__.py to __init__.cpython-38.pyc
+[2.472s] running install_data
+[2.473s] copying package.xml -> /home/breath/f1tenth_ws/src/install/mouse_teleop/share/mouse_teleop
+[2.475s] creating /home/breath/f1tenth_ws/src/install/mouse_teleop/share/mouse_teleop/config
+[2.476s] copying config/mouse_teleop.yaml -> /home/breath/f1tenth_ws/src/install/mouse_teleop/share/mouse_teleop/config
+[2.477s] creating /home/breath/f1tenth_ws/src/install/mouse_teleop/share/mouse_teleop/launch
+[2.478s] copying launch/mouse_teleop.launch.py -> /home/breath/f1tenth_ws/src/install/mouse_teleop/share/mouse_teleop/launch
+[2.480s] creating /home/breath/f1tenth_ws/src/install/mouse_teleop/share/ament_index
+[2.482s] creating /home/breath/f1tenth_ws/src/install/mouse_teleop/share/ament_index/resource_index
+[2.483s] creating /home/breath/f1tenth_ws/src/install/mouse_teleop/share/ament_index/resource_index/packages
+[2.484s] copying resource/mouse_teleop -> /home/breath/f1tenth_ws/src/install/mouse_teleop/share/ament_index/resource_index/packages
+[2.485s] running install_egg_info
+[2.492s] Copying ../../../build/mouse_teleop/mouse_teleop.egg-info to /home/breath/f1tenth_ws/src/install/mouse_teleop/lib/python3.8/site-packages/mouse_teleop-0.3.0-py3.8.egg-info
+[2.496s] running install_scripts
+[2.540s] Installing mouse_teleop script to /home/breath/f1tenth_ws/src/install/mouse_teleop/lib/mouse_teleop
+[2.543s] writing list of installed files to '/home/breath/f1tenth_ws/src/build/mouse_teleop/install.log'
+[2.816s] Invoked command in '/home/breath/f1tenth_ws/src/f1tenth_system/teleop_tools/mouse_teleop' returned '0': PYTHONPATH=/home/breath/f1tenth_ws/src/build/mouse_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/breath/f1tenth_ws/src/install/mouse_teleop/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../../build/mouse_teleop build --build-base /home/breath/f1tenth_ws/src/build/mouse_teleop/build install --record /home/breath/f1tenth_ws/src/build/mouse_teleop/install.log --install-scripts $base/lib/mouse_teleop --single-version-externally-managed install_data

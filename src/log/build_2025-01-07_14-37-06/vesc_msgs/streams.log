@@ -1,0 +1,298 @@
+[0.058s] Invoking command in '/home/breath/f1tenth_ws/src/build/vesc_msgs': CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/wiimote:/home/breath/f1tenth_ws/install/wiimote_msgs:/home/breath/f1tenth_ws/install/waypoint_generator:/home/breath/f1tenth_ws/install/vesc:/home/breath/f1tenth_ws/install/vesc_driver:/home/breath/f1tenth_ws/install/vesc_ackermann:/home/breath/f1tenth_ws/install/vesc_msgs:/home/breath/f1tenth_ws/install/urg_node:/home/breath/f1tenth_ws/install/urg_node_msgs:/home/breath/f1tenth_ws/install/urg_c:/home/breath/f1tenth_ws/install/udp_driver:/home/breath/f1tenth_ws/install/serial_driver:/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop:/home/breath/f1tenth_ws/install/adaptive_calibration:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/spacenav:/home/breath/f1tenth_ws/install/joy:/home/breath/f1tenth_ws/install/sdl2_vendor:/home/breath/f1tenth_ws/install/rosbridge_test_msgs:/home/breath/f1tenth_ws/install/rosbridge_suite:/home/breath/f1tenth_ws/install/rosbridge_server:/home/breath/f1tenth_ws/install/rosbridge_msgs:/home/breath/f1tenth_ws/install/rosapi:/home/breath/f1tenth_ws/install/rosbridge_library:/home/breath/f1tenth_ws/install/rosapi_msgs:/home/breath/f1tenth_ws/install/range_lib:/home/breath/f1tenth_ws/install/pure_pursuit:/home/breath/f1tenth_ws/install/opponent_predictor:/home/breath/f1tenth_ws/install/laser_proc:/home/breath/f1tenth_ws/install/lane_follow:/home/breath/f1tenth_ws/install/joy_linux:/home/breath/f1tenth_ws/install/icra_pure_pursuit:/home/breath/f1tenth_ws/install/dummy_car:/home/breath/f1tenth_ws/install/ackermann_mux:/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/control_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:/home/breath/f1tenth_ws/install/ackermann_msgs::/opt/ros/foxy:/opt/ros/foxy /usr/bin/cmake /home/breath/f1tenth_ws/src/f1tenth_system/hardware/vesc/vesc_msgs -DCMAKE_INSTALL_PREFIX=/home/breath/f1tenth_ws/src/install/vesc_msgs
+[6.544s] -- The C compiler identification is GNU 9.4.0
+[6.544s] -- The CXX compiler identification is GNU 9.4.0
+[6.544s] -- Check for working C compiler: /usr/bin/cc
+[6.544s] -- Check for working C compiler: /usr/bin/cc -- works
+[6.544s] -- Detecting C compiler ABI info
+[6.545s] -- Detecting C compiler ABI info - done
+[6.545s] -- Detecting C compile features
+[6.545s] -- Detecting C compile features - done
+[6.545s] -- Check for working CXX compiler: /usr/bin/c++
+[6.545s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[6.545s] -- Detecting CXX compiler ABI info
+[6.545s] -- Detecting CXX compiler ABI info - done
+[6.546s] -- Detecting CXX compile features
+[6.546s] -- Detecting CXX compile features - done
+[6.546s] -- Found ament_cmake_auto: 0.9.12 (/opt/ros/foxy/share/ament_cmake_auto/cmake)
+[6.546s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[6.546s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[6.546s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[6.546s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[6.546s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "1.1.1f")  
+[6.547s] -- Found FastRTPS: /opt/ros/foxy/include  
+[6.947s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[7.791s] -- Found PythonInterp: /usr/bin/python3 (found version "3.8.10") 
+[8.539s] -- Found ament_cmake_ros: 0.9.2 (/opt/ros/foxy/share/ament_cmake_ros/cmake)
+[10.096s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[10.637s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[10.849s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3.5") 
+[10.859s] -- Found python_cmake_module: 0.8.1 (/opt/ros/foxy/share/python_cmake_module/cmake)
+[11.063s] -- Found PythonLibs: /usr/lib/aarch64-linux-gnu/libpython3.8.so (found suitable version "3.8.10", minimum required is "3.5") 
+[11.064s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[11.074s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.8
+[11.074s] -- Using PYTHON_LIBRARIES: /usr/lib/aarch64-linux-gnu/libpython3.8.so
+[11.236s] -- Found PythonExtra: .so  
+[11.919s] -- Found ament_lint_auto: 0.9.8 (/opt/ros/foxy/share/ament_lint_auto/cmake)
+[12.225s] -- Added test 'copyright' to check source files copyright and LICENSE
+[12.245s] -- Added test 'lint_cmake' to check CMake code style
+[12.250s] -- Added test 'xmllint' to check XML markup files
+[12.291s] -- Configuring done
+[12.712s] -- Generating done
+[12.740s] -- Build files have been written to: /home/breath/f1tenth_ws/src/build/vesc_msgs
+[12.850s] Invoked command in '/home/breath/f1tenth_ws/src/build/vesc_msgs' returned '0': CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/wiimote:/home/breath/f1tenth_ws/install/wiimote_msgs:/home/breath/f1tenth_ws/install/waypoint_generator:/home/breath/f1tenth_ws/install/vesc:/home/breath/f1tenth_ws/install/vesc_driver:/home/breath/f1tenth_ws/install/vesc_ackermann:/home/breath/f1tenth_ws/install/vesc_msgs:/home/breath/f1tenth_ws/install/urg_node:/home/breath/f1tenth_ws/install/urg_node_msgs:/home/breath/f1tenth_ws/install/urg_c:/home/breath/f1tenth_ws/install/udp_driver:/home/breath/f1tenth_ws/install/serial_driver:/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop:/home/breath/f1tenth_ws/install/adaptive_calibration:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/spacenav:/home/breath/f1tenth_ws/install/joy:/home/breath/f1tenth_ws/install/sdl2_vendor:/home/breath/f1tenth_ws/install/rosbridge_test_msgs:/home/breath/f1tenth_ws/install/rosbridge_suite:/home/breath/f1tenth_ws/install/rosbridge_server:/home/breath/f1tenth_ws/install/rosbridge_msgs:/home/breath/f1tenth_ws/install/rosapi:/home/breath/f1tenth_ws/install/rosbridge_library:/home/breath/f1tenth_ws/install/rosapi_msgs:/home/breath/f1tenth_ws/install/range_lib:/home/breath/f1tenth_ws/install/pure_pursuit:/home/breath/f1tenth_ws/install/opponent_predictor:/home/breath/f1tenth_ws/install/laser_proc:/home/breath/f1tenth_ws/install/lane_follow:/home/breath/f1tenth_ws/install/joy_linux:/home/breath/f1tenth_ws/install/icra_pure_pursuit:/home/breath/f1tenth_ws/install/dummy_car:/home/breath/f1tenth_ws/install/ackermann_mux:/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/control_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:/home/breath/f1tenth_ws/install/ackermann_msgs::/opt/ros/foxy:/opt/ros/foxy /usr/bin/cmake /home/breath/f1tenth_ws/src/f1tenth_system/hardware/vesc/vesc_msgs -DCMAKE_INSTALL_PREFIX=/home/breath/f1tenth_ws/src/install/vesc_msgs
+[12.858s] Invoking command in '/home/breath/f1tenth_ws/src/build/vesc_msgs': CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/wiimote:/home/breath/f1tenth_ws/install/wiimote_msgs:/home/breath/f1tenth_ws/install/waypoint_generator:/home/breath/f1tenth_ws/install/vesc:/home/breath/f1tenth_ws/install/vesc_driver:/home/breath/f1tenth_ws/install/vesc_ackermann:/home/breath/f1tenth_ws/install/vesc_msgs:/home/breath/f1tenth_ws/install/urg_node:/home/breath/f1tenth_ws/install/urg_node_msgs:/home/breath/f1tenth_ws/install/urg_c:/home/breath/f1tenth_ws/install/udp_driver:/home/breath/f1tenth_ws/install/serial_driver:/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop:/home/breath/f1tenth_ws/install/adaptive_calibration:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/spacenav:/home/breath/f1tenth_ws/install/joy:/home/breath/f1tenth_ws/install/sdl2_vendor:/home/breath/f1tenth_ws/install/rosbridge_test_msgs:/home/breath/f1tenth_ws/install/rosbridge_suite:/home/breath/f1tenth_ws/install/rosbridge_server:/home/breath/f1tenth_ws/install/rosbridge_msgs:/home/breath/f1tenth_ws/install/rosapi:/home/breath/f1tenth_ws/install/rosbridge_library:/home/breath/f1tenth_ws/install/rosapi_msgs:/home/breath/f1tenth_ws/install/range_lib:/home/breath/f1tenth_ws/install/pure_pursuit:/home/breath/f1tenth_ws/install/opponent_predictor:/home/breath/f1tenth_ws/install/laser_proc:/home/breath/f1tenth_ws/install/lane_follow:/home/breath/f1tenth_ws/install/joy_linux:/home/breath/f1tenth_ws/install/icra_pure_pursuit:/home/breath/f1tenth_ws/install/dummy_car:/home/breath/f1tenth_ws/install/ackermann_mux:/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/control_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:/home/breath/f1tenth_ws/install/ackermann_msgs::/opt/ros/foxy:/opt/ros/foxy /usr/bin/cmake --build /home/breath/f1tenth_ws/src/build/vesc_msgs -- -j8 -l8
+[17.078s] [35m[1mScanning dependencies of target vesc_msgs__cpp[0m
+[17.078s] [  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[17.078s] [  3%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[18.605s] [35m[1mScanning dependencies of target vesc_msgs__rosidl_generator_c[0m
+[18.814s] [  5%] [32mBuilding C object CMakeFiles/vesc_msgs__rosidl_generator_c.dir/rosidl_generator_c/vesc_msgs/msg/detail/vesc_state__functions.c.o[0m
+[19.214s] [  7%] [32mBuilding C object CMakeFiles/vesc_msgs__rosidl_generator_c.dir/rosidl_generator_c/vesc_msgs/msg/detail/vesc_imu_stamped__functions.c.o[0m
+[19.657s] [  9%] [32mBuilding C object CMakeFiles/vesc_msgs__rosidl_generator_c.dir/rosidl_generator_c/vesc_msgs/msg/detail/vesc_imu__functions.c.o[0m
+[19.753s] [  9%] Built target vesc_msgs__cpp
+[20.077s] [ 10%] [32mBuilding C object CMakeFiles/vesc_msgs__rosidl_generator_c.dir/rosidl_generator_c/vesc_msgs/msg/detail/vesc_state_stamped__functions.c.o[0m
+[20.453s] [ 12%] [32m[1mLinking C shared library libvesc_msgs__rosidl_generator_c.so[0m
+[20.819s] [ 12%] Built target vesc_msgs__rosidl_generator_c
+[20.953s] [ 14%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[24.076s] [35m[1mScanning dependencies of target vesc_msgs__rosidl_typesupport_introspection_cpp[0m
+[24.181s] [ 16%] [32mBuilding CXX object CMakeFiles/vesc_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/vesc_msgs/msg/detail/vesc_state__type_support.cpp.o[0m
+[25.723s] [ 18%] [32mBuilding CXX object CMakeFiles/vesc_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/vesc_msgs/msg/detail/vesc_imu_stamped__type_support.cpp.o[0m
+[26.705s] [ 20%] [32mBuilding CXX object CMakeFiles/vesc_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/vesc_msgs/msg/detail/vesc_imu__type_support.cpp.o[0m
+[27.886s] [ 21%] [32mBuilding CXX object CMakeFiles/vesc_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/vesc_msgs/msg/detail/vesc_state_stamped__type_support.cpp.o[0m
+[28.958s] [ 23%] [32m[1mLinking CXX shared library libvesc_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[29.357s] [ 23%] Built target vesc_msgs__rosidl_typesupport_introspection_cpp
+[29.443s] [ 25%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[31.518s] [35m[1mScanning dependencies of target vesc_msgs__rosidl_typesupport_introspection_c[0m
+[31.621s] [ 27%] [32mBuilding C object CMakeFiles/vesc_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/vesc_msgs/msg/detail/vesc_state__type_support.c.o[0m
+[31.808s] [ 29%] [32mBuilding C object CMakeFiles/vesc_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/vesc_msgs/msg/detail/vesc_imu_stamped__type_support.c.o[0m
+[31.995s] [ 30%] [32mBuilding C object CMakeFiles/vesc_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/vesc_msgs/msg/detail/vesc_imu__type_support.c.o[0m
+[32.171s] [ 32%] [32mBuilding C object CMakeFiles/vesc_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/vesc_msgs/msg/detail/vesc_state_stamped__type_support.c.o[0m
+[32.344s] [ 34%] [32m[1mLinking C shared library libvesc_msgs__rosidl_typesupport_introspection_c.so[0m
+[32.535s] [ 34%] Built target vesc_msgs__rosidl_typesupport_introspection_c
+[32.630s] [ 36%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[33.808s] [35m[1mScanning dependencies of target vesc_msgs__rosidl_typesupport_c[0m
+[33.925s] [ 38%] [32mBuilding CXX object CMakeFiles/vesc_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/vesc_msgs/msg/vesc_state__type_support.cpp.o[0m
+[34.098s] [ 40%] [32mBuilding CXX object CMakeFiles/vesc_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/vesc_msgs/msg/vesc_imu_stamped__type_support.cpp.o[0m
+[34.260s] [ 41%] [32mBuilding CXX object CMakeFiles/vesc_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/vesc_msgs/msg/vesc_imu__type_support.cpp.o[0m
+[34.426s] [ 43%] [32mBuilding CXX object CMakeFiles/vesc_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/vesc_msgs/msg/vesc_state_stamped__type_support.cpp.o[0m
+[34.605s] [ 45%] [32m[1mLinking CXX shared library libvesc_msgs__rosidl_typesupport_c.so[0m
+[34.888s] [ 45%] Built target vesc_msgs__rosidl_typesupport_c
+[34.943s] [ 47%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[37.023s] [35m[1mScanning dependencies of target vesc_msgs__rosidl_typesupport_fastrtps_cpp[0m
+[37.139s] [ 49%] [32mBuilding CXX object CMakeFiles/vesc_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/vesc_msgs/msg/detail/dds_fastrtps/vesc_state__type_support.cpp.o[0m
+[38.312s] [ 50%] [32mBuilding CXX object CMakeFiles/vesc_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/vesc_msgs/msg/detail/dds_fastrtps/vesc_imu_stamped__type_support.cpp.o[0m
+[39.582s] [ 52%] [32mBuilding CXX object CMakeFiles/vesc_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/vesc_msgs/msg/detail/dds_fastrtps/vesc_imu__type_support.cpp.o[0m
+[40.632s] [ 54%] [32mBuilding CXX object CMakeFiles/vesc_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/vesc_msgs/msg/detail/dds_fastrtps/vesc_state_stamped__type_support.cpp.o[0m
+[41.885s] [ 56%] [32m[1mLinking CXX shared library libvesc_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[42.199s] [ 56%] Built target vesc_msgs__rosidl_typesupport_fastrtps_cpp
+[42.268s] [ 58%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[43.606s] [35m[1mScanning dependencies of target vesc_msgs__rosidl_typesupport_cpp[0m
+[43.734s] [ 60%] [32mBuilding CXX object CMakeFiles/vesc_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/vesc_msgs/msg/vesc_state__type_support.cpp.o[0m
+[44.512s] [ 61%] [32mBuilding CXX object CMakeFiles/vesc_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/vesc_msgs/msg/vesc_imu_stamped__type_support.cpp.o[0m
+[45.316s] [ 63%] [32mBuilding CXX object CMakeFiles/vesc_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/vesc_msgs/msg/vesc_imu__type_support.cpp.o[0m
+[46.016s] [ 65%] [32mBuilding CXX object CMakeFiles/vesc_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/vesc_msgs/msg/vesc_state_stamped__type_support.cpp.o[0m
+[46.761s] [ 67%] [32m[1mLinking CXX shared library libvesc_msgs__rosidl_typesupport_cpp.so[0m
+[47.031s] [ 67%] Built target vesc_msgs__rosidl_typesupport_cpp
+[47.124s] [ 69%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[49.223s] [35m[1mScanning dependencies of target vesc_msgs__rosidl_typesupport_fastrtps_c[0m
+[49.314s] [ 70%] [32mBuilding CXX object CMakeFiles/vesc_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/vesc_msgs/msg/detail/vesc_state__type_support_c.cpp.o[0m
+[50.257s] [ 72%] [32mBuilding CXX object CMakeFiles/vesc_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/vesc_msgs/msg/detail/vesc_imu_stamped__type_support_c.cpp.o[0m
+[51.473s] [ 74%] [32mBuilding CXX object CMakeFiles/vesc_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/vesc_msgs/msg/detail/vesc_imu__type_support_c.cpp.o[0m
+[52.376s] [ 76%] [32mBuilding CXX object CMakeFiles/vesc_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/vesc_msgs/msg/detail/vesc_state_stamped__type_support_c.cpp.o[0m
+[53.204s] [ 78%] [32m[1mLinking CXX shared library libvesc_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[53.556s] [ 78%] Built target vesc_msgs__rosidl_typesupport_fastrtps_c
+[53.620s] [35m[1mScanning dependencies of target vesc_msgs[0m
+[53.656s] [ 78%] Built target vesc_msgs
+[53.691s] [35m[1mScanning dependencies of target vesc_msgs__py[0m
+[53.724s] [ 80%] [34m[1mGenerating Python code for ROS interfaces[0m
+[56.048s] [ 80%] Built target vesc_msgs__py
+[56.079s] [35m[1mScanning dependencies of target vesc_msgs__python[0m
+[56.154s] [ 81%] [32mBuilding C object CMakeFiles/vesc_msgs__python.dir/rosidl_generator_py/vesc_msgs/msg/_vesc_state_s.c.o[0m
+[56.378s] [ 83%] [32mBuilding C object CMakeFiles/vesc_msgs__python.dir/rosidl_generator_py/vesc_msgs/msg/_vesc_imu_stamped_s.c.o[0m
+[56.566s] [ 85%] [32mBuilding C object CMakeFiles/vesc_msgs__python.dir/rosidl_generator_py/vesc_msgs/msg/_vesc_imu_s.c.o[0m
+[56.765s] [ 87%] [32mBuilding C object CMakeFiles/vesc_msgs__python.dir/rosidl_generator_py/vesc_msgs/msg/_vesc_state_stamped_s.c.o[0m
+[56.956s] [ 89%] [32m[1mLinking C shared library rosidl_generator_py/vesc_msgs/libvesc_msgs__python.so[0m
+[57.062s] [ 89%] Built target vesc_msgs__python
+[57.095s] [35m[1mScanning dependencies of target vesc_msgs__rosidl_typesupport_c__pyext[0m
+[57.146s] [ 90%] [32mBuilding C object CMakeFiles/vesc_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/vesc_msgs/_vesc_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[57.337s] [ 92%] [32m[1mLinking C shared library rosidl_generator_py/vesc_msgs/vesc_msgs_s__rosidl_typesupport_c.cpython-38-aarch64-linux-gnu.so[0m
+[57.432s] [ 92%] Built target vesc_msgs__rosidl_typesupport_c__pyext
+[57.462s] [35m[1mScanning dependencies of target vesc_msgs__rosidl_typesupport_fastrtps_c__pyext[0m
+[57.523s] [ 94%] [32mBuilding C object CMakeFiles/vesc_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/vesc_msgs/_vesc_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[57.718s] [ 96%] [32m[1mLinking CXX shared library rosidl_generator_py/vesc_msgs/vesc_msgs_s__rosidl_typesupport_fastrtps_c.cpython-38-aarch64-linux-gnu.so[0m
+[57.879s] [ 96%] Built target vesc_msgs__rosidl_typesupport_fastrtps_c__pyext
+[57.909s] [35m[1mScanning dependencies of target vesc_msgs__rosidl_typesupport_introspection_c__pyext[0m
+[57.964s] [ 98%] [32mBuilding C object CMakeFiles/vesc_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/vesc_msgs/_vesc_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[58.162s] [100%] [32m[1mLinking C shared library rosidl_generator_py/vesc_msgs/vesc_msgs_s__rosidl_typesupport_introspection_c.cpython-38-aarch64-linux-gnu.so[0m
+[58.264s] [100%] Built target vesc_msgs__rosidl_typesupport_introspection_c__pyext
+[58.306s] Invoked command in '/home/breath/f1tenth_ws/src/build/vesc_msgs' returned '0': CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/wiimote:/home/breath/f1tenth_ws/install/wiimote_msgs:/home/breath/f1tenth_ws/install/waypoint_generator:/home/breath/f1tenth_ws/install/vesc:/home/breath/f1tenth_ws/install/vesc_driver:/home/breath/f1tenth_ws/install/vesc_ackermann:/home/breath/f1tenth_ws/install/vesc_msgs:/home/breath/f1tenth_ws/install/urg_node:/home/breath/f1tenth_ws/install/urg_node_msgs:/home/breath/f1tenth_ws/install/urg_c:/home/breath/f1tenth_ws/install/udp_driver:/home/breath/f1tenth_ws/install/serial_driver:/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop:/home/breath/f1tenth_ws/install/adaptive_calibration:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/spacenav:/home/breath/f1tenth_ws/install/joy:/home/breath/f1tenth_ws/install/sdl2_vendor:/home/breath/f1tenth_ws/install/rosbridge_test_msgs:/home/breath/f1tenth_ws/install/rosbridge_suite:/home/breath/f1tenth_ws/install/rosbridge_server:/home/breath/f1tenth_ws/install/rosbridge_msgs:/home/breath/f1tenth_ws/install/rosapi:/home/breath/f1tenth_ws/install/rosbridge_library:/home/breath/f1tenth_ws/install/rosapi_msgs:/home/breath/f1tenth_ws/install/range_lib:/home/breath/f1tenth_ws/install/pure_pursuit:/home/breath/f1tenth_ws/install/opponent_predictor:/home/breath/f1tenth_ws/install/laser_proc:/home/breath/f1tenth_ws/install/lane_follow:/home/breath/f1tenth_ws/install/joy_linux:/home/breath/f1tenth_ws/install/icra_pure_pursuit:/home/breath/f1tenth_ws/install/dummy_car:/home/breath/f1tenth_ws/install/ackermann_mux:/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/control_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:/home/breath/f1tenth_ws/install/ackermann_msgs::/opt/ros/foxy:/opt/ros/foxy /usr/bin/cmake --build /home/breath/f1tenth_ws/src/build/vesc_msgs -- -j8 -l8
+[58.697s] Invoking command in '/home/breath/f1tenth_ws/src/build/vesc_msgs': CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/wiimote:/home/breath/f1tenth_ws/install/wiimote_msgs:/home/breath/f1tenth_ws/install/waypoint_generator:/home/breath/f1tenth_ws/install/vesc:/home/breath/f1tenth_ws/install/vesc_driver:/home/breath/f1tenth_ws/install/vesc_ackermann:/home/breath/f1tenth_ws/install/vesc_msgs:/home/breath/f1tenth_ws/install/urg_node:/home/breath/f1tenth_ws/install/urg_node_msgs:/home/breath/f1tenth_ws/install/urg_c:/home/breath/f1tenth_ws/install/udp_driver:/home/breath/f1tenth_ws/install/serial_driver:/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop:/home/breath/f1tenth_ws/install/adaptive_calibration:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/spacenav:/home/breath/f1tenth_ws/install/joy:/home/breath/f1tenth_ws/install/sdl2_vendor:/home/breath/f1tenth_ws/install/rosbridge_test_msgs:/home/breath/f1tenth_ws/install/rosbridge_suite:/home/breath/f1tenth_ws/install/rosbridge_server:/home/breath/f1tenth_ws/install/rosbridge_msgs:/home/breath/f1tenth_ws/install/rosapi:/home/breath/f1tenth_ws/install/rosbridge_library:/home/breath/f1tenth_ws/install/rosapi_msgs:/home/breath/f1tenth_ws/install/range_lib:/home/breath/f1tenth_ws/install/pure_pursuit:/home/breath/f1tenth_ws/install/opponent_predictor:/home/breath/f1tenth_ws/install/laser_proc:/home/breath/f1tenth_ws/install/lane_follow:/home/breath/f1tenth_ws/install/joy_linux:/home/breath/f1tenth_ws/install/icra_pure_pursuit:/home/breath/f1tenth_ws/install/dummy_car:/home/breath/f1tenth_ws/install/ackermann_mux:/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/control_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:/home/breath/f1tenth_ws/install/ackermann_msgs::/opt/ros/foxy:/opt/ros/foxy /usr/bin/cmake --install /home/breath/f1tenth_ws/src/build/vesc_msgs
+[65.284s] -- Install configuration: ""
+[65.284s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/ament_index/resource_index/rosidl_interfaces/vesc_msgs
+[65.285s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs
+[65.285s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg
+[65.285s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/vesc_imu_stamped.h
+[65.285s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/vesc_state_stamped.h
+[65.285s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/rosidl_generator_c__visibility_control.h
+[65.286s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail
+[65.286s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_state__functions.c
+[65.286s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_imu__functions.h
+[65.286s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_state_stamped__functions.h
+[65.286s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_state_stamped__functions.c
+[65.286s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_imu_stamped__functions.c
+[65.287s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_state__struct.h
+[65.287s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_state_stamped__struct.h
+[65.292s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_state__functions.h
+[65.294s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_imu__struct.h
+[65.294s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_imu__type_support.h
+[65.295s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_state_stamped__type_support.h
+[65.295s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_state__type_support.h
+[65.295s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_imu_stamped__struct.h
+[65.295s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_imu_stamped__type_support.h
+[65.296s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_imu_stamped__functions.h
+[65.296s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_imu__functions.c
+[65.296s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/vesc_imu.h
+[65.296s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/vesc_state.h
+[65.296s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/vesc_msgs/environment/library_path.sh
+[65.296s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/vesc_msgs/environment/library_path.dsv
+[65.297s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/lib/libvesc_msgs__rosidl_generator_c.so
+[65.297s] -- Set runtime path of "/home/breath/f1tenth_ws/src/install/vesc_msgs/lib/libvesc_msgs__rosidl_generator_c.so" to ""
+[65.297s] -- Up-to-date: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs
+[65.297s] -- Up-to-date: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg
+[65.297s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[65.297s] -- Up-to-date: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail
+[65.298s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_imu__rosidl_typesupport_fastrtps_c.h
+[65.298s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_imu_stamped__rosidl_typesupport_fastrtps_c.h
+[65.298s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_state__rosidl_typesupport_fastrtps_c.h
+[65.299s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_state_stamped__rosidl_typesupport_fastrtps_c.h
+[65.300s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/lib/libvesc_msgs__rosidl_typesupport_fastrtps_c.so
+[65.300s] -- Set runtime path of "/home/breath/f1tenth_ws/src/install/vesc_msgs/lib/libvesc_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[65.300s] -- Up-to-date: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs
+[65.300s] -- Up-to-date: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg
+[65.300s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[65.301s] -- Up-to-date: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail
+[65.301s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_imu__rosidl_typesupport_fastrtps_cpp.hpp
+[65.301s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_state_stamped__rosidl_typesupport_fastrtps_cpp.hpp
+[65.301s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_imu_stamped__rosidl_typesupport_fastrtps_cpp.hpp
+[65.301s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_state__rosidl_typesupport_fastrtps_cpp.hpp
+[65.301s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/dds_fastrtps
+[65.301s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/lib/libvesc_msgs__rosidl_typesupport_fastrtps_cpp.so
+[65.301s] -- Set runtime path of "/home/breath/f1tenth_ws/src/install/vesc_msgs/lib/libvesc_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[65.302s] -- Up-to-date: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs
+[65.302s] -- Up-to-date: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg
+[65.302s] -- Up-to-date: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail
+[65.302s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_state_stamped__type_support.c
+[65.302s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_state__type_support.c
+[65.302s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_imu_stamped__rosidl_typesupport_introspection_c.h
+[65.302s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_imu_stamped__type_support.c
+[65.302s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_imu__type_support.c
+[65.302s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_imu__rosidl_typesupport_introspection_c.h
+[65.303s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_state_stamped__rosidl_typesupport_introspection_c.h
+[65.303s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_state__rosidl_typesupport_introspection_c.h
+[65.303s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[65.303s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/lib/libvesc_msgs__rosidl_typesupport_introspection_c.so
+[65.303s] -- Set runtime path of "/home/breath/f1tenth_ws/src/install/vesc_msgs/lib/libvesc_msgs__rosidl_typesupport_introspection_c.so" to ""
+[65.303s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/lib/libvesc_msgs__rosidl_typesupport_c.so
+[65.303s] -- Set runtime path of "/home/breath/f1tenth_ws/src/install/vesc_msgs/lib/libvesc_msgs__rosidl_typesupport_c.so" to ""
+[65.303s] -- Up-to-date: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs
+[65.304s] -- Up-to-date: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg
+[65.304s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/vesc_imu.hpp
+[65.304s] -- Up-to-date: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail
+[65.304s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_state_stamped__builder.hpp
+[65.304s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_imu__struct.hpp
+[65.304s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_state__struct.hpp
+[65.304s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_state__type_support.hpp
+[65.304s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_state_stamped__traits.hpp
+[65.305s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_state_stamped__struct.hpp
+[65.305s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_imu_stamped__traits.hpp
+[65.305s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_state__traits.hpp
+[65.305s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_imu_stamped__type_support.hpp
+[65.305s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_state__builder.hpp
+[65.305s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_imu_stamped__struct.hpp
+[65.305s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_state_stamped__type_support.hpp
+[65.305s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_imu__type_support.hpp
+[65.305s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_imu__traits.hpp
+[65.306s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_imu_stamped__builder.hpp
+[65.306s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_imu__builder.hpp
+[65.306s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/vesc_state.hpp
+[65.306s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[65.306s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/vesc_imu_stamped.hpp
+[65.306s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/vesc_state_stamped.hpp
+[65.306s] -- Up-to-date: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs
+[65.307s] -- Up-to-date: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg
+[65.307s] -- Up-to-date: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail
+[65.307s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_state__type_support.cpp
+[65.307s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_state_stamped__type_support.cpp
+[65.307s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_imu__type_support.cpp
+[65.307s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_state_stamped__rosidl_typesupport_introspection_cpp.hpp
+[65.307s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_imu__rosidl_typesupport_introspection_cpp.hpp
+[65.307s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_state__rosidl_typesupport_introspection_cpp.hpp
+[65.307s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_imu_stamped__type_support.cpp
+[65.308s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/include/vesc_msgs/msg/detail/vesc_imu_stamped__rosidl_typesupport_introspection_cpp.hpp
+[65.308s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/lib/libvesc_msgs__rosidl_typesupport_introspection_cpp.so
+[65.313s] -- Set runtime path of "/home/breath/f1tenth_ws/src/install/vesc_msgs/lib/libvesc_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[65.314s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/lib/libvesc_msgs__rosidl_typesupport_cpp.so
+[65.314s] -- Set runtime path of "/home/breath/f1tenth_ws/src/install/vesc_msgs/lib/libvesc_msgs__rosidl_typesupport_cpp.so" to ""
+[65.314s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/vesc_msgs/environment/pythonpath.sh
+[65.314s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/vesc_msgs/environment/pythonpath.dsv
+[65.314s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/lib/python3.8/site-packages/vesc_msgs/__init__.py
+[65.314s] Compiling '/home/breath/f1tenth_ws/src/install/vesc_msgs/lib/python3.8/site-packages/vesc_msgs/__init__.py'...
+[65.314s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/lib/python3.8/site-packages/vesc_msgs/msg
+[65.314s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/lib/python3.8/site-packages/vesc_msgs/msg/_vesc_imu_stamped.py
+[65.315s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/lib/python3.8/site-packages/vesc_msgs/msg/_vesc_state_stamped.py
+[65.315s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/lib/python3.8/site-packages/vesc_msgs/msg/_vesc_imu.py
+[65.315s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/lib/python3.8/site-packages/vesc_msgs/msg/__init__.py
+[65.315s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/lib/python3.8/site-packages/vesc_msgs/msg/_vesc_state.py
+[65.315s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/lib/python3.8/site-packages/vesc_msgs/msg/_vesc_state_s.c
+[65.315s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/lib/python3.8/site-packages/vesc_msgs/msg/_vesc_state_stamped_s.c
+[65.315s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/lib/python3.8/site-packages/vesc_msgs/msg/_vesc_imu_s.c
+[65.315s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/lib/python3.8/site-packages/vesc_msgs/msg/_vesc_imu_stamped_s.c
+[65.316s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/lib/python3.8/site-packages/vesc_msgs/vesc_msgs_s__rosidl_typesupport_fastrtps_c.cpython-38-aarch64-linux-gnu.so
+[65.316s] -- Set runtime path of "/home/breath/f1tenth_ws/src/install/vesc_msgs/lib/python3.8/site-packages/vesc_msgs/vesc_msgs_s__rosidl_typesupport_fastrtps_c.cpython-38-aarch64-linux-gnu.so" to ""
+[65.316s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/lib/python3.8/site-packages/vesc_msgs/vesc_msgs_s__rosidl_typesupport_introspection_c.cpython-38-aarch64-linux-gnu.so
+[65.316s] -- Set runtime path of "/home/breath/f1tenth_ws/src/install/vesc_msgs/lib/python3.8/site-packages/vesc_msgs/vesc_msgs_s__rosidl_typesupport_introspection_c.cpython-38-aarch64-linux-gnu.so" to ""
+[65.316s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/lib/python3.8/site-packages/vesc_msgs/vesc_msgs_s__rosidl_typesupport_c.cpython-38-aarch64-linux-gnu.so
+[65.316s] -- Set runtime path of "/home/breath/f1tenth_ws/src/install/vesc_msgs/lib/python3.8/site-packages/vesc_msgs/vesc_msgs_s__rosidl_typesupport_c.cpython-38-aarch64-linux-gnu.so" to ""
+[65.316s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/lib/libvesc_msgs__python.so
+[65.316s] -- Set runtime path of "/home/breath/f1tenth_ws/src/install/vesc_msgs/lib/libvesc_msgs__python.so" to ""
+[65.317s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/vesc_msgs/msg/VescState.idl
+[65.317s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/vesc_msgs/msg/VescStateStamped.idl
+[65.317s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/vesc_msgs/msg/VescImu.idl
+[65.317s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/vesc_msgs/msg/VescImuStamped.idl
+[65.317s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/vesc_msgs/msg/VescState.msg
+[65.317s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/vesc_msgs/msg/VescStateStamped.msg
+[65.317s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/vesc_msgs/msg/VescImu.msg
+[65.317s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/vesc_msgs/msg/VescImuStamped.msg
+[65.318s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/ament_index/resource_index/package_run_dependencies/vesc_msgs
+[65.318s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/ament_index/resource_index/parent_prefix_path/vesc_msgs
+[65.318s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/vesc_msgs/environment/ament_prefix_path.sh
+[65.318s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/vesc_msgs/environment/ament_prefix_path.dsv
+[65.318s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/vesc_msgs/environment/path.sh
+[65.318s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/vesc_msgs/environment/path.dsv
+[65.318s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/vesc_msgs/local_setup.bash
+[65.318s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/vesc_msgs/local_setup.sh
+[65.319s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/vesc_msgs/local_setup.zsh
+[65.319s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/vesc_msgs/local_setup.dsv
+[65.319s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/vesc_msgs/package.dsv
+[65.319s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/ament_index/resource_index/packages/vesc_msgs
+[65.319s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/vesc_msgs/cmake/vesc_msgs__rosidl_generator_cExport.cmake
+[65.319s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/vesc_msgs/cmake/vesc_msgs__rosidl_generator_cExport-noconfig.cmake
+[65.319s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/vesc_msgs/cmake/vesc_msgs__rosidl_typesupport_introspection_cExport.cmake
+[65.319s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/vesc_msgs/cmake/vesc_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[65.319s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/vesc_msgs/cmake/vesc_msgs__rosidl_typesupport_cExport.cmake
+[65.320s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/vesc_msgs/cmake/vesc_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[65.320s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/vesc_msgs/cmake/vesc_msgs__rosidl_generator_cppExport.cmake
+[65.320s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/vesc_msgs/cmake/vesc_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[65.320s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/vesc_msgs/cmake/vesc_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[65.327s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/vesc_msgs/cmake/vesc_msgs__rosidl_typesupport_cppExport.cmake
+[65.327s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/vesc_msgs/cmake/vesc_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[65.327s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/vesc_msgs/cmake/rosidl_cmake-extras.cmake
+[65.327s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/vesc_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[65.328s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/vesc_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[65.328s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/vesc_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[65.328s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/vesc_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[65.328s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/vesc_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[65.328s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/vesc_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[65.328s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/vesc_msgs/cmake/vesc_msgsConfig.cmake
+[65.328s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/vesc_msgs/cmake/vesc_msgsConfig-version.cmake
+[65.329s] -- Installing: /home/breath/f1tenth_ws/src/install/vesc_msgs/share/vesc_msgs/package.xml
+[65.364s] Invoked command in '/home/breath/f1tenth_ws/src/build/vesc_msgs' returned '0': CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/wiimote:/home/breath/f1tenth_ws/install/wiimote_msgs:/home/breath/f1tenth_ws/install/waypoint_generator:/home/breath/f1tenth_ws/install/vesc:/home/breath/f1tenth_ws/install/vesc_driver:/home/breath/f1tenth_ws/install/vesc_ackermann:/home/breath/f1tenth_ws/install/vesc_msgs:/home/breath/f1tenth_ws/install/urg_node:/home/breath/f1tenth_ws/install/urg_node_msgs:/home/breath/f1tenth_ws/install/urg_c:/home/breath/f1tenth_ws/install/udp_driver:/home/breath/f1tenth_ws/install/serial_driver:/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop:/home/breath/f1tenth_ws/install/adaptive_calibration:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/spacenav:/home/breath/f1tenth_ws/install/joy:/home/breath/f1tenth_ws/install/sdl2_vendor:/home/breath/f1tenth_ws/install/rosbridge_test_msgs:/home/breath/f1tenth_ws/install/rosbridge_suite:/home/breath/f1tenth_ws/install/rosbridge_server:/home/breath/f1tenth_ws/install/rosbridge_msgs:/home/breath/f1tenth_ws/install/rosapi:/home/breath/f1tenth_ws/install/rosbridge_library:/home/breath/f1tenth_ws/install/rosapi_msgs:/home/breath/f1tenth_ws/install/range_lib:/home/breath/f1tenth_ws/install/pure_pursuit:/home/breath/f1tenth_ws/install/opponent_predictor:/home/breath/f1tenth_ws/install/laser_proc:/home/breath/f1tenth_ws/install/lane_follow:/home/breath/f1tenth_ws/install/joy_linux:/home/breath/f1tenth_ws/install/icra_pure_pursuit:/home/breath/f1tenth_ws/install/dummy_car:/home/breath/f1tenth_ws/install/ackermann_mux:/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/control_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:/home/breath/f1tenth_ws/install/ackermann_msgs::/opt/ros/foxy:/opt/ros/foxy /usr/bin/cmake --install /home/breath/f1tenth_ws/src/build/vesc_msgs

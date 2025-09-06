@@ -1,0 +1,21 @@
+[2.359s] Invoking command in '/home/breath/f1tenth_ws/src/f1tenth_system/teleop_tools/mouse_teleop': PS1=(raceline) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/breath/f1tenth_ws/build/mouse_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/breath/f1tenth_ws/install/mouse_teleop/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../../../build/mouse_teleop build --build-base /home/breath/f1tenth_ws/build/mouse_teleop/build install --record /home/breath/f1tenth_ws/build/mouse_teleop/install.log --install-scripts $base/lib/mouse_teleop --single-version-externally-managed install_data
+[2.848s] running egg_info
+[2.850s] writing ../../../../build/mouse_teleop/mouse_teleop.egg-info/PKG-INFO
+[2.851s] writing dependency_links to ../../../../build/mouse_teleop/mouse_teleop.egg-info/dependency_links.txt
+[2.852s] writing entry points to ../../../../build/mouse_teleop/mouse_teleop.egg-info/entry_points.txt
+[2.852s] writing requirements to ../../../../build/mouse_teleop/mouse_teleop.egg-info/requires.txt
+[2.852s] writing top-level names to ../../../../build/mouse_teleop/mouse_teleop.egg-info/top_level.txt
+[2.918s] reading manifest file '../../../../build/mouse_teleop/mouse_teleop.egg-info/SOURCES.txt'
+[2.920s] writing manifest file '../../../../build/mouse_teleop/mouse_teleop.egg-info/SOURCES.txt'
+[2.921s] running build
+[2.922s] running build_py
+[2.922s] running install
+[2.924s] running install_lib
+[2.928s] running install_data
+[2.929s] running install_egg_info
+[2.933s] removing '/home/breath/f1tenth_ws/install/mouse_teleop/lib/python3.8/site-packages/mouse_teleop-0.3.0-py3.8.egg-info' (and everything under it)
+[2.934s] Copying ../../../../build/mouse_teleop/mouse_teleop.egg-info to /home/breath/f1tenth_ws/install/mouse_teleop/lib/python3.8/site-packages/mouse_teleop-0.3.0-py3.8.egg-info
+[2.936s] running install_scripts
+[2.982s] Installing mouse_teleop script to /home/breath/f1tenth_ws/install/mouse_teleop/lib/mouse_teleop
+[2.982s] writing list of installed files to '/home/breath/f1tenth_ws/build/mouse_teleop/install.log'
+[3.111s] Invoked command in '/home/breath/f1tenth_ws/src/f1tenth_system/teleop_tools/mouse_teleop' returned '0': PS1=(raceline) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/breath/f1tenth_ws/build/mouse_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/breath/f1tenth_ws/install/mouse_teleop/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../../../build/mouse_teleop build --build-base /home/breath/f1tenth_ws/build/mouse_teleop/build install --record /home/breath/f1tenth_ws/build/mouse_teleop/install.log --install-scripts $base/lib/mouse_teleop --single-version-externally-managed install_data

@@ -1,0 +1,11 @@
+/home/breath/f1tenth_ws/src/build/spacenav/CMakeFiles/install/strip.dir
+/home/breath/f1tenth_ws/src/build/spacenav/CMakeFiles/install/local.dir
+/home/breath/f1tenth_ws/src/build/spacenav/CMakeFiles/install.dir
+/home/breath/f1tenth_ws/src/build/spacenav/CMakeFiles/list_install_components.dir
+/home/breath/f1tenth_ws/src/build/spacenav/CMakeFiles/rebuild_cache.dir
+/home/breath/f1tenth_ws/src/build/spacenav/CMakeFiles/spacenav_node.dir
+/home/breath/f1tenth_ws/src/build/spacenav/CMakeFiles/edit_cache.dir
+/home/breath/f1tenth_ws/src/build/spacenav/CMakeFiles/test.dir
+/home/breath/f1tenth_ws/src/build/spacenav/CMakeFiles/spacenav.dir
+/home/breath/f1tenth_ws/src/build/spacenav/CMakeFiles/spacenav_uninstall.dir
+/home/breath/f1tenth_ws/src/build/spacenav/CMakeFiles/uninstall.dir

@@ -1,0 +1,6 @@
+[ 16%] Built target gtest
+[ 33%] Built target gtest_main
+[ 50%] Built target example
+[ 66%] Built target diagnostic_status_wrapper_test
+[ 83%] Built target diagnostic_updater_test
+[100%] Built target status_msg_test

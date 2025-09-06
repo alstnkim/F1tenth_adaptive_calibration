@@ -1,0 +1,66 @@
+[0.000000] (-) TimerEvent: {}
+[0.000615] (-) JobUnselected: {'identifier': 'ackermann_msgs'}
+[0.000802] (-) JobUnselected: {'identifier': 'ackermann_mux'}
+[0.001209] (-) JobUnselected: {'identifier': 'asio_cmake_module'}
+[0.001504] (-) JobUnselected: {'identifier': 'control_msgs'}
+[0.001726] (-) JobUnselected: {'identifier': 'diagnostic_updater'}
+[0.001818] (-) JobUnselected: {'identifier': 'dummy_car'}
+[0.001977] (-) JobUnselected: {'identifier': 'icra_pure_pursuit'}
+[0.002048] (-) JobUnselected: {'identifier': 'io_context'}
+[0.002085] (-) JobUnselected: {'identifier': 'joy'}
+[0.002119] (-) JobUnselected: {'identifier': 'joy_linux'}
+[0.002168] (-) JobUnselected: {'identifier': 'joy_teleop'}
+[0.002203] (-) JobUnselected: {'identifier': 'key_teleop'}
+[0.002253] (-) JobUnselected: {'identifier': 'lane_follow'}
+[0.002607] (-) JobUnselected: {'identifier': 'laser_proc'}
+[0.002672] (-) JobUnselected: {'identifier': 'mouse_teleop'}
+[0.002776] (-) JobUnselected: {'identifier': 'opponent_predictor'}
+[0.002833] (-) JobUnselected: {'identifier': 'particle_filter'}
+[0.002868] (-) JobUnselected: {'identifier': 'pure_pursuit'}
+[0.002901] (-) JobUnselected: {'identifier': 'range_lib'}
+[0.002961] (-) JobUnselected: {'identifier': 'rosapi'}
+[0.002998] (-) JobUnselected: {'identifier': 'rosapi_msgs'}
+[0.003044] (-) JobUnselected: {'identifier': 'rosbridge_library'}
+[0.003245] (-) JobUnselected: {'identifier': 'rosbridge_msgs'}
+[0.003306] (-) JobUnselected: {'identifier': 'rosbridge_server'}
+[0.003400] (-) JobUnselected: {'identifier': 'rosbridge_suite'}
+[0.003454] (-) JobUnselected: {'identifier': 'rosbridge_test_msgs'}
+[0.003489] (-) JobUnselected: {'identifier': 'sdl2_vendor'}
+[0.003522] (-) JobUnselected: {'identifier': 'serial_driver'}
+[0.003563] (-) JobUnselected: {'identifier': 'spacenav'}
+[0.003597] (-) JobUnselected: {'identifier': 'stanley_avoidance'}
+[0.003850] (-) JobUnselected: {'identifier': 'teleop_tools'}
+[0.003922] (-) JobUnselected: {'identifier': 'teleop_tools_msgs'}
+[0.003983] (-) JobUnselected: {'identifier': 'test_interface_files'}
+[0.004042] (-) JobUnselected: {'identifier': 'test_msgs'}
+[0.004099] (-) JobUnselected: {'identifier': 'udp_driver'}
+[0.004155] (-) JobUnselected: {'identifier': 'udp_msgs'}
+[0.004211] (-) JobUnselected: {'identifier': 'urg_c'}
+[0.004266] (-) JobUnselected: {'identifier': 'urg_node'}
+[0.004321] (-) JobUnselected: {'identifier': 'urg_node_msgs'}
+[0.004376] (-) JobUnselected: {'identifier': 'vesc'}
+[0.004447] (-) JobUnselected: {'identifier': 'vesc_ackermann'}
+[0.004508] (-) JobUnselected: {'identifier': 'vesc_driver'}
+[0.004564] (-) JobUnselected: {'identifier': 'vesc_msgs'}
+[0.004620] (-) JobUnselected: {'identifier': 'waypoint_generator'}
+[0.004676] (-) JobUnselected: {'identifier': 'wiimote'}
+[0.004731] (-) JobUnselected: {'identifier': 'wiimote_msgs'}
+[0.004794] (f1tenth_stack) JobQueued: {'identifier': 'f1tenth_stack', 'dependencies': OrderedDict([('ackermann_msgs', '/home/breath/f1tenth_ws/install/ackermann_msgs'), ('asio_cmake_module', '/home/breath/f1tenth_ws/install/asio_cmake_module'), ('control_msgs', '/home/breath/f1tenth_ws/install/control_msgs'), ('diagnostic_updater', '/home/breath/f1tenth_ws/install/diagnostic_updater'), ('laser_proc', '/home/breath/f1tenth_ws/install/laser_proc'), ('rosapi_msgs', '/home/breath/f1tenth_ws/install/rosapi_msgs'), ('rosbridge_msgs', '/home/breath/f1tenth_ws/install/rosbridge_msgs'), ('rosbridge_test_msgs', '/home/breath/f1tenth_ws/install/rosbridge_test_msgs'), ('sdl2_vendor', '/home/breath/f1tenth_ws/install/sdl2_vendor'), ('teleop_tools_msgs', '/home/breath/f1tenth_ws/install/teleop_tools_msgs'), ('test_interface_files', '/home/breath/f1tenth_ws/install/test_interface_files'), ('udp_msgs', '/home/breath/f1tenth_ws/install/udp_msgs'), ('urg_c', '/home/breath/f1tenth_ws/install/urg_c'), ('urg_node_msgs', '/home/breath/f1tenth_ws/install/urg_node_msgs'), ('vesc_msgs', '/home/breath/f1tenth_ws/install/vesc_msgs'), ('ackermann_mux', '/home/breath/f1tenth_ws/install/ackermann_mux'), ('io_context', '/home/breath/f1tenth_ws/install/io_context'), ('joy', '/home/breath/f1tenth_ws/install/joy'), ('rosbridge_library', '/home/breath/f1tenth_ws/install/rosbridge_library'), ('test_msgs', '/home/breath/f1tenth_ws/install/test_msgs'), ('urg_node', '/home/breath/f1tenth_ws/install/urg_node'), ('vesc_ackermann', '/home/breath/f1tenth_ws/install/vesc_ackermann'), ('joy_teleop', '/home/breath/f1tenth_ws/install/joy_teleop'), ('rosapi', '/home/breath/f1tenth_ws/install/rosapi'), ('serial_driver', '/home/breath/f1tenth_ws/install/serial_driver'), ('rosbridge_server', '/home/breath/f1tenth_ws/install/rosbridge_server'), ('vesc_driver', '/home/breath/f1tenth_ws/install/vesc_driver'), ('vesc', '/home/breath/f1tenth_ws/install/vesc')])}
+[0.004942] (f1tenth_stack) JobStarted: {'identifier': 'f1tenth_stack'}
+[0.099237] (-) TimerEvent: {}
+[0.200056] (-) TimerEvent: {}
+[0.300904] (-) TimerEvent: {}
+[0.401557] (-) TimerEvent: {}
+[0.502277] (-) TimerEvent: {}
+[0.603039] (-) TimerEvent: {}
+[0.703780] (-) TimerEvent: {}
+[0.804626] (-) TimerEvent: {}
+[0.905355] (-) TimerEvent: {}
+[1.006124] (-) TimerEvent: {}
+[1.106883] (-) TimerEvent: {}
+[1.207637] (-) TimerEvent: {}
+[1.308404] (-) TimerEvent: {}
+[1.409210] (-) TimerEvent: {}
+[1.463863] (f1tenth_stack) StderrLine: {'line': b'Traceback (most recent call last):\n  File "/usr/lib/python3/dist-packages/colcon_parallel_executor/executor/parallel.py", line 75, in execute\n    loop.run_until_complete(future)\n  File "/usr/lib/python3.8/asyncio/base_events.py", line 603, in run_until_complete\n    self.run_forever()\n  File "/usr/lib/python3.8/asyncio/base_events.py", line 570, in run_forever\n    self._run_once()\n  File "/usr/lib/python3.8/asyncio/base_events.py", line 1823, in _run_once\n    event_list = self._selector.select(timeout)\n  File "/usr/lib/python3.8/selectors.py", line 468, in select\n    fd_event_list = self._selector.poll(timeout, max_ev)\nKeyboardInterrupt\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File "/usr/lib/python3/dist-packages/colcon_core/executor/__init__.py", line 91, in __call__\n    rc = await self.task(*args, **kwargs)\n  File "/usr/lib/python3/dist-packages/colcon_core/task/__init__.py", line 93, in __call__\n    return await task_method(*args, **kwargs)\n  File "/usr/lib/python3/dist-packages/colcon_ros/task/ament_python/build.py", line 102, in build\n    return await extension.build(additional_hooks=additional_hooks)\n  File "/usr/lib/python3/dist-packages/colcon_core/task/python/build.py", line 94, in build\n    available_commands = await self._get_available_commands(\n  File "/usr/lib/python3/dist-packages/colcon_core/task/python/build.py", line 192, in _get_available_commands\n    output = await check_output(\n  File "/usr/lib/python3/dist-packages/colcon_core/subprocess.py", line 129, in check_output\n    assert not rc, f\'Expected {args} to pass: {stderr_data}\'\nAssertionError: Expected [\'/usr/bin/python3\', \'-W\', \'ignore:setup.py install is deprecated\', \'setup.py\', \'--help-commands\'] to pass: Traceback (most recent call last):\n  File "setup.py", line 7, in <module>\n    setup(\n  File "/usr/lib/python3/dist-packages/setuptools/__init__.py", line 144, in setup\n    return distutils.core.setup(**attrs)\n  File "/usr/lib/python3.8/distutils/core.py", line 134, in setup\n    ok = dist.parse_command_line()\n  File "/usr/lib/python3/dist-packages/setuptools/dist.py", line 707, in parse_command_line\n    result = _Distribution.parse_command_line(self)\n  File "/usr/lib/python3.8/distutils/dist.py", line 480, in parse_command_line\n    if self.handle_display_options(option_order):\n  File "/usr/lib/python3/dist-packages/setuptools/dist.py", line 1092, in handle_display_options\n    return _Distribution.handle_display_options(self, option_order)\n  File "/usr/lib/python3.8/distutils/dist.py", line 683, in handle_display_options\n    self.print_commands()\n  File "/usr/lib/python3/dist-packages/setuptools/dist.py", line 843, in print_commands\n    cmdclass = ep.resolve()\n  File "/usr/lib/python3/dist-packages/pkg_resources/__init__.py", line 2451, in resolve\n    module = __import__(self.module_name, fromlist=[\'__name__\'], level=0)\n  File "/usr/lib/python3/dist-packages/setuptools/command/develop.py", line 11, in <module>\n    from setuptools.command.easy_install import easy_install\n  File "/usr/lib/python3/dist-packages/setuptools/command/easy_install.py", line 56, in <module>\n    from setuptools.package_index import (\n  File "/usr/lib/python3/dist-packages/setuptools/package_index.py", line 15, in <module>\n    from setuptools.extern.six.moves import urllib, http_client, configparser, map\n  File "<frozen importlib._bootstrap>", line 1039, in _handle_fromlist\n  File "/usr/lib/python3/dist-packages/setuptools/_vendor/six.py", line 92, in __get__\n    result = self._resolve()\n  File "/usr/lib/python3/dist-packages/setuptools/_vendor/six.py", line 115, in _resolve\n    return _import_module(self.mod)\n  File "/usr/lib/python3/dist-packages/setuptools/_vendor/six.py", line 82, in _import_module\n    __import__(name)\n  File "/usr/lib/python3.8/http/client.py", line 1368, in <module>\n    import ssl\n  File "/usr/lib/python3.8/ssl.py", line 98, in <module>\n    import _ssl             # if we can\'t import it, let the error propagate\nKeyboardInterrupt\n\n'}
+[1.465096] (f1tenth_stack) JobEnded: {'identifier': 'f1tenth_stack', 'rc': 'SIGINT'}
+[1.474692] (-) EventReactorShutdown: {}

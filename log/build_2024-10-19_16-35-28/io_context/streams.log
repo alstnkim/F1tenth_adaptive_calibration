@@ -1,0 +1,106 @@
+[0.132s] Invoking command in '/home/breath/f1tenth_ws/build/io_context': AMENT_PREFIX_PATH=/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/breath/f1tenth_ws/install/udp_msgs/lib:/usr/local/cuda-11.4/lib64:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib:/usr/local/cuda-11.4/lib64 PYTHONPATH=/home/breath/f1tenth_ws/install/udp_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/cmake /home/breath/f1tenth_ws/src/f1tenth_system/drivers/transport_drivers/io_context -DCMAKE_INSTALL_PREFIX=/home/breath/f1tenth_ws/install/io_context
+[5.693s] -- The C compiler identification is GNU 9.4.0
+[5.693s] -- The CXX compiler identification is GNU 9.4.0
+[5.693s] -- Check for working C compiler: /usr/bin/cc
+[5.693s] -- Check for working C compiler: /usr/bin/cc -- works
+[5.694s] -- Detecting C compiler ABI info
+[5.694s] -- Detecting C compiler ABI info - done
+[5.694s] -- Detecting C compile features
+[5.694s] -- Detecting C compile features - done
+[5.694s] -- Check for working CXX compiler: /usr/bin/c++
+[5.694s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[5.694s] -- Detecting CXX compiler ABI info
+[5.694s] -- Detecting CXX compiler ABI info - done
+[5.694s] -- Detecting CXX compile features
+[5.695s] -- Detecting CXX compile features - done
+[5.695s] -- Found ament_cmake_auto: 0.9.12 (/opt/ros/foxy/share/ament_cmake_auto/cmake)
+[5.695s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[5.695s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[5.695s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[5.695s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[5.695s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "1.1.1f")  
+[5.695s] -- Found FastRTPS: /opt/ros/foxy/include  
+[5.695s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[5.695s] -- Found rmw_implementation_cmake: 1.0.4 (/opt/ros/foxy/share/rmw_implementation_cmake/cmake)
+[5.696s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[5.696s] -- Looking for pthread.h
+[5.696s] -- Looking for pthread.h - found
+[5.696s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[5.696s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+[5.696s] -- Looking for pthread_create in pthreads
+[5.696s] -- Looking for pthread_create in pthreads - not found
+[5.696s] -- Looking for pthread_create in pthread
+[5.982s] -- Looking for pthread_create in pthread - found
+[5.984s] -- Found Threads: TRUE  
+[6.627s] -- Found ASIO: /usr/include  
+[6.633s] -- Found ament_lint_auto: 0.9.8 (/opt/ros/foxy/share/ament_lint_auto/cmake)
+[6.666s] -- Found gtest sources under '/opt/ros/foxy/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[6.672s] -- Check if compiler accepts -pthread
+[7.052s] -- Check if compiler accepts -pthread - yes
+[7.068s] -- Added test 'copyright' to check source files copyright and LICENSE
+[7.091s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[7.091s] -- Configured cppcheck include dirs: /home/breath/f1tenth_ws/src/f1tenth_system/drivers/transport_drivers/io_context/include
+[7.091s] -- Configured cppcheck exclude dirs and/or files: 
+[7.094s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[7.094s] -- Configured cpplint exclude dirs and/or files: 
+[7.096s] -- Added test 'lint_cmake' to check CMake code style
+[7.099s] -- Added test 'uncrustify' to check C / C++ code style
+[7.099s] -- Configured uncrustify additional arguments: 
+[7.100s] -- Added test 'xmllint' to check XML markup files
+[7.133s] -- Configuring done
+[7.203s] -- Generating done
+[7.215s] -- Build files have been written to: /home/breath/f1tenth_ws/build/io_context
+[7.247s] Invoked command in '/home/breath/f1tenth_ws/build/io_context' returned '0': AMENT_PREFIX_PATH=/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/breath/f1tenth_ws/install/udp_msgs/lib:/usr/local/cuda-11.4/lib64:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib:/usr/local/cuda-11.4/lib64 PYTHONPATH=/home/breath/f1tenth_ws/install/udp_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/cmake /home/breath/f1tenth_ws/src/f1tenth_system/drivers/transport_drivers/io_context -DCMAKE_INSTALL_PREFIX=/home/breath/f1tenth_ws/install/io_context
+[7.254s] Invoking command in '/home/breath/f1tenth_ws/build/io_context': AMENT_PREFIX_PATH=/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/breath/f1tenth_ws/install/udp_msgs/lib:/usr/local/cuda-11.4/lib64:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib:/usr/local/cuda-11.4/lib64 PYTHONPATH=/home/breath/f1tenth_ws/install/udp_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/breath/f1tenth_ws/build/io_context -- -j8 -l8
+[13.998s] [35m[1mScanning dependencies of target gtest[0m
+[13.998s] [ 11%] [32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[16.281s] [ 22%] [32m[1mLinking CXX static library libgtest.a[0m
+[16.471s] [ 22%] Built target gtest
+[16.509s] [35m[1mScanning dependencies of target gtest_main[0m
+[16.540s] [ 33%] [32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[18.287s] [ 44%] [32m[1mLinking CXX static library libgtest_main.a[0m
+[18.356s] [ 44%] Built target gtest_main
+[18.400s] [35m[1mScanning dependencies of target io_context[0m
+[18.515s] [ 55%] [32mBuilding CXX object CMakeFiles/io_context.dir/src/io_context.cpp.o[0m
+[21.686s] [ 66%] [32mBuilding CXX object CMakeFiles/io_context.dir/src/msg_converters/std_msgs.cpp.o[0m
+[24.317s] [ 77%] [32m[1mLinking CXX shared library libio_context.so[0m
+[24.579s] [ 77%] Built target io_context
+[24.600s] [35m[1mScanning dependencies of target test_io_context[0m
+[24.631s] [ 88%] [32mBuilding CXX object CMakeFiles/test_io_context.dir/test/test_io_context.cpp.o[0m
+[28.144s] [100%] [32m[1mLinking CXX executable test_io_context[0m
+[28.521s] [100%] Built target test_io_context
+[28.556s] Invoked command in '/home/breath/f1tenth_ws/build/io_context' returned '0': AMENT_PREFIX_PATH=/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/breath/f1tenth_ws/install/udp_msgs/lib:/usr/local/cuda-11.4/lib64:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib:/usr/local/cuda-11.4/lib64 PYTHONPATH=/home/breath/f1tenth_ws/install/udp_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/breath/f1tenth_ws/build/io_context -- -j8 -l8
+[28.628s] Invoking command in '/home/breath/f1tenth_ws/build/io_context': AMENT_PREFIX_PATH=/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/breath/f1tenth_ws/install/udp_msgs/lib:/usr/local/cuda-11.4/lib64:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib:/usr/local/cuda-11.4/lib64 PYTHONPATH=/home/breath/f1tenth_ws/install/udp_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/breath/f1tenth_ws/build/io_context
+[35.757s] -- Install configuration: ""
+[35.757s] -- Installing: /home/breath/f1tenth_ws/install/io_context/include
+[35.757s] -- Installing: /home/breath/f1tenth_ws/install/io_context/include/msg_converters
+[35.757s] -- Installing: /home/breath/f1tenth_ws/install/io_context/include/msg_converters/std_msgs.hpp
+[35.757s] -- Installing: /home/breath/f1tenth_ws/install/io_context/include/msg_converters/converters.hpp
+[35.757s] -- Installing: /home/breath/f1tenth_ws/install/io_context/include/msg_converters/example_interfaces.hpp
+[35.757s] -- Installing: /home/breath/f1tenth_ws/install/io_context/include/msg_converters/udp_msgs.hpp
+[35.758s] -- Installing: /home/breath/f1tenth_ws/install/io_context/include/io_context
+[35.758s] -- Installing: /home/breath/f1tenth_ws/install/io_context/include/io_context/io_context.hpp
+[35.758s] -- Installing: /home/breath/f1tenth_ws/install/io_context/include/io_context/common.hpp
+[35.758s] -- Installing: /home/breath/f1tenth_ws/install/io_context/share/io_context/environment/library_path.sh
+[35.758s] -- Installing: /home/breath/f1tenth_ws/install/io_context/share/io_context/environment/library_path.dsv
+[35.758s] -- Installing: /home/breath/f1tenth_ws/install/io_context/lib/libio_context.so
+[35.758s] -- Set runtime path of "/home/breath/f1tenth_ws/install/io_context/lib/libio_context.so" to ""
+[35.758s] -- Installing: /home/breath/f1tenth_ws/install/io_context/share/ament_index/resource_index/package_run_dependencies/io_context
+[35.758s] -- Installing: /home/breath/f1tenth_ws/install/io_context/share/ament_index/resource_index/parent_prefix_path/io_context
+[35.758s] -- Installing: /home/breath/f1tenth_ws/install/io_context/share/io_context/environment/ament_prefix_path.sh
+[35.759s] -- Installing: /home/breath/f1tenth_ws/install/io_context/share/io_context/environment/ament_prefix_path.dsv
+[35.759s] -- Installing: /home/breath/f1tenth_ws/install/io_context/share/io_context/environment/path.sh
+[35.759s] -- Installing: /home/breath/f1tenth_ws/install/io_context/share/io_context/environment/path.dsv
+[35.759s] -- Installing: /home/breath/f1tenth_ws/install/io_context/share/io_context/local_setup.bash
+[35.759s] -- Installing: /home/breath/f1tenth_ws/install/io_context/share/io_context/local_setup.sh
+[35.759s] -- Installing: /home/breath/f1tenth_ws/install/io_context/share/io_context/local_setup.zsh
+[35.759s] -- Installing: /home/breath/f1tenth_ws/install/io_context/share/io_context/local_setup.dsv
+[35.759s] -- Installing: /home/breath/f1tenth_ws/install/io_context/share/io_context/package.dsv
+[35.759s] -- Installing: /home/breath/f1tenth_ws/install/io_context/share/ament_index/resource_index/packages/io_context
+[35.759s] -- Installing: /home/breath/f1tenth_ws/install/io_context/share/io_context/cmake/ament_cmake_export_dependencies-extras.cmake
+[35.760s] -- Installing: /home/breath/f1tenth_ws/install/io_context/share/io_context/cmake/ament_cmake_export_include_directories-extras.cmake
+[35.760s] -- Installing: /home/breath/f1tenth_ws/install/io_context/share/io_context/cmake/ament_cmake_export_libraries-extras.cmake
+[35.760s] -- Installing: /home/breath/f1tenth_ws/install/io_context/share/io_context/cmake/io_contextConfig.cmake
+[35.760s] -- Installing: /home/breath/f1tenth_ws/install/io_context/share/io_context/cmake/io_contextConfig-version.cmake
+[35.760s] -- Installing: /home/breath/f1tenth_ws/install/io_context/share/io_context/package.xml
+[35.766s] Invoked command in '/home/breath/f1tenth_ws/build/io_context' returned '0': AMENT_PREFIX_PATH=/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/breath/f1tenth_ws/install/udp_msgs/lib:/usr/local/cuda-11.4/lib64:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib:/usr/local/cuda-11.4/lib64 PYTHONPATH=/home/breath/f1tenth_ws/install/udp_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/breath/f1tenth_ws/build/io_context

@@ -1,0 +1,135 @@
+[0.174s] Invoking command in '/home/breath/f1tenth_ws/build/ackermann_msgs': CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/wiimote:/home/breath/f1tenth_ws/install/wiimote_msgs:/home/breath/f1tenth_ws/install/waypoint_generator:/home/breath/f1tenth_ws/install/vesc:/home/breath/f1tenth_ws/install/vesc_driver:/home/breath/f1tenth_ws/install/vesc_ackermann:/home/breath/f1tenth_ws/install/vesc_msgs:/home/breath/f1tenth_ws/install/urg_node:/home/breath/f1tenth_ws/install/urg_node_msgs:/home/breath/f1tenth_ws/install/urg_c:/home/breath/f1tenth_ws/install/udp_driver:/home/breath/f1tenth_ws/install/serial_driver:/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop:/home/breath/f1tenth_ws/install/adaptive_calibration:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/spacenav:/home/breath/f1tenth_ws/install/joy:/home/breath/f1tenth_ws/install/sdl2_vendor:/home/breath/f1tenth_ws/install/rosbridge_test_msgs:/home/breath/f1tenth_ws/install/rosbridge_suite:/home/breath/f1tenth_ws/install/rosbridge_server:/home/breath/f1tenth_ws/install/rosbridge_msgs:/home/breath/f1tenth_ws/install/rosapi:/home/breath/f1tenth_ws/install/rosbridge_library:/home/breath/f1tenth_ws/install/rosapi_msgs:/home/breath/f1tenth_ws/install/range_lib:/home/breath/f1tenth_ws/install/pure_pursuit:/home/breath/f1tenth_ws/install/opponent_predictor:/home/breath/f1tenth_ws/install/laser_proc:/home/breath/f1tenth_ws/install/lane_follow:/home/breath/f1tenth_ws/install/joy_linux:/home/breath/f1tenth_ws/install/icra_pure_pursuit:/home/breath/f1tenth_ws/install/dummy_car:/home/breath/f1tenth_ws/install/ackermann_mux:/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/control_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:/home/breath/f1tenth_ws/install/ackermann_msgs::/opt/ros/foxy /usr/bin/cmake --build /home/breath/f1tenth_ws/build/ackermann_msgs -- -j8 -l8
+[0.345s] [  2%] Built target ackermann_msgs__cpp
+[0.355s] [ 12%] Built target ackermann_msgs__rosidl_generator_c
+[0.486s] [ 23%] Built target ackermann_msgs__rosidl_typesupport_introspection_cpp
+[0.522s] [ 33%] Built target ackermann_msgs__rosidl_typesupport_cpp
+[0.576s] [ 43%] Built target ackermann_msgs__rosidl_typesupport_introspection_c
+[0.577s] [ 53%] Built target ackermann_msgs__rosidl_typesupport_fastrtps_cpp
+[0.715s] [ 64%] Built target ackermann_msgs__rosidl_typesupport_c
+[0.781s] [ 74%] Built target ackermann_msgs__rosidl_typesupport_fastrtps_c
+[0.891s] [ 74%] Built target ackermann_msgs
+[0.974s] [ 76%] Built target ackermann_msgs__py
+[1.051s] [ 84%] Built target ackermann_msgs__python
+[1.187s] [ 89%] Built target ackermann_msgs__rosidl_typesupport_c__pyext
+[1.208s] [ 94%] Built target ackermann_msgs__rosidl_typesupport_fastrtps_c__pyext
+[1.228s] [100%] Built target ackermann_msgs__rosidl_typesupport_introspection_c__pyext
+[1.359s] Invoked command in '/home/breath/f1tenth_ws/build/ackermann_msgs' returned '0': CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/wiimote:/home/breath/f1tenth_ws/install/wiimote_msgs:/home/breath/f1tenth_ws/install/waypoint_generator:/home/breath/f1tenth_ws/install/vesc:/home/breath/f1tenth_ws/install/vesc_driver:/home/breath/f1tenth_ws/install/vesc_ackermann:/home/breath/f1tenth_ws/install/vesc_msgs:/home/breath/f1tenth_ws/install/urg_node:/home/breath/f1tenth_ws/install/urg_node_msgs:/home/breath/f1tenth_ws/install/urg_c:/home/breath/f1tenth_ws/install/udp_driver:/home/breath/f1tenth_ws/install/serial_driver:/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop:/home/breath/f1tenth_ws/install/adaptive_calibration:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/spacenav:/home/breath/f1tenth_ws/install/joy:/home/breath/f1tenth_ws/install/sdl2_vendor:/home/breath/f1tenth_ws/install/rosbridge_test_msgs:/home/breath/f1tenth_ws/install/rosbridge_suite:/home/breath/f1tenth_ws/install/rosbridge_server:/home/breath/f1tenth_ws/install/rosbridge_msgs:/home/breath/f1tenth_ws/install/rosapi:/home/breath/f1tenth_ws/install/rosbridge_library:/home/breath/f1tenth_ws/install/rosapi_msgs:/home/breath/f1tenth_ws/install/range_lib:/home/breath/f1tenth_ws/install/pure_pursuit:/home/breath/f1tenth_ws/install/opponent_predictor:/home/breath/f1tenth_ws/install/laser_proc:/home/breath/f1tenth_ws/install/lane_follow:/home/breath/f1tenth_ws/install/joy_linux:/home/breath/f1tenth_ws/install/icra_pure_pursuit:/home/breath/f1tenth_ws/install/dummy_car:/home/breath/f1tenth_ws/install/ackermann_mux:/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/control_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:/home/breath/f1tenth_ws/install/ackermann_msgs::/opt/ros/foxy /usr/bin/cmake --build /home/breath/f1tenth_ws/build/ackermann_msgs -- -j8 -l8
+[1.863s] Invoking command in '/home/breath/f1tenth_ws/build/ackermann_msgs': CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/wiimote:/home/breath/f1tenth_ws/install/wiimote_msgs:/home/breath/f1tenth_ws/install/waypoint_generator:/home/breath/f1tenth_ws/install/vesc:/home/breath/f1tenth_ws/install/vesc_driver:/home/breath/f1tenth_ws/install/vesc_ackermann:/home/breath/f1tenth_ws/install/vesc_msgs:/home/breath/f1tenth_ws/install/urg_node:/home/breath/f1tenth_ws/install/urg_node_msgs:/home/breath/f1tenth_ws/install/urg_c:/home/breath/f1tenth_ws/install/udp_driver:/home/breath/f1tenth_ws/install/serial_driver:/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop:/home/breath/f1tenth_ws/install/adaptive_calibration:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/spacenav:/home/breath/f1tenth_ws/install/joy:/home/breath/f1tenth_ws/install/sdl2_vendor:/home/breath/f1tenth_ws/install/rosbridge_test_msgs:/home/breath/f1tenth_ws/install/rosbridge_suite:/home/breath/f1tenth_ws/install/rosbridge_server:/home/breath/f1tenth_ws/install/rosbridge_msgs:/home/breath/f1tenth_ws/install/rosapi:/home/breath/f1tenth_ws/install/rosbridge_library:/home/breath/f1tenth_ws/install/rosapi_msgs:/home/breath/f1tenth_ws/install/range_lib:/home/breath/f1tenth_ws/install/pure_pursuit:/home/breath/f1tenth_ws/install/opponent_predictor:/home/breath/f1tenth_ws/install/laser_proc:/home/breath/f1tenth_ws/install/lane_follow:/home/breath/f1tenth_ws/install/joy_linux:/home/breath/f1tenth_ws/install/icra_pure_pursuit:/home/breath/f1tenth_ws/install/dummy_car:/home/breath/f1tenth_ws/install/ackermann_mux:/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/control_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:/home/breath/f1tenth_ws/install/ackermann_msgs::/opt/ros/foxy /usr/bin/cmake --install /home/breath/f1tenth_ws/build/ackermann_msgs
+[1.912s] -- Install configuration: ""
+[1.913s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/share/ament_index/resource_index/rosidl_interfaces/ackermann_msgs
+[1.913s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs
+[1.913s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg
+[1.913s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg/rosidl_generator_c__visibility_control.h
+[1.914s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg/detail
+[1.914s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg/detail/ackermann_drive_stamped__functions.h
+[1.914s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg/detail/ackermann_drive__type_support.h
+[1.914s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg/detail/ackermann_drive_stamped__struct.h
+[1.914s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg/detail/ackermann_drive_stamped__type_support.h
+[1.915s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg/detail/ackermann_drive__functions.c
+[1.915s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg/detail/ackermann_drive__functions.h
+[1.915s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg/detail/ackermann_drive_stamped__functions.c
+[1.915s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg/detail/ackermann_drive__struct.h
+[1.915s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg/ackermann_drive.h
+[1.916s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg/ackermann_drive_stamped.h
+[1.916s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/share/ackermann_msgs/environment/library_path.sh
+[1.916s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/share/ackermann_msgs/environment/library_path.dsv
+[1.916s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/lib/libackermann_msgs__rosidl_generator_c.so
+[1.917s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs
+[1.917s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg
+[1.917s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[1.918s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg/detail
+[1.918s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg/detail/ackermann_drive__rosidl_typesupport_fastrtps_c.h
+[1.918s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg/detail/ackermann_drive_stamped__rosidl_typesupport_fastrtps_c.h
+[1.918s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/lib/libackermann_msgs__rosidl_typesupport_fastrtps_c.so
+[1.918s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs
+[1.919s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg
+[1.919s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[1.919s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg/detail
+[1.919s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg/detail/ackermann_drive_stamped__rosidl_typesupport_fastrtps_cpp.hpp
+[1.919s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg/detail/ackermann_drive__rosidl_typesupport_fastrtps_cpp.hpp
+[1.919s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg/detail/dds_fastrtps
+[1.919s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/lib/libackermann_msgs__rosidl_typesupport_fastrtps_cpp.so
+[1.920s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs
+[1.920s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg
+[1.920s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg/detail
+[1.920s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg/detail/ackermann_drive_stamped__type_support.c
+[1.920s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg/detail/ackermann_drive__type_support.c
+[1.920s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg/detail/ackermann_drive_stamped__rosidl_typesupport_introspection_c.h
+[1.920s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg/detail/ackermann_drive__rosidl_typesupport_introspection_c.h
+[1.921s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[1.921s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/lib/libackermann_msgs__rosidl_typesupport_introspection_c.so
+[1.921s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/lib/libackermann_msgs__rosidl_typesupport_c.so
+[1.921s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs
+[1.921s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg
+[1.922s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg/ackermann_drive_stamped.hpp
+[1.922s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg/detail
+[1.922s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg/detail/ackermann_drive_stamped__type_support.hpp
+[1.922s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg/detail/ackermann_drive_stamped__struct.hpp
+[1.922s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg/detail/ackermann_drive_stamped__builder.hpp
+[1.922s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg/detail/ackermann_drive__traits.hpp
+[1.922s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg/detail/ackermann_drive__builder.hpp
+[1.923s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg/detail/ackermann_drive__struct.hpp
+[1.923s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg/detail/ackermann_drive__type_support.hpp
+[1.923s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg/detail/ackermann_drive_stamped__traits.hpp
+[1.923s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg/ackermann_drive.hpp
+[1.923s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[1.923s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs
+[1.923s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg
+[1.924s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg/detail
+[1.924s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg/detail/ackermann_drive__type_support.cpp
+[1.924s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg/detail/ackermann_drive__rosidl_typesupport_introspection_cpp.hpp
+[1.924s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg/detail/ackermann_drive_stamped__rosidl_typesupport_introspection_cpp.hpp
+[1.925s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/include/ackermann_msgs/msg/detail/ackermann_drive_stamped__type_support.cpp
+[1.925s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/lib/libackermann_msgs__rosidl_typesupport_introspection_cpp.so
+[1.925s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/lib/libackermann_msgs__rosidl_typesupport_cpp.so
+[1.925s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/share/ackermann_msgs/environment/pythonpath.sh
+[1.925s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/share/ackermann_msgs/environment/pythonpath.dsv
+[1.925s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/lib/python3.8/site-packages/ackermann_msgs/__init__.py
+[2.076s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/lib/python3.8/site-packages/ackermann_msgs/msg
+[2.076s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/lib/python3.8/site-packages/ackermann_msgs/msg/_ackermann_drive.py
+[2.077s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/lib/python3.8/site-packages/ackermann_msgs/msg/__init__.py
+[2.077s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/lib/python3.8/site-packages/ackermann_msgs/msg/_ackermann_drive_s.c
+[2.077s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/lib/python3.8/site-packages/ackermann_msgs/msg/_ackermann_drive_stamped.py
+[2.077s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/lib/python3.8/site-packages/ackermann_msgs/msg/_ackermann_drive_stamped_s.c
+[2.078s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/lib/python3.8/site-packages/ackermann_msgs/ackermann_msgs_s__rosidl_typesupport_fastrtps_c.cpython-38-aarch64-linux-gnu.so
+[2.078s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/lib/python3.8/site-packages/ackermann_msgs/ackermann_msgs_s__rosidl_typesupport_introspection_c.cpython-38-aarch64-linux-gnu.so
+[2.078s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/lib/python3.8/site-packages/ackermann_msgs/ackermann_msgs_s__rosidl_typesupport_c.cpython-38-aarch64-linux-gnu.so
+[2.078s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/lib/libackermann_msgs__python.so
+[2.079s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/share/ackermann_msgs/msg/AckermannDrive.idl
+[2.079s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/share/ackermann_msgs/msg/AckermannDriveStamped.idl
+[2.079s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/share/ackermann_msgs/msg/AckermannDrive.msg
+[2.079s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/share/ackermann_msgs/msg/AckermannDriveStamped.msg
+[2.080s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/share/ament_index/resource_index/package_run_dependencies/ackermann_msgs
+[2.083s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/share/ament_index/resource_index/parent_prefix_path/ackermann_msgs
+[2.084s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/share/ackermann_msgs/environment/ament_prefix_path.sh
+[2.084s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/share/ackermann_msgs/environment/ament_prefix_path.dsv
+[2.084s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/share/ackermann_msgs/environment/path.sh
+[2.085s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/share/ackermann_msgs/environment/path.dsv
+[2.085s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/share/ackermann_msgs/local_setup.bash
+[2.085s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/share/ackermann_msgs/local_setup.sh
+[2.086s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/share/ackermann_msgs/local_setup.zsh
+[2.086s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/share/ackermann_msgs/local_setup.dsv
+[2.086s] -- Installing: /home/breath/f1tenth_ws/install/ackermann_msgs/share/ackermann_msgs/package.dsv
+[2.086s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/share/ament_index/resource_index/packages/ackermann_msgs
+[2.087s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/share/ackermann_msgs/cmake/ackermann_msgs__rosidl_generator_cExport.cmake
+[2.087s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/share/ackermann_msgs/cmake/ackermann_msgs__rosidl_generator_cExport-noconfig.cmake
+[2.087s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/share/ackermann_msgs/cmake/ackermann_msgs__rosidl_typesupport_introspection_cExport.cmake
+[2.087s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/share/ackermann_msgs/cmake/ackermann_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[2.087s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/share/ackermann_msgs/cmake/ackermann_msgs__rosidl_typesupport_cExport.cmake
+[2.088s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/share/ackermann_msgs/cmake/ackermann_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[2.088s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/share/ackermann_msgs/cmake/ackermann_msgs__rosidl_generator_cppExport.cmake
+[2.088s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/share/ackermann_msgs/cmake/ackermann_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[2.088s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/share/ackermann_msgs/cmake/ackermann_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[2.088s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/share/ackermann_msgs/cmake/ackermann_msgs__rosidl_typesupport_cppExport.cmake
+[2.088s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/share/ackermann_msgs/cmake/ackermann_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[2.089s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/share/ackermann_msgs/cmake/rosidl_cmake-extras.cmake
+[2.089s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/share/ackermann_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[2.089s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/share/ackermann_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[2.089s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/share/ackermann_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[2.089s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/share/ackermann_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[2.090s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/share/ackermann_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[2.090s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/share/ackermann_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[2.091s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/share/ackermann_msgs/cmake/ackermann_msgsConfig.cmake
+[2.107s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/share/ackermann_msgs/cmake/ackermann_msgsConfig-version.cmake
+[2.108s] -- Up-to-date: /home/breath/f1tenth_ws/install/ackermann_msgs/share/ackermann_msgs/package.xml
+[2.108s] Invoked command in '/home/breath/f1tenth_ws/build/ackermann_msgs' returned '0': CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/wiimote:/home/breath/f1tenth_ws/install/wiimote_msgs:/home/breath/f1tenth_ws/install/waypoint_generator:/home/breath/f1tenth_ws/install/vesc:/home/breath/f1tenth_ws/install/vesc_driver:/home/breath/f1tenth_ws/install/vesc_ackermann:/home/breath/f1tenth_ws/install/vesc_msgs:/home/breath/f1tenth_ws/install/urg_node:/home/breath/f1tenth_ws/install/urg_node_msgs:/home/breath/f1tenth_ws/install/urg_c:/home/breath/f1tenth_ws/install/udp_driver:/home/breath/f1tenth_ws/install/serial_driver:/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop:/home/breath/f1tenth_ws/install/adaptive_calibration:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/spacenav:/home/breath/f1tenth_ws/install/joy:/home/breath/f1tenth_ws/install/sdl2_vendor:/home/breath/f1tenth_ws/install/rosbridge_test_msgs:/home/breath/f1tenth_ws/install/rosbridge_suite:/home/breath/f1tenth_ws/install/rosbridge_server:/home/breath/f1tenth_ws/install/rosbridge_msgs:/home/breath/f1tenth_ws/install/rosapi:/home/breath/f1tenth_ws/install/rosbridge_library:/home/breath/f1tenth_ws/install/rosapi_msgs:/home/breath/f1tenth_ws/install/range_lib:/home/breath/f1tenth_ws/install/pure_pursuit:/home/breath/f1tenth_ws/install/opponent_predictor:/home/breath/f1tenth_ws/install/laser_proc:/home/breath/f1tenth_ws/install/lane_follow:/home/breath/f1tenth_ws/install/joy_linux:/home/breath/f1tenth_ws/install/icra_pure_pursuit:/home/breath/f1tenth_ws/install/dummy_car:/home/breath/f1tenth_ws/install/ackermann_mux:/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/control_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:/home/breath/f1tenth_ws/install/ackermann_msgs::/opt/ros/foxy /usr/bin/cmake --install /home/breath/f1tenth_ws/build/ackermann_msgs

@@ -1,0 +1,12 @@
+[0.080s] Invoking command in '/home/breath/f1tenth_ws/build/udp_msgs': PS1=(raceline) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /usr/bin/cmake /home/breath/f1tenth_ws/src/f1tenth_system/msgs/udp_msgs -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/breath/f1tenth_ws/install/udp_msgs
+[0.151s] -- Configuring incomplete, errors occurred!
+[0.151s] See also "/home/breath/f1tenth_ws/build/udp_msgs/CMakeFiles/CMakeOutput.log".
+[0.152s] CMake Error at CMakeLists.txt:22 (if):
+[0.152s]   if given arguments:
+[0.153s] 
+[0.153s]     "STREQUAL" "2"
+[0.153s] 
+[0.153s]   Unknown arguments specified
+[0.153s] 
+[0.153s] 
+[0.166s] Invoked command in '/home/breath/f1tenth_ws/build/udp_msgs' returned '1': PS1=(raceline) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /usr/bin/cmake /home/breath/f1tenth_ws/src/f1tenth_system/msgs/udp_msgs -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/breath/f1tenth_ws/install/udp_msgs

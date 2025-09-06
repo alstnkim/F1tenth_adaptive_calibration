@@ -1,0 +1,4 @@
+# generated from colcon_core/shell/template/command_prefix.sh.em
+. "/home/breath/f1tenth_ws/src/install/asio_cmake_module/share/asio_cmake_module/package.sh"
+. "/home/breath/f1tenth_ws/src/install/udp_msgs/share/udp_msgs/package.sh"
+. "/home/breath/f1tenth_ws/src/install/io_context/share/io_context/package.sh"

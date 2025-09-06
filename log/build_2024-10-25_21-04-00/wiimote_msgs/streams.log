@@ -1,0 +1,155 @@
+[0.216s] Invoking command in '/home/breath/f1tenth_ws/build/wiimote_msgs': CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/wiimote:/home/breath/f1tenth_ws/install/wiimote_msgs:/home/breath/f1tenth_ws/install/waypoint_generator:/home/breath/f1tenth_ws/install/vesc:/home/breath/f1tenth_ws/install/vesc_driver:/home/breath/f1tenth_ws/install/vesc_ackermann:/home/breath/f1tenth_ws/install/vesc_msgs:/home/breath/f1tenth_ws/install/urg_node:/home/breath/f1tenth_ws/install/urg_node_msgs:/home/breath/f1tenth_ws/install/urg_c:/home/breath/f1tenth_ws/install/udp_driver:/home/breath/f1tenth_ws/install/serial_driver:/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/spacenav:/home/breath/f1tenth_ws/install/joy:/home/breath/f1tenth_ws/install/sdl2_vendor:/home/breath/f1tenth_ws/install/rosbridge_test_msgs:/home/breath/f1tenth_ws/install/rosbridge_suite:/home/breath/f1tenth_ws/install/rosbridge_server:/home/breath/f1tenth_ws/install/rosbridge_msgs:/home/breath/f1tenth_ws/install/rosapi:/home/breath/f1tenth_ws/install/rosbridge_library:/home/breath/f1tenth_ws/install/rosapi_msgs:/home/breath/f1tenth_ws/install/range_lib:/home/breath/f1tenth_ws/install/pure_pursuit:/home/breath/f1tenth_ws/install/laser_proc:/home/breath/f1tenth_ws/install/joy_linux:/home/breath/f1tenth_ws/install/icra_pure_pursuit:/home/breath/f1tenth_ws/install/ackermann_mux:/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/control_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:/home/breath/f1tenth_ws/install/ackermann_msgs::/opt/ros/foxy /usr/bin/cmake --build /home/breath/f1tenth_ws/build/wiimote_msgs -- -j8 -l8
+[0.402s] [ 12%] Built target wiimote_msgs__cpp
+[0.402s] [ 12%] Built target wiimote_msgs__rosidl_generator_c
+[0.512s] [ 23%] Built target wiimote_msgs__rosidl_typesupport_fastrtps_cpp
+[0.533s] [ 38%] Built target wiimote_msgs__rosidl_typesupport_introspection_c
+[0.534s] [ 55%] Built target wiimote_msgs__rosidl_typesupport_introspection_cpp
+[0.535s] [ 55%] Built target wiimote_msgs__rosidl_typesupport_cpp
+[0.555s] [ 65%] Built target wiimote_msgs__rosidl_typesupport_c
+[0.620s] [ 76%] Built target wiimote_msgs__rosidl_typesupport_fastrtps_c
+[0.683s] [ 76%] Built target wiimote_msgs
+[0.752s] [ 78%] Built target wiimote_msgs__py
+[0.837s] [ 87%] Built target wiimote_msgs__python
+[0.919s] [ 91%] Built target wiimote_msgs__rosidl_typesupport_c__pyext
+[0.928s] [ 95%] Built target wiimote_msgs__rosidl_typesupport_fastrtps_c__pyext
+[0.948s] [100%] Built target wiimote_msgs__rosidl_typesupport_introspection_c__pyext
+[1.474s] Invoked command in '/home/breath/f1tenth_ws/build/wiimote_msgs' returned '0': CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/wiimote:/home/breath/f1tenth_ws/install/wiimote_msgs:/home/breath/f1tenth_ws/install/waypoint_generator:/home/breath/f1tenth_ws/install/vesc:/home/breath/f1tenth_ws/install/vesc_driver:/home/breath/f1tenth_ws/install/vesc_ackermann:/home/breath/f1tenth_ws/install/vesc_msgs:/home/breath/f1tenth_ws/install/urg_node:/home/breath/f1tenth_ws/install/urg_node_msgs:/home/breath/f1tenth_ws/install/urg_c:/home/breath/f1tenth_ws/install/udp_driver:/home/breath/f1tenth_ws/install/serial_driver:/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/spacenav:/home/breath/f1tenth_ws/install/joy:/home/breath/f1tenth_ws/install/sdl2_vendor:/home/breath/f1tenth_ws/install/rosbridge_test_msgs:/home/breath/f1tenth_ws/install/rosbridge_suite:/home/breath/f1tenth_ws/install/rosbridge_server:/home/breath/f1tenth_ws/install/rosbridge_msgs:/home/breath/f1tenth_ws/install/rosapi:/home/breath/f1tenth_ws/install/rosbridge_library:/home/breath/f1tenth_ws/install/rosapi_msgs:/home/breath/f1tenth_ws/install/range_lib:/home/breath/f1tenth_ws/install/pure_pursuit:/home/breath/f1tenth_ws/install/laser_proc:/home/breath/f1tenth_ws/install/joy_linux:/home/breath/f1tenth_ws/install/icra_pure_pursuit:/home/breath/f1tenth_ws/install/ackermann_mux:/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/control_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:/home/breath/f1tenth_ws/install/ackermann_msgs::/opt/ros/foxy /usr/bin/cmake --build /home/breath/f1tenth_ws/build/wiimote_msgs -- -j8 -l8
+[2.875s] Invoking command in '/home/breath/f1tenth_ws/build/wiimote_msgs': CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/wiimote:/home/breath/f1tenth_ws/install/wiimote_msgs:/home/breath/f1tenth_ws/install/waypoint_generator:/home/breath/f1tenth_ws/install/vesc:/home/breath/f1tenth_ws/install/vesc_driver:/home/breath/f1tenth_ws/install/vesc_ackermann:/home/breath/f1tenth_ws/install/vesc_msgs:/home/breath/f1tenth_ws/install/urg_node:/home/breath/f1tenth_ws/install/urg_node_msgs:/home/breath/f1tenth_ws/install/urg_c:/home/breath/f1tenth_ws/install/udp_driver:/home/breath/f1tenth_ws/install/serial_driver:/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/spacenav:/home/breath/f1tenth_ws/install/joy:/home/breath/f1tenth_ws/install/sdl2_vendor:/home/breath/f1tenth_ws/install/rosbridge_test_msgs:/home/breath/f1tenth_ws/install/rosbridge_suite:/home/breath/f1tenth_ws/install/rosbridge_server:/home/breath/f1tenth_ws/install/rosbridge_msgs:/home/breath/f1tenth_ws/install/rosapi:/home/breath/f1tenth_ws/install/rosbridge_library:/home/breath/f1tenth_ws/install/rosapi_msgs:/home/breath/f1tenth_ws/install/range_lib:/home/breath/f1tenth_ws/install/pure_pursuit:/home/breath/f1tenth_ws/install/laser_proc:/home/breath/f1tenth_ws/install/joy_linux:/home/breath/f1tenth_ws/install/icra_pure_pursuit:/home/breath/f1tenth_ws/install/ackermann_mux:/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/control_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:/home/breath/f1tenth_ws/install/ackermann_msgs::/opt/ros/foxy /usr/bin/cmake --install /home/breath/f1tenth_ws/build/wiimote_msgs
+[2.917s] -- Install configuration: ""
+[2.918s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/share/ament_index/resource_index/rosidl_interfaces/wiimote_msgs
+[2.923s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs
+[2.924s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg
+[2.925s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/rosidl_generator_c__visibility_control.h
+[2.925s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/ir_source_info.h
+[2.926s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail
+[2.926s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/state__struct.h
+[2.927s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/timed_switch__functions.h
+[2.927s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/state__type_support.h
+[2.927s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/state__functions.h
+[2.927s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/ir_source_info__functions.h
+[2.928s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/timed_switch__type_support.h
+[2.928s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/ir_source_info__type_support.h
+[2.928s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/timed_switch__struct.h
+[2.928s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/state__functions.c
+[2.929s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/timed_switch__functions.c
+[2.930s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/ir_source_info__functions.c
+[2.930s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/ir_source_info__struct.h
+[2.930s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/state.h
+[2.930s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/timed_switch.h
+[2.931s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/environment/library_path.sh
+[2.931s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/environment/library_path.dsv
+[2.933s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/lib/libwiimote_msgs__rosidl_generator_c.so
+[2.934s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs
+[2.934s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg
+[2.934s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[2.936s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail
+[2.937s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/timed_switch__rosidl_typesupport_fastrtps_c.h
+[2.937s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/state__rosidl_typesupport_fastrtps_c.h
+[2.938s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/ir_source_info__rosidl_typesupport_fastrtps_c.h
+[2.941s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/lib/libwiimote_msgs__rosidl_typesupport_fastrtps_c.so
+[2.941s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs
+[2.941s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg
+[2.941s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[2.941s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail
+[2.941s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/timed_switch__rosidl_typesupport_fastrtps_cpp.hpp
+[2.942s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/state__rosidl_typesupport_fastrtps_cpp.hpp
+[2.942s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/ir_source_info__rosidl_typesupport_fastrtps_cpp.hpp
+[2.942s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/dds_fastrtps
+[2.942s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/lib/libwiimote_msgs__rosidl_typesupport_fastrtps_cpp.so
+[2.942s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs
+[2.942s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg
+[2.942s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail
+[2.943s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/state__rosidl_typesupport_introspection_c.h
+[2.943s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/timed_switch__rosidl_typesupport_introspection_c.h
+[2.943s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/ir_source_info__type_support.c
+[2.943s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/timed_switch__type_support.c
+[2.943s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/state__type_support.c
+[2.943s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/ir_source_info__rosidl_typesupport_introspection_c.h
+[2.943s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[2.943s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/lib/libwiimote_msgs__rosidl_typesupport_introspection_c.so
+[2.943s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/lib/libwiimote_msgs__rosidl_typesupport_c.so
+[2.944s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs
+[2.944s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg
+[2.944s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/state.hpp
+[2.944s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/ir_source_info.hpp
+[2.944s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail
+[2.944s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/ir_source_info__type_support.hpp
+[2.944s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/timed_switch__type_support.hpp
+[2.944s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/timed_switch__builder.hpp
+[2.944s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/state__traits.hpp
+[2.945s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/timed_switch__traits.hpp
+[2.945s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/ir_source_info__builder.hpp
+[2.945s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/ir_source_info__struct.hpp
+[2.945s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/state__type_support.hpp
+[2.945s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/timed_switch__struct.hpp
+[2.945s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/state__builder.hpp
+[2.945s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/ir_source_info__traits.hpp
+[2.945s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/state__struct.hpp
+[2.946s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/timed_switch.hpp
+[2.946s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[2.946s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs
+[2.946s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg
+[2.946s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail
+[2.946s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/state__rosidl_typesupport_introspection_cpp.hpp
+[2.946s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/ir_source_info__type_support.cpp
+[2.947s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/state__type_support.cpp
+[2.947s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/timed_switch__rosidl_typesupport_introspection_cpp.hpp
+[2.947s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/timed_switch__type_support.cpp
+[2.947s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/include/wiimote_msgs/msg/detail/ir_source_info__rosidl_typesupport_introspection_cpp.hpp
+[2.947s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/lib/libwiimote_msgs__rosidl_typesupport_introspection_cpp.so
+[2.947s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/lib/libwiimote_msgs__rosidl_typesupport_cpp.so
+[2.947s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/environment/pythonpath.sh
+[2.947s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/environment/pythonpath.dsv
+[2.947s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/lib/python3.8/site-packages/wiimote_msgs/__init__.py
+[3.049s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/lib/python3.8/site-packages/wiimote_msgs/msg
+[3.049s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/lib/python3.8/site-packages/wiimote_msgs/msg/_state.py
+[3.049s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/lib/python3.8/site-packages/wiimote_msgs/msg/_state_s.c
+[3.049s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/lib/python3.8/site-packages/wiimote_msgs/msg/__init__.py
+[3.049s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/lib/python3.8/site-packages/wiimote_msgs/msg/_timed_switch.py
+[3.050s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/lib/python3.8/site-packages/wiimote_msgs/msg/_ir_source_info_s.c
+[3.050s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/lib/python3.8/site-packages/wiimote_msgs/msg/_timed_switch_s.c
+[3.050s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/lib/python3.8/site-packages/wiimote_msgs/msg/_ir_source_info.py
+[3.050s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/lib/python3.8/site-packages/wiimote_msgs/wiimote_msgs_s__rosidl_typesupport_fastrtps_c.cpython-38-aarch64-linux-gnu.so
+[3.052s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/lib/python3.8/site-packages/wiimote_msgs/wiimote_msgs_s__rosidl_typesupport_introspection_c.cpython-38-aarch64-linux-gnu.so
+[3.054s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/lib/python3.8/site-packages/wiimote_msgs/wiimote_msgs_s__rosidl_typesupport_c.cpython-38-aarch64-linux-gnu.so
+[3.060s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/lib/libwiimote_msgs__python.so
+[3.060s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/msg/IrSourceInfo.idl
+[3.060s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/msg/State.idl
+[3.061s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/msg/TimedSwitch.idl
+[3.061s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/msg/IrSourceInfo.msg
+[3.061s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/msg/State.msg
+[3.061s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/msg/TimedSwitch.msg
+[3.061s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/share/ament_index/resource_index/package_run_dependencies/wiimote_msgs
+[3.061s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/share/ament_index/resource_index/parent_prefix_path/wiimote_msgs
+[3.061s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/environment/ament_prefix_path.sh
+[3.062s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/environment/ament_prefix_path.dsv
+[3.062s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/environment/path.sh
+[3.062s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/environment/path.dsv
+[3.062s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/local_setup.bash
+[3.062s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/local_setup.sh
+[3.062s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/local_setup.zsh
+[3.062s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/local_setup.dsv
+[3.063s] -- Installing: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/package.dsv
+[3.063s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/share/ament_index/resource_index/packages/wiimote_msgs
+[3.063s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/cmake/wiimote_msgs__rosidl_generator_cExport.cmake
+[3.063s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/cmake/wiimote_msgs__rosidl_generator_cExport-noconfig.cmake
+[3.063s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/cmake/wiimote_msgs__rosidl_typesupport_introspection_cExport.cmake
+[3.063s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/cmake/wiimote_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[3.063s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/cmake/wiimote_msgs__rosidl_typesupport_cExport.cmake
+[3.063s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/cmake/wiimote_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[3.065s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/cmake/wiimote_msgs__rosidl_generator_cppExport.cmake
+[3.067s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/cmake/wiimote_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[3.067s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/cmake/wiimote_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[3.068s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/cmake/wiimote_msgs__rosidl_typesupport_cppExport.cmake
+[3.068s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/cmake/wiimote_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[3.068s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/cmake/rosidl_cmake-extras.cmake
+[3.068s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[3.069s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[3.069s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[3.070s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[3.070s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[3.070s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[3.071s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/cmake/wiimote_msgsConfig.cmake
+[3.071s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/cmake/wiimote_msgsConfig-version.cmake
+[3.071s] -- Up-to-date: /home/breath/f1tenth_ws/install/wiimote_msgs/share/wiimote_msgs/package.xml
+[3.105s] Invoked command in '/home/breath/f1tenth_ws/build/wiimote_msgs' returned '0': CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/wiimote:/home/breath/f1tenth_ws/install/wiimote_msgs:/home/breath/f1tenth_ws/install/waypoint_generator:/home/breath/f1tenth_ws/install/vesc:/home/breath/f1tenth_ws/install/vesc_driver:/home/breath/f1tenth_ws/install/vesc_ackermann:/home/breath/f1tenth_ws/install/vesc_msgs:/home/breath/f1tenth_ws/install/urg_node:/home/breath/f1tenth_ws/install/urg_node_msgs:/home/breath/f1tenth_ws/install/urg_c:/home/breath/f1tenth_ws/install/udp_driver:/home/breath/f1tenth_ws/install/serial_driver:/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/spacenav:/home/breath/f1tenth_ws/install/joy:/home/breath/f1tenth_ws/install/sdl2_vendor:/home/breath/f1tenth_ws/install/rosbridge_test_msgs:/home/breath/f1tenth_ws/install/rosbridge_suite:/home/breath/f1tenth_ws/install/rosbridge_server:/home/breath/f1tenth_ws/install/rosbridge_msgs:/home/breath/f1tenth_ws/install/rosapi:/home/breath/f1tenth_ws/install/rosbridge_library:/home/breath/f1tenth_ws/install/rosapi_msgs:/home/breath/f1tenth_ws/install/range_lib:/home/breath/f1tenth_ws/install/pure_pursuit:/home/breath/f1tenth_ws/install/laser_proc:/home/breath/f1tenth_ws/install/joy_linux:/home/breath/f1tenth_ws/install/icra_pure_pursuit:/home/breath/f1tenth_ws/install/ackermann_mux:/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/control_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:/home/breath/f1tenth_ws/install/ackermann_msgs::/opt/ros/foxy /usr/bin/cmake --install /home/breath/f1tenth_ws/build/wiimote_msgs

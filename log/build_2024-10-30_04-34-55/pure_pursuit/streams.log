@@ -1,0 +1,40 @@
+[0.035s] Invoking command in '/home/breath/f1tenth_ws/build/pure_pursuit': AMENT_PREFIX_PATH=/home/breath/f1tenth_ws/install/ackermann_msgs CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/ackermann_msgs${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/breath/f1tenth_ws/install/ackermann_msgs/lib:/usr/local/cuda-11.4/lib64 PYTHONPATH=/home/breath/f1tenth_ws/install/ackermann_msgs/lib/python3.8/site-packages /usr/bin/cmake --build /home/breath/f1tenth_ws/build/pure_pursuit -- -j8 -l8
+[0.160s] [35m[1mScanning dependencies of target waypoint_visualizer[0m
+[0.166s] [35m[1mScanning dependencies of target pure_pursuit[0m
+[0.227s] [ 25%] [32mBuilding CXX object CMakeFiles/waypoint_visualizer.dir/src/waypoint_visualizer.cpp.o[0m
+[0.259s] [ 50%] [32mBuilding CXX object CMakeFiles/pure_pursuit.dir/src/pure_pursuit.cpp.o[0m
+[7.487s] [ 75%] [32m[1mLinking CXX executable waypoint_visualizer[0m
+[7.851s] [ 75%] Built target waypoint_visualizer
+[16.480s] [100%] [32m[1mLinking CXX executable pure_pursuit[0m
+[17.128s] [100%] Built target pure_pursuit
+[17.150s] Invoked command in '/home/breath/f1tenth_ws/build/pure_pursuit' returned '0': AMENT_PREFIX_PATH=/home/breath/f1tenth_ws/install/ackermann_msgs CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/ackermann_msgs${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/breath/f1tenth_ws/install/ackermann_msgs/lib:/usr/local/cuda-11.4/lib64 PYTHONPATH=/home/breath/f1tenth_ws/install/ackermann_msgs/lib/python3.8/site-packages /usr/bin/cmake --build /home/breath/f1tenth_ws/build/pure_pursuit -- -j8 -l8
+[17.231s] Invoking command in '/home/breath/f1tenth_ws/build/pure_pursuit': AMENT_PREFIX_PATH=/home/breath/f1tenth_ws/install/ackermann_msgs CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/ackermann_msgs${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/breath/f1tenth_ws/install/ackermann_msgs/lib:/usr/local/cuda-11.4/lib64 PYTHONPATH=/home/breath/f1tenth_ws/install/ackermann_msgs/lib/python3.8/site-packages /usr/bin/cmake --install /home/breath/f1tenth_ws/build/pure_pursuit
+[17.247s] -- Install configuration: ""
+[17.247s] -- Installing: /home/breath/f1tenth_ws/install/pure_pursuit/lib/pure_pursuit/pure_pursuit
+[17.255s] -- Set runtime path of "/home/breath/f1tenth_ws/install/pure_pursuit/lib/pure_pursuit/pure_pursuit" to ""
+[17.255s] -- Installing: /home/breath/f1tenth_ws/install/pure_pursuit/lib/pure_pursuit/waypoint_visualizer
+[17.259s] -- Set runtime path of "/home/breath/f1tenth_ws/install/pure_pursuit/lib/pure_pursuit/waypoint_visualizer" to ""
+[17.259s] -- Up-to-date: /home/breath/f1tenth_ws/install/pure_pursuit/share/pure_pursuit/launch
+[17.259s] -- Up-to-date: /home/breath/f1tenth_ws/install/pure_pursuit/share/pure_pursuit/launch/sim_pure_pursuit.rviz
+[17.259s] -- Up-to-date: /home/breath/f1tenth_ws/install/pure_pursuit/share/pure_pursuit/launch/pure_pursuit.rviz
+[17.259s] -- Up-to-date: /home/breath/f1tenth_ws/install/pure_pursuit/share/pure_pursuit/launch/sim_pure_pursuit_launch.py
+[17.260s] -- Up-to-date: /home/breath/f1tenth_ws/install/pure_pursuit/share/pure_pursuit/launch/pure_pursuit_launch.py
+[17.260s] -- Up-to-date: /home/breath/f1tenth_ws/install/pure_pursuit/share/pure_pursuit/config
+[17.260s] -- Up-to-date: /home/breath/f1tenth_ws/install/pure_pursuit/share/pure_pursuit/config/sim_config.yaml
+[17.260s] -- Installing: /home/breath/f1tenth_ws/install/pure_pursuit/share/pure_pursuit/config/config.yaml
+[17.260s] -- Up-to-date: /home/breath/f1tenth_ws/install/pure_pursuit/share/ament_index/resource_index/package_run_dependencies/pure_pursuit
+[17.260s] -- Up-to-date: /home/breath/f1tenth_ws/install/pure_pursuit/share/ament_index/resource_index/parent_prefix_path/pure_pursuit
+[17.261s] -- Up-to-date: /home/breath/f1tenth_ws/install/pure_pursuit/share/pure_pursuit/environment/ament_prefix_path.sh
+[17.261s] -- Up-to-date: /home/breath/f1tenth_ws/install/pure_pursuit/share/pure_pursuit/environment/ament_prefix_path.dsv
+[17.261s] -- Up-to-date: /home/breath/f1tenth_ws/install/pure_pursuit/share/pure_pursuit/environment/path.sh
+[17.261s] -- Up-to-date: /home/breath/f1tenth_ws/install/pure_pursuit/share/pure_pursuit/environment/path.dsv
+[17.261s] -- Up-to-date: /home/breath/f1tenth_ws/install/pure_pursuit/share/pure_pursuit/local_setup.bash
+[17.261s] -- Up-to-date: /home/breath/f1tenth_ws/install/pure_pursuit/share/pure_pursuit/local_setup.sh
+[17.262s] -- Up-to-date: /home/breath/f1tenth_ws/install/pure_pursuit/share/pure_pursuit/local_setup.zsh
+[17.262s] -- Up-to-date: /home/breath/f1tenth_ws/install/pure_pursuit/share/pure_pursuit/local_setup.dsv
+[17.262s] -- Installing: /home/breath/f1tenth_ws/install/pure_pursuit/share/pure_pursuit/package.dsv
+[17.262s] -- Up-to-date: /home/breath/f1tenth_ws/install/pure_pursuit/share/ament_index/resource_index/packages/pure_pursuit
+[17.262s] -- Up-to-date: /home/breath/f1tenth_ws/install/pure_pursuit/share/pure_pursuit/cmake/pure_pursuitConfig.cmake
+[17.262s] -- Up-to-date: /home/breath/f1tenth_ws/install/pure_pursuit/share/pure_pursuit/cmake/pure_pursuitConfig-version.cmake
+[17.262s] -- Up-to-date: /home/breath/f1tenth_ws/install/pure_pursuit/share/pure_pursuit/package.xml
+[17.267s] Invoked command in '/home/breath/f1tenth_ws/build/pure_pursuit' returned '0': AMENT_PREFIX_PATH=/home/breath/f1tenth_ws/install/ackermann_msgs CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/ackermann_msgs${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/breath/f1tenth_ws/install/ackermann_msgs/lib:/usr/local/cuda-11.4/lib64 PYTHONPATH=/home/breath/f1tenth_ws/install/ackermann_msgs/lib/python3.8/site-packages /usr/bin/cmake --install /home/breath/f1tenth_ws/build/pure_pursuit

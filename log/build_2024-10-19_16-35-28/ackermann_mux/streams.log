@@ -1,0 +1,105 @@
+[0.050s] Invoking command in '/home/breath/f1tenth_ws/build/ackermann_mux': AMENT_PREFIX_PATH=/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/ackermann_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/ackermann_msgs${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/breath/f1tenth_ws/install/diagnostic_updater/lib:/home/breath/f1tenth_ws/install/ackermann_msgs/lib:/usr/local/cuda-11.4/lib64:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib:/usr/local/cuda-11.4/lib64 PYTHONPATH=/home/breath/f1tenth_ws/install/diagnostic_updater/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/ackermann_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/cmake /home/breath/f1tenth_ws/src/f1tenth_system/ackermann_mux -DCMAKE_INSTALL_PREFIX=/home/breath/f1tenth_ws/install/ackermann_mux
+[6.063s] -- The C compiler identification is GNU 9.4.0
+[6.068s] -- The CXX compiler identification is GNU 9.4.0
+[6.069s] -- Check for working C compiler: /usr/bin/cc
+[6.069s] -- Check for working C compiler: /usr/bin/cc -- works
+[6.069s] -- Detecting C compiler ABI info
+[6.069s] -- Detecting C compiler ABI info - done
+[6.069s] -- Detecting C compile features
+[6.070s] -- Detecting C compile features - done
+[6.070s] -- Check for working CXX compiler: /usr/bin/c++
+[6.070s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[6.070s] -- Detecting CXX compiler ABI info
+[6.070s] -- Detecting CXX compiler ABI info - done
+[6.070s] -- Detecting CXX compile features
+[6.070s] -- Detecting CXX compile features - done
+[6.070s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[6.070s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[6.071s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[6.071s] -- Found rclcpp: 2.4.3 (/opt/ros/foxy/share/rclcpp/cmake)
+[6.072s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[6.072s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[6.072s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "1.1.1f")  
+[6.072s] -- Found FastRTPS: /opt/ros/foxy/include  
+[6.072s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[6.072s] -- Found rmw_implementation_cmake: 1.0.4 (/opt/ros/foxy/share/rmw_implementation_cmake/cmake)
+[6.073s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[6.073s] -- Looking for pthread.h
+[6.073s] -- Looking for pthread.h - found
+[6.073s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[6.073s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+[6.073s] -- Looking for pthread_create in pthreads
+[6.073s] -- Looking for pthread_create in pthreads - not found
+[6.073s] -- Looking for pthread_create in pthread
+[6.073s] -- Looking for pthread_create in pthread - found
+[6.074s] -- Found Threads: TRUE  
+[6.074s] -- Found ackermann_msgs: 2.0.2 (/home/breath/f1tenth_ws/install/ackermann_msgs/share/ackermann_msgs/cmake)
+[6.074s] -- Found diagnostic_updater: 3.1.2 (/home/breath/f1tenth_ws/install/diagnostic_updater/share/diagnostic_updater/cmake)
+[6.074s] -- Found ament_lint_auto: 0.9.8 (/opt/ros/foxy/share/ament_lint_auto/cmake)
+[6.074s] -- Found python_cmake_module: 0.8.1 (/opt/ros/foxy/share/python_cmake_module/cmake)
+[6.074s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3.5") 
+[6.074s] -- Found PythonLibs: /usr/lib/aarch64-linux-gnu/libpython3.8.so (found suitable version "3.8.10", minimum required is "3.5") 
+[6.074s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[6.074s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.8
+[6.074s] -- Using PYTHON_LIBRARIES: /usr/lib/aarch64-linux-gnu/libpython3.8.so
+[6.075s] -- Found PythonExtra: .so  
+[6.075s] -- Added test 'xmllint' to check XML markup files
+[6.075s] -- Added test 'copyright' to check source files copyright and LICENSE
+[6.075s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[6.075s] -- Configured cppcheck include dirs: /home/breath/f1tenth_ws/src/f1tenth_system/ackermann_mux/include
+[6.075s] -- Configured cppcheck exclude dirs and/or files: 
+[6.076s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[6.076s] -- Configured cpplint exclude dirs and/or files: 
+[6.076s] -- Added test 'flake8' to check Python code syntax and style conventions
+[6.076s] -- Added test 'lint_cmake' to check CMake code style
+[6.076s] -- Added test 'pep257' to check Python code against some of the style conventions in PEP 257
+[6.076s] -- Added test 'uncrustify' to check C / C++ code style
+[6.076s] -- Configured uncrustify additional arguments: 
+[6.076s] -- Configuring done
+[6.076s] -- Generating done
+[6.077s] -- Build files have been written to: /home/breath/f1tenth_ws/build/ackermann_mux
+[6.101s] Invoked command in '/home/breath/f1tenth_ws/build/ackermann_mux' returned '0': AMENT_PREFIX_PATH=/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/ackermann_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/ackermann_msgs${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/breath/f1tenth_ws/install/diagnostic_updater/lib:/home/breath/f1tenth_ws/install/ackermann_msgs/lib:/usr/local/cuda-11.4/lib64:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib:/usr/local/cuda-11.4/lib64 PYTHONPATH=/home/breath/f1tenth_ws/install/diagnostic_updater/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/ackermann_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/cmake /home/breath/f1tenth_ws/src/f1tenth_system/ackermann_mux -DCMAKE_INSTALL_PREFIX=/home/breath/f1tenth_ws/install/ackermann_mux
+[6.102s] Invoking command in '/home/breath/f1tenth_ws/build/ackermann_mux': AMENT_PREFIX_PATH=/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/ackermann_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/ackermann_msgs${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/breath/f1tenth_ws/install/diagnostic_updater/lib:/home/breath/f1tenth_ws/install/ackermann_msgs/lib:/usr/local/cuda-11.4/lib64:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib:/usr/local/cuda-11.4/lib64 PYTHONPATH=/home/breath/f1tenth_ws/install/diagnostic_updater/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/ackermann_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/breath/f1tenth_ws/build/ackermann_mux -- -j8 -l8
+[6.175s] [35m[1mScanning dependencies of target ackermann_mux[0m
+[6.272s] [ 25%] [32mBuilding CXX object CMakeFiles/ackermann_mux.dir/src/ackermann_mux.cpp.o[0m
+[22.161s] [ 50%] [32mBuilding CXX object CMakeFiles/ackermann_mux.dir/src/ackermann_mux_diagnostics.cpp.o[0m
+[34.336s] [ 75%] [32mBuilding CXX object CMakeFiles/ackermann_mux.dir/src/ackermann_mux_node.cpp.o[0m
+[38.374s] [100%] [32m[1mLinking CXX executable ackermann_mux[0m
+[39.188s] [100%] Built target ackermann_mux
+[39.221s] Invoked command in '/home/breath/f1tenth_ws/build/ackermann_mux' returned '0': AMENT_PREFIX_PATH=/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/ackermann_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/ackermann_msgs${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/breath/f1tenth_ws/install/diagnostic_updater/lib:/home/breath/f1tenth_ws/install/ackermann_msgs/lib:/usr/local/cuda-11.4/lib64:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib:/usr/local/cuda-11.4/lib64 PYTHONPATH=/home/breath/f1tenth_ws/install/diagnostic_updater/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/ackermann_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/breath/f1tenth_ws/build/ackermann_mux -- -j8 -l8
+[39.330s] Invoking command in '/home/breath/f1tenth_ws/build/ackermann_mux': AMENT_PREFIX_PATH=/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/ackermann_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/ackermann_msgs${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/breath/f1tenth_ws/install/diagnostic_updater/lib:/home/breath/f1tenth_ws/install/ackermann_msgs/lib:/usr/local/cuda-11.4/lib64:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib:/usr/local/cuda-11.4/lib64 PYTHONPATH=/home/breath/f1tenth_ws/install/diagnostic_updater/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/ackermann_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/breath/f1tenth_ws/build/ackermann_mux
+[39.533s] -- Install configuration: ""
+[39.533s] -- Installing: /home/breath/f1tenth_ws/install/ackermann_mux/lib/ackermann_mux/ackermann_mux
+[39.534s] -- Set runtime path of "/home/breath/f1tenth_ws/install/ackermann_mux/lib/ackermann_mux/ackermann_mux" to ""
+[39.534s] -- Installing: /home/breath/f1tenth_ws/install/ackermann_mux/share/ackermann_mux/launch
+[39.534s] -- Installing: /home/breath/f1tenth_ws/install/ackermann_mux/share/ackermann_mux/launch/ackermann_mux_launch.py
+[39.534s] -- Installing: /home/breath/f1tenth_ws/install/ackermann_mux/share/ackermann_mux/config
+[39.534s] -- Installing: /home/breath/f1tenth_ws/install/ackermann_mux/share/ackermann_mux/config/joystick.yaml
+[39.534s] -- Installing: /home/breath/f1tenth_ws/install/ackermann_mux/share/ackermann_mux/config/ackermann_mux_topics.yaml
+[39.534s] -- Installing: /home/breath/f1tenth_ws/install/ackermann_mux/share/ackermann_mux/config/ackermann_mux_locks.yaml
+[39.534s] -- Installing: /home/breath/f1tenth_ws/install/ackermann_mux/include
+[39.535s] -- Installing: /home/breath/f1tenth_ws/install/ackermann_mux/include/ackermann_mux
+[39.535s] -- Installing: /home/breath/f1tenth_ws/install/ackermann_mux/include/ackermann_mux/params_helpers.hpp
+[39.538s] -- Installing: /home/breath/f1tenth_ws/install/ackermann_mux/include/ackermann_mux/topic_handle.hpp
+[39.538s] -- Installing: /home/breath/f1tenth_ws/install/ackermann_mux/include/ackermann_mux/ackermann_mux_diagnostics_status.hpp
+[39.538s] -- Installing: /home/breath/f1tenth_ws/install/ackermann_mux/include/ackermann_mux/ackermann_mux.hpp
+[39.538s] -- Installing: /home/breath/f1tenth_ws/install/ackermann_mux/include/ackermann_mux/utils.hpp
+[39.539s] -- Installing: /home/breath/f1tenth_ws/install/ackermann_mux/include/ackermann_mux/ackermann_mux_diagnostics.hpp
+[39.539s] -- Installing: /home/breath/f1tenth_ws/install/ackermann_mux/share/ament_index/resource_index/package_run_dependencies/ackermann_mux
+[39.539s] -- Installing: /home/breath/f1tenth_ws/install/ackermann_mux/share/ament_index/resource_index/parent_prefix_path/ackermann_mux
+[39.539s] -- Installing: /home/breath/f1tenth_ws/install/ackermann_mux/share/ackermann_mux/environment/ament_prefix_path.sh
+[39.539s] -- Installing: /home/breath/f1tenth_ws/install/ackermann_mux/share/ackermann_mux/environment/ament_prefix_path.dsv
+[39.539s] -- Installing: /home/breath/f1tenth_ws/install/ackermann_mux/share/ackermann_mux/environment/path.sh
+[39.539s] -- Installing: /home/breath/f1tenth_ws/install/ackermann_mux/share/ackermann_mux/environment/path.dsv
+[39.539s] -- Installing: /home/breath/f1tenth_ws/install/ackermann_mux/share/ackermann_mux/local_setup.bash
+[39.539s] -- Installing: /home/breath/f1tenth_ws/install/ackermann_mux/share/ackermann_mux/local_setup.sh
+[39.540s] -- Installing: /home/breath/f1tenth_ws/install/ackermann_mux/share/ackermann_mux/local_setup.zsh
+[39.540s] -- Installing: /home/breath/f1tenth_ws/install/ackermann_mux/share/ackermann_mux/local_setup.dsv
+[39.540s] -- Installing: /home/breath/f1tenth_ws/install/ackermann_mux/share/ackermann_mux/package.dsv
+[39.540s] -- Installing: /home/breath/f1tenth_ws/install/ackermann_mux/share/ament_index/resource_index/packages/ackermann_mux
+[39.540s] -- Installing: /home/breath/f1tenth_ws/install/ackermann_mux/share/ackermann_mux/cmake/ament_cmake_export_include_directories-extras.cmake
+[39.540s] -- Installing: /home/breath/f1tenth_ws/install/ackermann_mux/share/ackermann_mux/cmake/ament_cmake_export_dependencies-extras.cmake
+[39.540s] -- Installing: /home/breath/f1tenth_ws/install/ackermann_mux/share/ackermann_mux/cmake/ackermann_muxConfig.cmake
+[39.540s] -- Installing: /home/breath/f1tenth_ws/install/ackermann_mux/share/ackermann_mux/cmake/ackermann_muxConfig-version.cmake
+[39.540s] -- Installing: /home/breath/f1tenth_ws/install/ackermann_mux/share/ackermann_mux/package.xml
+[39.583s] Invoked command in '/home/breath/f1tenth_ws/build/ackermann_mux' returned '0': AMENT_PREFIX_PATH=/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/ackermann_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/ackermann_msgs${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/breath/f1tenth_ws/install/diagnostic_updater/lib:/home/breath/f1tenth_ws/install/ackermann_msgs/lib:/usr/local/cuda-11.4/lib64:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib:/usr/local/cuda-11.4/lib64 PYTHONPATH=/home/breath/f1tenth_ws/install/diagnostic_updater/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/ackermann_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/breath/f1tenth_ws/build/ackermann_mux

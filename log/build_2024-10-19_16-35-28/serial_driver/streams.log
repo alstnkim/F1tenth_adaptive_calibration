@@ -1,0 +1,126 @@
+[0.043s] Invoking command in '/home/breath/f1tenth_ws/build/serial_driver': AMENT_PREFIX_PATH=/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/breath/f1tenth_ws/install/io_context/lib:/home/breath/f1tenth_ws/install/udp_msgs/lib:/usr/local/cuda-11.4/lib64:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib:/usr/local/cuda-11.4/lib64 PYTHONPATH=/home/breath/f1tenth_ws/install/udp_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/cmake /home/breath/f1tenth_ws/src/f1tenth_system/drivers/transport_drivers/serial_driver -DCMAKE_INSTALL_PREFIX=/home/breath/f1tenth_ws/install/serial_driver
+[0.183s] -- The C compiler identification is GNU 9.4.0
+[0.289s] -- The CXX compiler identification is GNU 9.4.0
+[0.298s] -- Check for working C compiler: /usr/bin/cc
+[0.446s] -- Check for working C compiler: /usr/bin/cc -- works
+[0.447s] -- Detecting C compiler ABI info
+[0.583s] -- Detecting C compiler ABI info - done
+[0.597s] -- Detecting C compile features
+[0.599s] -- Detecting C compile features - done
+[0.604s] -- Check for working CXX compiler: /usr/bin/c++
+[0.754s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[0.757s] -- Detecting CXX compiler ABI info
+[0.912s] -- Detecting CXX compiler ABI info - done
+[0.932s] -- Detecting CXX compile features
+[0.933s] -- Detecting CXX compile features - done
+[0.937s] -- Found ament_cmake_auto: 0.9.12 (/opt/ros/foxy/share/ament_cmake_auto/cmake)
+[0.987s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[0.988s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.596s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.609s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[1.772s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "1.1.1f")  
+[1.827s] -- Found FastRTPS: /opt/ros/foxy/include  
+[1.967s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.296s] -- Found rmw_implementation_cmake: 1.0.4 (/opt/ros/foxy/share/rmw_implementation_cmake/cmake)
+[2.299s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.300s] -- Looking for pthread.h
+[2.440s] -- Looking for pthread.h - found
+[2.440s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[2.575s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+[2.575s] -- Looking for pthread_create in pthreads
+[2.686s] -- Looking for pthread_create in pthreads - not found
+[2.687s] -- Looking for pthread_create in pthread
+[2.814s] -- Looking for pthread_create in pthread - found
+[2.816s] -- Found Threads: TRUE  
+[3.322s] -- Found ASIO: /usr/include  
+[3.406s] -- Found ament_lint_auto: 0.9.8 (/opt/ros/foxy/share/ament_lint_auto/cmake)
+[3.440s] -- Found gtest sources under '/opt/ros/foxy/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[3.445s] -- Check if compiler accepts -pthread
+[3.584s] -- Check if compiler accepts -pthread - yes
+[3.605s] -- Added test 'copyright' to check source files copyright and LICENSE
+[3.609s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[3.610s] -- Configured cppcheck include dirs: /home/breath/f1tenth_ws/src/f1tenth_system/drivers/transport_drivers/serial_driver/include
+[3.610s] -- Configured cppcheck exclude dirs and/or files: 
+[3.613s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[3.613s] -- Configured cpplint exclude dirs and/or files: 
+[3.614s] -- Added test 'flake8' to check Python code syntax and style conventions
+[3.615s] -- Added test 'lint_cmake' to check CMake code style
+[3.616s] -- Added test 'pep257' to check Python code against some of the style conventions in PEP 257
+[3.619s] -- Added test 'uncrustify' to check C / C++ code style
+[3.619s] -- Configured uncrustify additional arguments: 
+[3.620s] -- Added test 'xmllint' to check XML markup files
+[3.632s] -- Configuring done
+[3.759s] -- Generating done
+[3.764s] -- Build files have been written to: /home/breath/f1tenth_ws/build/serial_driver
+[3.805s] Invoked command in '/home/breath/f1tenth_ws/build/serial_driver' returned '0': AMENT_PREFIX_PATH=/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/breath/f1tenth_ws/install/io_context/lib:/home/breath/f1tenth_ws/install/udp_msgs/lib:/usr/local/cuda-11.4/lib64:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib:/usr/local/cuda-11.4/lib64 PYTHONPATH=/home/breath/f1tenth_ws/install/udp_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/cmake /home/breath/f1tenth_ws/src/f1tenth_system/drivers/transport_drivers/serial_driver -DCMAKE_INSTALL_PREFIX=/home/breath/f1tenth_ws/install/serial_driver
+[3.831s] Invoking command in '/home/breath/f1tenth_ws/build/serial_driver': AMENT_PREFIX_PATH=/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/breath/f1tenth_ws/install/io_context/lib:/home/breath/f1tenth_ws/install/udp_msgs/lib:/usr/local/cuda-11.4/lib64:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib:/usr/local/cuda-11.4/lib64 PYTHONPATH=/home/breath/f1tenth_ws/install/udp_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/breath/f1tenth_ws/build/serial_driver -- -j8 -l8
+[3.895s] [35m[1mScanning dependencies of target serial_driver[0m
+[3.946s] [  6%] [32mBuilding CXX object CMakeFiles/serial_driver.dir/src/serial_port.cpp.o[0m
+[7.334s] [ 13%] [32mBuilding CXX object CMakeFiles/serial_driver.dir/src/serial_driver.cpp.o[0m
+[9.637s] [ 20%] [32m[1mLinking CXX shared library libserial_driver.so[0m
+[9.941s] [ 20%] Built target serial_driver
+[9.962s] [35m[1mScanning dependencies of target gtest_main[0m
+[9.989s] [ 26%] [32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[11.490s] [ 33%] [32m[1mLinking CXX static library libgtest_main.a[0m
+[11.559s] [ 33%] Built target gtest_main
+[11.582s] [35m[1mScanning dependencies of target serial_driver_nodes[0m
+[11.689s] [ 40%] [32mBuilding CXX object CMakeFiles/serial_driver_nodes.dir/src/serial_bridge_node.cpp.o[0m
+[25.995s] [ 46%] [32m[1mLinking CXX shared library libserial_driver_nodes.so[0m
+[26.928s] [ 46%] Built target serial_driver_nodes
+[26.961s] [35m[1mScanning dependencies of target gtest[0m
+[27.003s] [ 53%] [32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[33.461s] [ 60%] [32m[1mLinking CXX static library libgtest.a[0m
+[33.566s] [ 60%] Built target gtest
+[33.585s] [35m[1mScanning dependencies of target serial_bridge[0m
+[33.646s] [ 66%] [32mBuilding CXX object CMakeFiles/serial_bridge.dir/rclcpp_components/node_main_serial_bridge.cpp.o[0m
+[38.677s] [ 73%] [32m[1mLinking CXX executable serial_bridge[0m
+[38.933s] [ 73%] Built target serial_bridge
+[38.956s] [35m[1mScanning dependencies of target test_serial_port[0m
+[38.985s] [ 80%] [32mBuilding CXX object CMakeFiles/test_serial_port.dir/test/test_serial_port.cpp.o[0m
+[42.278s] [ 86%] [32m[1mLinking CXX executable test_serial_port[0m
+[42.702s] [ 86%] Built target test_serial_port
+[42.721s] [35m[1mScanning dependencies of target test_serial_driver[0m
+[42.750s] [ 93%] [32mBuilding CXX object CMakeFiles/test_serial_driver.dir/test/test_serial_driver.cpp.o[0m
+[45.802s] [100%] [32m[1mLinking CXX executable test_serial_driver[0m
+[46.217s] [100%] Built target test_serial_driver
+[46.258s] Invoked command in '/home/breath/f1tenth_ws/build/serial_driver' returned '0': AMENT_PREFIX_PATH=/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/breath/f1tenth_ws/install/io_context/lib:/home/breath/f1tenth_ws/install/udp_msgs/lib:/usr/local/cuda-11.4/lib64:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib:/usr/local/cuda-11.4/lib64 PYTHONPATH=/home/breath/f1tenth_ws/install/udp_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/breath/f1tenth_ws/build/serial_driver -- -j8 -l8
+[46.391s] Invoking command in '/home/breath/f1tenth_ws/build/serial_driver': AMENT_PREFIX_PATH=/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/breath/f1tenth_ws/install/io_context/lib:/home/breath/f1tenth_ws/install/udp_msgs/lib:/usr/local/cuda-11.4/lib64:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib:/usr/local/cuda-11.4/lib64 PYTHONPATH=/home/breath/f1tenth_ws/install/udp_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/breath/f1tenth_ws/build/serial_driver
+[47.434s] -- Install configuration: ""
+[47.437s] -- Installing: /home/breath/f1tenth_ws/install/serial_driver/lib/serial_driver/serial_bridge
+[47.439s] -- Set runtime path of "/home/breath/f1tenth_ws/install/serial_driver/lib/serial_driver/serial_bridge" to ""
+[47.440s] -- Installing: /home/breath/f1tenth_ws/install/serial_driver/include
+[47.440s] -- Installing: /home/breath/f1tenth_ws/install/serial_driver/include/serial_driver
+[47.440s] -- Installing: /home/breath/f1tenth_ws/install/serial_driver/include/serial_driver/serial_bridge_node.hpp
+[47.440s] -- Installing: /home/breath/f1tenth_ws/install/serial_driver/include/serial_driver/serial_driver.hpp
+[47.440s] -- Installing: /home/breath/f1tenth_ws/install/serial_driver/include/serial_driver/serial_port.hpp
+[47.440s] -- Installing: /home/breath/f1tenth_ws/install/serial_driver/include/serial_driver/visibility_control.hpp
+[47.440s] -- Installing: /home/breath/f1tenth_ws/install/serial_driver/share/serial_driver/environment/library_path.sh
+[47.441s] -- Installing: /home/breath/f1tenth_ws/install/serial_driver/share/serial_driver/environment/library_path.dsv
+[47.441s] -- Installing: /home/breath/f1tenth_ws/install/serial_driver/lib/libserial_driver.so
+[47.441s] -- Set runtime path of "/home/breath/f1tenth_ws/install/serial_driver/lib/libserial_driver.so" to ""
+[47.441s] -- Installing: /home/breath/f1tenth_ws/install/serial_driver/lib/libserial_driver_nodes.so
+[47.441s] -- Set runtime path of "/home/breath/f1tenth_ws/install/serial_driver/lib/libserial_driver_nodes.so" to ""
+[47.441s] -- Installing: /home/breath/f1tenth_ws/install/serial_driver/share/serial_driver/launch
+[47.441s] -- Installing: /home/breath/f1tenth_ws/install/serial_driver/share/serial_driver/launch/serial_driver_bridge_node.launch.py
+[47.441s] -- Installing: /home/breath/f1tenth_ws/install/serial_driver/share/serial_driver/params
+[47.441s] -- Installing: /home/breath/f1tenth_ws/install/serial_driver/share/serial_driver/params/example.params.yaml
+[47.442s] -- Installing: /home/breath/f1tenth_ws/install/serial_driver/share/ament_index/resource_index/package_run_dependencies/serial_driver
+[47.442s] -- Installing: /home/breath/f1tenth_ws/install/serial_driver/share/ament_index/resource_index/parent_prefix_path/serial_driver
+[47.442s] -- Installing: /home/breath/f1tenth_ws/install/serial_driver/share/serial_driver/environment/ament_prefix_path.sh
+[47.442s] -- Installing: /home/breath/f1tenth_ws/install/serial_driver/share/serial_driver/environment/ament_prefix_path.dsv
+[47.442s] -- Installing: /home/breath/f1tenth_ws/install/serial_driver/share/serial_driver/environment/path.sh
+[47.442s] -- Installing: /home/breath/f1tenth_ws/install/serial_driver/share/serial_driver/environment/path.dsv
+[47.442s] -- Installing: /home/breath/f1tenth_ws/install/serial_driver/share/serial_driver/local_setup.bash
+[47.442s] -- Installing: /home/breath/f1tenth_ws/install/serial_driver/share/serial_driver/local_setup.sh
+[47.442s] -- Installing: /home/breath/f1tenth_ws/install/serial_driver/share/serial_driver/local_setup.zsh
+[47.442s] -- Installing: /home/breath/f1tenth_ws/install/serial_driver/share/serial_driver/local_setup.dsv
+[47.443s] -- Installing: /home/breath/f1tenth_ws/install/serial_driver/share/serial_driver/package.dsv
+[47.443s] -- Installing: /home/breath/f1tenth_ws/install/serial_driver/share/ament_index/resource_index/packages/serial_driver
+[47.443s] -- Installing: /home/breath/f1tenth_ws/install/serial_driver/share/ament_index/resource_index/rclcpp_components/serial_driver
+[47.443s] -- Installing: /home/breath/f1tenth_ws/install/serial_driver/share/serial_driver/cmake/ament_cmake_export_dependencies-extras.cmake
+[47.443s] -- Installing: /home/breath/f1tenth_ws/install/serial_driver/share/serial_driver/cmake/ament_cmake_export_include_directories-extras.cmake
+[47.443s] -- Installing: /home/breath/f1tenth_ws/install/serial_driver/share/serial_driver/cmake/ament_cmake_export_libraries-extras.cmake
+[47.443s] -- Installing: /home/breath/f1tenth_ws/install/serial_driver/share/serial_driver/cmake/serial_driverConfig.cmake
+[47.443s] -- Installing: /home/breath/f1tenth_ws/install/serial_driver/share/serial_driver/cmake/serial_driverConfig-version.cmake
+[47.444s] -- Installing: /home/breath/f1tenth_ws/install/serial_driver/share/serial_driver/package.xml
+[47.454s] Invoked command in '/home/breath/f1tenth_ws/build/serial_driver' returned '0': AMENT_PREFIX_PATH=/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/breath/f1tenth_ws/install/io_context/lib:/home/breath/f1tenth_ws/install/udp_msgs/lib:/usr/local/cuda-11.4/lib64:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib:/usr/local/cuda-11.4/lib64 PYTHONPATH=/home/breath/f1tenth_ws/install/udp_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/breath/f1tenth_ws/build/serial_driver

@@ -1,0 +1,23 @@
+[35m[1mScanning dependencies of target vesc_ackermann[0m
+[ 28%] Built target vesc_to_odom_node
+[ 57%] Built target ackermann_to_vesc_node
+[ 71%] [32mBuilding CXX object CMakeFiles/vesc_ackermann.dir/src/ackermann_to_vesc.cpp.o[0m
+[01m[K/home/breath/f1tenth_ws/src/f1tenth_system/hardware/vesc/vesc_ackermann/src/ackermann_to_vesc.cpp:[m[K In constructor ‘[01m[Kvesc_ackermann::AckermannToVesc::AckermannToVesc(const rclcpp::NodeOptions&)[m[K’:
+[01m[K/home/breath/f1tenth_ws/src/f1tenth_system/hardware/vesc/vesc_ackermann/src/ackermann_to_vesc.cpp:57:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kparam_callback_handle_[m[K’ was not declared in this scope
+   57 |   [01;31m[Kparam_callback_handle_[m[K = this->add_on_set_parameters_callback(
+      |   [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/breath/f1tenth_ws/src/f1tenth_system/hardware/vesc/vesc_ackermann/src/ackermann_to_vesc.cpp:58:33:[m[K [01;31m[Kerror: [m[K‘[01m[KonParameterChanged[m[K’ is not a member of ‘[01m[Kvesc_ackermann::AckermannToVesc[m[K’
+   58 |     std::bind(&AckermannToVesc::[01;31m[KonParameterChanged[m[K, this, std::placeholders::_1)
+      |                                 [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/breath/f1tenth_ws/src/f1tenth_system/hardware/vesc/vesc_ackermann/src/ackermann_to_vesc.cpp:[m[K At global scope:
+[01m[K/home/breath/f1tenth_ws/src/f1tenth_system/hardware/vesc/vesc_ackermann/src/ackermann_to_vesc.cpp:90:1:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Krcl_interfaces::msg::SetParametersResult vesc_ackermann::AckermannToVesc::onParameterChanged(const std::vector<rclcpp::Parameter>&)[m[K’
+   90 | [01;31m[KAckermannToVesc[m[K::onParameterChanged(const std::vector<rclcpp::Parameter> & parameters)
+      | [01;31m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/home/breath/f1tenth_ws/src/f1tenth_system/hardware/vesc/vesc_ackermann/src/ackermann_to_vesc.cpp:90:1:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Krcl_interfaces::msg::SetParametersResult vesc_ackermann::AckermannToVesc::onParameterChanged(const std::vector<rclcpp::Parameter>&)[m[K’
+In file included from [01m[K/home/breath/f1tenth_ws/src/f1tenth_system/hardware/vesc/vesc_ackermann/src/ackermann_to_vesc.cpp:31[m[K:
+[01m[K/home/breath/f1tenth_ws/src/f1tenth_system/hardware/vesc/vesc_ackermann/include/vesc_ackermann/ackermann_to_vesc.hpp:44:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass vesc_ackermann::AckermannToVesc[m[K’ defined here
+   44 | class [01;36m[KAckermannToVesc[m[K : public rclcpp::Node
+      |       [01;36m[K^~~~~~~~~~~~~~~[m[K
+make[2]: *** [CMakeFiles/vesc_ackermann.dir/build.make:63: CMakeFiles/vesc_ackermann.dir/src/ackermann_to_vesc.cpp.o] Error 1
+make[1]: *** [CMakeFiles/Makefile2:136: CMakeFiles/vesc_ackermann.dir/all] Error 2
+make: *** [Makefile:141: all] Error 2

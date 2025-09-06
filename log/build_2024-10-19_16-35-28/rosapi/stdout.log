@@ -1,0 +1,54 @@
+-- The C compiler identification is GNU 9.4.0
+-- The CXX compiler identification is GNU 9.4.0
+-- Check for working C compiler: /usr/bin/cc
+-- Check for working C compiler: /usr/bin/cc -- works
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Check for working CXX compiler: /usr/bin/c++
+-- Check for working CXX compiler: /usr/bin/c++ -- works
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake_ros: 0.9.2 (/opt/ros/foxy/share/ament_cmake_ros/cmake)
+-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+-- Using PYTHON_EXECUTABLE: /usr/bin/python3
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/breath/f1tenth_ws/build/rosapi
+-- Install configuration: ""
+-- Installing: /home/breath/f1tenth_ws/install/rosapi/share/rosapi/environment/pythonpath.sh
+-- Installing: /home/breath/f1tenth_ws/install/rosapi/share/rosapi/environment/pythonpath.dsv
+-- Installing: /home/breath/f1tenth_ws/install/rosapi/lib/python3.8/site-packages/rosapi
+-- Installing: /home/breath/f1tenth_ws/install/rosapi/lib/python3.8/site-packages/rosapi/glob_helper.py
+-- Installing: /home/breath/f1tenth_ws/install/rosapi/lib/python3.8/site-packages/rosapi/__init__.py
+-- Installing: /home/breath/f1tenth_ws/install/rosapi/lib/python3.8/site-packages/rosapi/proxy.py
+-- Installing: /home/breath/f1tenth_ws/install/rosapi/lib/python3.8/site-packages/rosapi/stringify_field_types.py
+-- Installing: /home/breath/f1tenth_ws/install/rosapi/lib/python3.8/site-packages/rosapi/objectutils.py
+-- Installing: /home/breath/f1tenth_ws/install/rosapi/lib/python3.8/site-packages/rosapi/params.py
+Listing '/home/breath/f1tenth_ws/install/rosapi/lib/python3.8/site-packages/rosapi'...
+Compiling '/home/breath/f1tenth_ws/install/rosapi/lib/python3.8/site-packages/rosapi/__init__.py'...
+Compiling '/home/breath/f1tenth_ws/install/rosapi/lib/python3.8/site-packages/rosapi/glob_helper.py'...
+Compiling '/home/breath/f1tenth_ws/install/rosapi/lib/python3.8/site-packages/rosapi/objectutils.py'...
+Compiling '/home/breath/f1tenth_ws/install/rosapi/lib/python3.8/site-packages/rosapi/params.py'...
+Compiling '/home/breath/f1tenth_ws/install/rosapi/lib/python3.8/site-packages/rosapi/proxy.py'...
+Compiling '/home/breath/f1tenth_ws/install/rosapi/lib/python3.8/site-packages/rosapi/stringify_field_types.py'...
+-- Installing: /home/breath/f1tenth_ws/install/rosapi/share/ament_index/resource_index/package_run_dependencies/rosapi
+-- Installing: /home/breath/f1tenth_ws/install/rosapi/share/ament_index/resource_index/parent_prefix_path/rosapi
+-- Installing: /home/breath/f1tenth_ws/install/rosapi/share/rosapi/environment/ament_prefix_path.sh
+-- Installing: /home/breath/f1tenth_ws/install/rosapi/share/rosapi/environment/ament_prefix_path.dsv
+-- Installing: /home/breath/f1tenth_ws/install/rosapi/share/rosapi/environment/path.sh
+-- Installing: /home/breath/f1tenth_ws/install/rosapi/share/rosapi/environment/path.dsv
+-- Installing: /home/breath/f1tenth_ws/install/rosapi/share/rosapi/local_setup.bash
+-- Installing: /home/breath/f1tenth_ws/install/rosapi/share/rosapi/local_setup.sh
+-- Installing: /home/breath/f1tenth_ws/install/rosapi/share/rosapi/local_setup.zsh
+-- Installing: /home/breath/f1tenth_ws/install/rosapi/share/rosapi/local_setup.dsv
+-- Installing: /home/breath/f1tenth_ws/install/rosapi/share/rosapi/package.dsv
+-- Installing: /home/breath/f1tenth_ws/install/rosapi/share/ament_index/resource_index/packages/rosapi
+-- Installing: /home/breath/f1tenth_ws/install/rosapi/share/rosapi/cmake/rosapiConfig.cmake
+-- Installing: /home/breath/f1tenth_ws/install/rosapi/share/rosapi/cmake/rosapiConfig-version.cmake
+-- Installing: /home/breath/f1tenth_ws/install/rosapi/share/rosapi/package.xml
+-- Installing: /home/breath/f1tenth_ws/install/rosapi/lib/rosapi/rosapi_node
+-- Installing: /home/breath/f1tenth_ws/install/rosapi/share/rosapi/mapping_rules.yaml

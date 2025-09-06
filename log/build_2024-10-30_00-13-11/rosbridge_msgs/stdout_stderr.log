@@ -1,0 +1,9 @@
+[  2%] Built target rosbridge_msgs__cpp
+[ 12%] Built target rosbridge_msgs__rosidl_generator_c
+[ 23%] Built target rosbridge_msgs__rosidl_typesupport_introspection_cpp
+[ 33%] Built target rosbridge_msgs__rosidl_typesupport_introspection_c
+[ 43%] Built target rosbridge_msgs__rosidl_typesupport_fastrtps_cpp
+[ 53%] Built target rosbridge_msgs__rosidl_typesupport_cpp
+make[1]: *** [CMakeFiles/Makefile2:213: CMakeFiles/rosbridge_msgs__rosidl_typesupport_c.dir/all] Interrupt
+make[1]: *** [CMakeFiles/Makefile2:412: CMakeFiles/rosbridge_msgs__rosidl_typesupport_fastrtps_c.dir/all] Interrupt
+make: *** [Makefile:141: all] Interrupt

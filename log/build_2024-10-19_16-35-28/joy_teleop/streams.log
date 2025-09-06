@@ -1,0 +1,45 @@
+[1.192s] Invoking command in '/home/breath/f1tenth_ws/src/f1tenth_system/teleop_tools/joy_teleop': AMENT_PREFIX_PATH=/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/control_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/control_msgs${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/breath/f1tenth_ws/install/test_msgs/lib:/home/breath/f1tenth_ws/install/teleop_tools_msgs/lib:/home/breath/f1tenth_ws/install/control_msgs/lib:/usr/local/cuda-11.4/lib64:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib:/usr/local/cuda-11.4/lib64 PYTHONPATH=/home/breath/f1tenth_ws/build/joy_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/breath/f1tenth_ws/install/joy_teleop/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/test_msgs/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/teleop_tools_msgs/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/control_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../../../build/joy_teleop build --build-base /home/breath/f1tenth_ws/build/joy_teleop/build install --record /home/breath/f1tenth_ws/build/joy_teleop/install.log --install-scripts $base/lib/joy_teleop --single-version-externally-managed install_data
+[1.581s] running egg_info
+[1.582s] creating ../../../../build/joy_teleop/joy_teleop.egg-info
+[1.582s] writing ../../../../build/joy_teleop/joy_teleop.egg-info/PKG-INFO
+[1.583s] writing dependency_links to ../../../../build/joy_teleop/joy_teleop.egg-info/dependency_links.txt
+[1.583s] writing entry points to ../../../../build/joy_teleop/joy_teleop.egg-info/entry_points.txt
+[1.583s] writing requirements to ../../../../build/joy_teleop/joy_teleop.egg-info/requires.txt
+[1.583s] writing top-level names to ../../../../build/joy_teleop/joy_teleop.egg-info/top_level.txt
+[1.585s] writing manifest file '../../../../build/joy_teleop/joy_teleop.egg-info/SOURCES.txt'
+[1.642s] reading manifest file '../../../../build/joy_teleop/joy_teleop.egg-info/SOURCES.txt'
+[1.643s] writing manifest file '../../../../build/joy_teleop/joy_teleop.egg-info/SOURCES.txt'
+[1.643s] running build
+[1.643s] running build_py
+[1.643s] creating /home/breath/f1tenth_ws/build/joy_teleop/build
+[1.644s] creating /home/breath/f1tenth_ws/build/joy_teleop/build/lib
+[1.644s] creating /home/breath/f1tenth_ws/build/joy_teleop/build/lib/joy_teleop
+[1.644s] copying joy_teleop/__init__.py -> /home/breath/f1tenth_ws/build/joy_teleop/build/lib/joy_teleop
+[1.644s] copying joy_teleop/joy_teleop.py -> /home/breath/f1tenth_ws/build/joy_teleop/build/lib/joy_teleop
+[1.644s] copying joy_teleop/incrementer_server.py -> /home/breath/f1tenth_ws/build/joy_teleop/build/lib/joy_teleop
+[1.645s] running install
+[1.647s] running install_lib
+[1.648s] creating /home/breath/f1tenth_ws/install/joy_teleop/lib/python3.8/site-packages/joy_teleop
+[1.648s] copying /home/breath/f1tenth_ws/build/joy_teleop/build/lib/joy_teleop/__init__.py -> /home/breath/f1tenth_ws/install/joy_teleop/lib/python3.8/site-packages/joy_teleop
+[1.649s] copying /home/breath/f1tenth_ws/build/joy_teleop/build/lib/joy_teleop/joy_teleop.py -> /home/breath/f1tenth_ws/install/joy_teleop/lib/python3.8/site-packages/joy_teleop
+[1.649s] copying /home/breath/f1tenth_ws/build/joy_teleop/build/lib/joy_teleop/incrementer_server.py -> /home/breath/f1tenth_ws/install/joy_teleop/lib/python3.8/site-packages/joy_teleop
+[1.650s] byte-compiling /home/breath/f1tenth_ws/install/joy_teleop/lib/python3.8/site-packages/joy_teleop/__init__.py to __init__.cpython-38.pyc
+[1.652s] byte-compiling /home/breath/f1tenth_ws/install/joy_teleop/lib/python3.8/site-packages/joy_teleop/joy_teleop.py to joy_teleop.cpython-38.pyc
+[1.655s] byte-compiling /home/breath/f1tenth_ws/install/joy_teleop/lib/python3.8/site-packages/joy_teleop/incrementer_server.py to incrementer_server.cpython-38.pyc
+[1.656s] running install_data
+[1.657s] copying package.xml -> /home/breath/f1tenth_ws/install/joy_teleop/share/joy_teleop
+[1.657s] creating /home/breath/f1tenth_ws/install/joy_teleop/share/joy_teleop/config
+[1.657s] copying config/joy_teleop_example.yaml -> /home/breath/f1tenth_ws/install/joy_teleop/share/joy_teleop/config
+[1.657s] creating /home/breath/f1tenth_ws/install/joy_teleop/share/joy_teleop/launch
+[1.657s] copying launch/example.launch.py -> /home/breath/f1tenth_ws/install/joy_teleop/share/joy_teleop/launch
+[1.658s] creating /home/breath/f1tenth_ws/install/joy_teleop/share/ament_index
+[1.658s] creating /home/breath/f1tenth_ws/install/joy_teleop/share/ament_index/resource_index
+[1.658s] creating /home/breath/f1tenth_ws/install/joy_teleop/share/ament_index/resource_index/packages
+[1.658s] copying resource/joy_teleop -> /home/breath/f1tenth_ws/install/joy_teleop/share/ament_index/resource_index/packages
+[1.658s] running install_egg_info
+[1.662s] Copying ../../../../build/joy_teleop/joy_teleop.egg-info to /home/breath/f1tenth_ws/install/joy_teleop/lib/python3.8/site-packages/joy_teleop-0.3.0-py3.8.egg-info
+[1.663s] running install_scripts
+[1.696s] Installing incrementer_server script to /home/breath/f1tenth_ws/install/joy_teleop/lib/joy_teleop
+[1.697s] Installing joy_teleop script to /home/breath/f1tenth_ws/install/joy_teleop/lib/joy_teleop
+[1.697s] writing list of installed files to '/home/breath/f1tenth_ws/build/joy_teleop/install.log'
+[1.757s] Invoked command in '/home/breath/f1tenth_ws/src/f1tenth_system/teleop_tools/joy_teleop' returned '0': AMENT_PREFIX_PATH=/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/control_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/control_msgs${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/breath/f1tenth_ws/install/test_msgs/lib:/home/breath/f1tenth_ws/install/teleop_tools_msgs/lib:/home/breath/f1tenth_ws/install/control_msgs/lib:/usr/local/cuda-11.4/lib64:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib:/usr/local/cuda-11.4/lib64 PYTHONPATH=/home/breath/f1tenth_ws/build/joy_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/breath/f1tenth_ws/install/joy_teleop/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/test_msgs/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/teleop_tools_msgs/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/control_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../../../build/joy_teleop build --build-base /home/breath/f1tenth_ws/build/joy_teleop/build install --record /home/breath/f1tenth_ws/build/joy_teleop/install.log --install-scripts $base/lib/joy_teleop --single-version-externally-managed install_data

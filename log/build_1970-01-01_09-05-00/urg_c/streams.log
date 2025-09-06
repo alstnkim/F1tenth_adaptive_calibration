@@ -1,0 +1,76 @@
+[0.063s] Invoking command in '/home/breath/f1tenth_ws/build/urg_c': CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/wiimote:/home/breath/f1tenth_ws/install/wiimote_msgs:/home/breath/f1tenth_ws/install/waypoint_generator:/home/breath/f1tenth_ws/install/vesc:/home/breath/f1tenth_ws/install/vesc_driver:/home/breath/f1tenth_ws/install/vesc_ackermann:/home/breath/f1tenth_ws/install/vesc_msgs:/home/breath/f1tenth_ws/install/urg_node:/home/breath/f1tenth_ws/install/urg_node_msgs:/home/breath/f1tenth_ws/install/urg_c:/home/breath/f1tenth_ws/install/udp_driver:/home/breath/f1tenth_ws/install/serial_driver:/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop:/home/breath/f1tenth_ws/install/adaptive_calibration:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/spacenav:/home/breath/f1tenth_ws/install/joy:/home/breath/f1tenth_ws/install/sdl2_vendor:/home/breath/f1tenth_ws/install/rosbridge_test_msgs:/home/breath/f1tenth_ws/install/rosbridge_suite:/home/breath/f1tenth_ws/install/rosbridge_server:/home/breath/f1tenth_ws/install/rosbridge_msgs:/home/breath/f1tenth_ws/install/rosapi:/home/breath/f1tenth_ws/install/rosbridge_library:/home/breath/f1tenth_ws/install/rosapi_msgs:/home/breath/f1tenth_ws/install/range_lib:/home/breath/f1tenth_ws/install/pure_pursuit:/home/breath/f1tenth_ws/install/opponent_predictor:/home/breath/f1tenth_ws/install/laser_proc:/home/breath/f1tenth_ws/install/lane_follow:/home/breath/f1tenth_ws/install/joy_linux:/home/breath/f1tenth_ws/install/icra_pure_pursuit:/home/breath/f1tenth_ws/install/dummy_car:/home/breath/f1tenth_ws/install/ackermann_mux:/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/control_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:/home/breath/f1tenth_ws/install/ackermann_msgs::/opt/ros/foxy:/opt/ros/foxy /usr/bin/cmake --build /home/breath/f1tenth_ws/build/urg_c -- -j8 -l8
+[0.105s] make: Warning: File 'Makefile' has modification time 1729323098 s in the future
+[0.161s] make[1]: Warning: File 'CMakeFiles/Makefile2' has modification time 1729323098 s in the future
+[0.164s] make[2]: Warning: File 'CMakeFiles/urg_c.dir/flags.make' has modification time 1729323098 s in the future
+[0.191s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.193s] make[2]: Warning: File 'CMakeFiles/urg_c.dir/flags.make' has modification time 1729323098 s in the future
+[0.195s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.217s] [ 29%] Built target urg_c
+[0.290s] make[2]: Warning: File 'CMakeFiles/open_urg_sensor.dir/flags.make' has modification time 1729323098 s in the future
+[0.367s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.368s] make[2]: Warning: File 'CMakeFiles/open_urg_sensor.dir/flags.make' has modification time 1729323098 s in the future
+[0.368s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.373s] [ 35%] Built target open_urg_sensor
+[0.374s] make[2]: Warning: File 'CMakeFiles/timeout_test.dir/flags.make' has modification time 1729323098 s in the future
+[0.374s] make[2]: Warning: File 'CMakeFiles/sync_time_stamp.dir/flags.make' has modification time 1729323098 s in the future
+[0.375s] make[2]: Warning: File 'CMakeFiles/get_distance_intensity.dir/flags.make' has modification time 1729323098 s in the future
+[0.375s] make[2]: Warning: File 'CMakeFiles/sensor_parameter.dir/flags.make' has modification time 1729323098 s in the future
+[0.375s] make[2]: Warning: File 'CMakeFiles/get_distance.dir/flags.make' has modification time 1729323098 s in the future
+[0.375s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.375s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.376s] make[2]: Warning: File 'CMakeFiles/angle_convert_test.dir/flags.make' has modification time 1729323098 s in the future
+[0.376s] make[2]: Warning: File 'CMakeFiles/calculate_xy.dir/flags.make' has modification time 1729323098 s in the future
+[0.383s] make[2]: Warning: File 'CMakeFiles/timeout_test.dir/flags.make' has modification time 1729323098 s in the future
+[0.383s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.388s] make[2]: Warning: File 'CMakeFiles/sync_time_stamp.dir/flags.make' has modification time 1729323098 s in the future
+[0.390s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.392s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.401s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.416s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.421s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.425s] make[2]: Warning: File 'CMakeFiles/sensor_parameter.dir/flags.make' has modification time 1729323098 s in the future
+[0.426s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.428s] make[2]: Warning: File 'CMakeFiles/get_distance_intensity.dir/flags.make' has modification time 1729323098 s in the future
+[0.428s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.432s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.439s] [ 41%] Built target sync_time_stamp
+[0.441s] [ 47%] Built target timeout_test
+[0.463s] make[2]: Warning: File 'CMakeFiles/get_distance.dir/flags.make' has modification time 1729323098 s in the future
+[0.463s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.463s] make[2]: Warning: File 'CMakeFiles/angle_convert_test.dir/flags.make' has modification time 1729323098 s in the future
+[0.464s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.465s] make[2]: Warning: File 'CMakeFiles/calculate_xy.dir/flags.make' has modification time 1729323098 s in the future
+[0.465s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.485s] [ 52%] Built target sensor_parameter
+[0.485s] [ 58%] Built target get_distance_intensity
+[0.507s] [ 67%] Built target get_distance
+[0.511s] [ 70%] Built target angle_convert_test
+[0.511s] make[2]: Warning: File 'CMakeFiles/get_multiecho.dir/flags.make' has modification time 1729323097 s in the future
+[0.513s] make[2]: Warning: File 'CMakeFiles/get_multiecho_intensity.dir/flags.make' has modification time 1729323097 s in the future
+[0.516s] [ 76%] Built target calculate_xy
+[0.516s] make[2]: Warning: File 'CMakeFiles/find_port.dir/flags.make' has modification time 1729323097 s in the future
+[0.529s] make[2]: Warning: File 'CMakeFiles/reboot_test.dir/flags.make' has modification time 1729323097 s in the future
+[0.547s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.552s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.552s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.552s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.552s] make[2]: Warning: File 'CMakeFiles/reboot_test.dir/flags.make' has modification time 1729323097 s in the future
+[0.553s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.555s] make[2]: Warning: File 'CMakeFiles/get_multiecho.dir/flags.make' has modification time 1729323097 s in the future
+[0.557s] make[2]: Warning: File 'CMakeFiles/get_multiecho_intensity.dir/flags.make' has modification time 1729323097 s in the future
+[0.557s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.557s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.561s] make[2]: Warning: File 'CMakeFiles/find_port.dir/flags.make' has modification time 1729323097 s in the future
+[0.562s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.582s] [ 88%] Built target get_multiecho
+[0.583s] [ 88%] Built target reboot_test
+[0.588s] [ 94%] Built target get_multiecho_intensity
+[0.589s] [100%] Built target find_port
+[0.591s] make[1]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.621s] make: warning:  Clock skew detected.  Your build may be incomplete.
+[0.652s] Invoked command in '/home/breath/f1tenth_ws/build/urg_c' returned '0': CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/wiimote:/home/breath/f1tenth_ws/install/wiimote_msgs:/home/breath/f1tenth_ws/install/waypoint_generator:/home/breath/f1tenth_ws/install/vesc:/home/breath/f1tenth_ws/install/vesc_driver:/home/breath/f1tenth_ws/install/vesc_ackermann:/home/breath/f1tenth_ws/install/vesc_msgs:/home/breath/f1tenth_ws/install/urg_node:/home/breath/f1tenth_ws/install/urg_node_msgs:/home/breath/f1tenth_ws/install/urg_c:/home/breath/f1tenth_ws/install/udp_driver:/home/breath/f1tenth_ws/install/serial_driver:/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop:/home/breath/f1tenth_ws/install/adaptive_calibration:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/spacenav:/home/breath/f1tenth_ws/install/joy:/home/breath/f1tenth_ws/install/sdl2_vendor:/home/breath/f1tenth_ws/install/rosbridge_test_msgs:/home/breath/f1tenth_ws/install/rosbridge_suite:/home/breath/f1tenth_ws/install/rosbridge_server:/home/breath/f1tenth_ws/install/rosbridge_msgs:/home/breath/f1tenth_ws/install/rosapi:/home/breath/f1tenth_ws/install/rosbridge_library:/home/breath/f1tenth_ws/install/rosapi_msgs:/home/breath/f1tenth_ws/install/range_lib:/home/breath/f1tenth_ws/install/pure_pursuit:/home/breath/f1tenth_ws/install/opponent_predictor:/home/breath/f1tenth_ws/install/laser_proc:/home/breath/f1tenth_ws/install/lane_follow:/home/breath/f1tenth_ws/install/joy_linux:/home/breath/f1tenth_ws/install/icra_pure_pursuit:/home/breath/f1tenth_ws/install/dummy_car:/home/breath/f1tenth_ws/install/ackermann_mux:/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/control_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:/home/breath/f1tenth_ws/install/ackermann_msgs::/opt/ros/foxy:/opt/ros/foxy /usr/bin/cmake --build /home/breath/f1tenth_ws/build/urg_c -- -j8 -l8
+[0.975s] Invoking command in '/home/breath/f1tenth_ws/build/urg_c': CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/wiimote:/home/breath/f1tenth_ws/install/wiimote_msgs:/home/breath/f1tenth_ws/install/waypoint_generator:/home/breath/f1tenth_ws/install/vesc:/home/breath/f1tenth_ws/install/vesc_driver:/home/breath/f1tenth_ws/install/vesc_ackermann:/home/breath/f1tenth_ws/install/vesc_msgs:/home/breath/f1tenth_ws/install/urg_node:/home/breath/f1tenth_ws/install/urg_node_msgs:/home/breath/f1tenth_ws/install/urg_c:/home/breath/f1tenth_ws/install/udp_driver:/home/breath/f1tenth_ws/install/serial_driver:/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop:/home/breath/f1tenth_ws/install/adaptive_calibration:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/spacenav:/home/breath/f1tenth_ws/install/joy:/home/breath/f1tenth_ws/install/sdl2_vendor:/home/breath/f1tenth_ws/install/rosbridge_test_msgs:/home/breath/f1tenth_ws/install/rosbridge_suite:/home/breath/f1tenth_ws/install/rosbridge_server:/home/breath/f1tenth_ws/install/rosbridge_msgs:/home/breath/f1tenth_ws/install/rosapi:/home/breath/f1tenth_ws/install/rosbridge_library:/home/breath/f1tenth_ws/install/rosapi_msgs:/home/breath/f1tenth_ws/install/range_lib:/home/breath/f1tenth_ws/install/pure_pursuit:/home/breath/f1tenth_ws/install/opponent_predictor:/home/breath/f1tenth_ws/install/laser_proc:/home/breath/f1tenth_ws/install/lane_follow:/home/breath/f1tenth_ws/install/joy_linux:/home/breath/f1tenth_ws/install/icra_pure_pursuit:/home/breath/f1tenth_ws/install/dummy_car:/home/breath/f1tenth_ws/install/ackermann_mux:/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/control_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:/home/breath/f1tenth_ws/install/ackermann_msgs::/opt/ros/foxy:/opt/ros/foxy /usr/bin/cmake --install /home/breath/f1tenth_ws/build/urg_c
+[1.000s] -- Install configuration: ""
+[1.000s] -- Up-to-date: /home/breath/f1tenth_ws/install/urg_c/lib/liburg_c.so
+[1.000s] -- Up-to-date: /home/breath/f1tenth_ws/install/urg_c/lib/libopen_urg_sensor.a
+[1.000s] -- Up-to-date: /home/breath/f1tenth_ws/install/urg_c/bin/angle_convert_test

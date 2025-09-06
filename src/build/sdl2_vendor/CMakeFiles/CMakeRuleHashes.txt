@@ -1,0 +1,2 @@
+# Hashes of file build rules.
+a520eadc7a06a38493c8db8c61f46d98 CMakeFiles/sdl2_vendor_uninstall

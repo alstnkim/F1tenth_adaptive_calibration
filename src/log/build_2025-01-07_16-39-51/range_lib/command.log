@@ -1,0 +1,4 @@
+Invoking command in '/home/breath/f1tenth_ws/src/build/range_lib': /usr/bin/cmake --build /home/breath/f1tenth_ws/src/build/range_lib -- -j8 -l8
+Invoked command in '/home/breath/f1tenth_ws/src/build/range_lib' returned '0': /usr/bin/cmake --build /home/breath/f1tenth_ws/src/build/range_lib -- -j8 -l8
+Invoking command in '/home/breath/f1tenth_ws/src/build/range_lib': /usr/bin/cmake --install /home/breath/f1tenth_ws/src/build/range_lib
+Invoked command in '/home/breath/f1tenth_ws/src/build/range_lib' returned '0': /usr/bin/cmake --install /home/breath/f1tenth_ws/src/build/range_lib

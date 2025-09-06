@@ -1,0 +1,38 @@
+make: Warning: File 'Makefile' has modification time 1729317923 s in the future
+make[1]: Warning: File 'CMakeFiles/Makefile2' has modification time 1729317923 s in the future
+make[2]: Warning: File 'CMakeFiles/spacenav_node.dir/flags.make' has modification time 1729317923 s in the future
+make[2]: Warning: File 'CMakeFiles/spacenav.dir/flags.make' has modification time 1729317923 s in the future
+make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+make[2]: Warning: File 'CMakeFiles/spacenav_node.dir/flags.make' has modification time 1729317923 s in the future
+make[2]: Warning: File 'CMakeFiles/spacenav.dir/flags.make' has modification time 1729317923 s in the future
+make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[ 50%] Built target spacenav_node
+[100%] Built target spacenav
+make[1]: warning:  Clock skew detected.  Your build may be incomplete.
+make: warning:  Clock skew detected.  Your build may be incomplete.
+-- Install configuration: ""
+-- Up-to-date: /home/breath/f1tenth_ws/install/spacenav/lib/spacenav/libspacenav.so
+-- Up-to-date: /home/breath/f1tenth_ws/install/spacenav/share/spacenav//launch
+-- Up-to-date: /home/breath/f1tenth_ws/install/spacenav/share/spacenav//launch/static_deadband-launch.py
+-- Up-to-date: /home/breath/f1tenth_ws/install/spacenav/share/spacenav//launch/no_deadband-launch.py
+-- Up-to-date: /home/breath/f1tenth_ws/install/spacenav/share/spacenav//launch/classic-launch.py
+-- Up-to-date: /home/breath/f1tenth_ws/install/spacenav/lib/spacenav/spacenav_node
+-- Up-to-date: /home/breath/f1tenth_ws/install/spacenav/lib/libspacenav.so
+-- Up-to-date: /home/breath/f1tenth_ws/install/spacenav/share/ament_index/resource_index/package_run_dependencies/spacenav
+-- Up-to-date: /home/breath/f1tenth_ws/install/spacenav/share/ament_index/resource_index/parent_prefix_path/spacenav
+-- Up-to-date: /home/breath/f1tenth_ws/install/spacenav/share/spacenav/environment/ament_prefix_path.sh
+-- Up-to-date: /home/breath/f1tenth_ws/install/spacenav/share/spacenav/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/breath/f1tenth_ws/install/spacenav/share/spacenav/environment/path.sh
+-- Up-to-date: /home/breath/f1tenth_ws/install/spacenav/share/spacenav/environment/path.dsv
+-- Up-to-date: /home/breath/f1tenth_ws/install/spacenav/share/spacenav/local_setup.bash
+-- Up-to-date: /home/breath/f1tenth_ws/install/spacenav/share/spacenav/local_setup.sh
+-- Up-to-date: /home/breath/f1tenth_ws/install/spacenav/share/spacenav/local_setup.zsh
+-- Up-to-date: /home/breath/f1tenth_ws/install/spacenav/share/spacenav/local_setup.dsv
+-- Installing: /home/breath/f1tenth_ws/install/spacenav/share/spacenav/package.dsv
+-- Up-to-date: /home/breath/f1tenth_ws/install/spacenav/share/ament_index/resource_index/packages/spacenav
+-- Up-to-date: /home/breath/f1tenth_ws/install/spacenav/share/ament_index/resource_index/rclcpp_components/spacenav
+-- Up-to-date: /home/breath/f1tenth_ws/install/spacenav/share/spacenav/cmake/spacenavConfig.cmake
+-- Up-to-date: /home/breath/f1tenth_ws/install/spacenav/share/spacenav/cmake/spacenavConfig-version.cmake
+-- Up-to-date: /home/breath/f1tenth_ws/install/spacenav/share/spacenav/package.xml

@@ -1,0 +1,76 @@
+[0.138s] Invoking command in '/home/breath/f1tenth_ws/build/rosapi_msgs': CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/wiimote:/home/breath/f1tenth_ws/install/wiimote_msgs:/home/breath/f1tenth_ws/install/waypoint_generator:/home/breath/f1tenth_ws/install/vesc:/home/breath/f1tenth_ws/install/vesc_driver:/home/breath/f1tenth_ws/install/vesc_ackermann:/home/breath/f1tenth_ws/install/vesc_msgs:/home/breath/f1tenth_ws/install/urg_node:/home/breath/f1tenth_ws/install/urg_node_msgs:/home/breath/f1tenth_ws/install/urg_c:/home/breath/f1tenth_ws/install/udp_driver:/home/breath/f1tenth_ws/install/serial_driver:/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop:/home/breath/f1tenth_ws/install/adaptive_calibration:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/spacenav:/home/breath/f1tenth_ws/install/joy:/home/breath/f1tenth_ws/install/sdl2_vendor:/home/breath/f1tenth_ws/install/rosbridge_test_msgs:/home/breath/f1tenth_ws/install/rosbridge_suite:/home/breath/f1tenth_ws/install/rosbridge_server:/home/breath/f1tenth_ws/install/rosbridge_msgs:/home/breath/f1tenth_ws/install/rosapi:/home/breath/f1tenth_ws/install/rosbridge_library:/home/breath/f1tenth_ws/install/rosapi_msgs:/home/breath/f1tenth_ws/install/range_lib:/home/breath/f1tenth_ws/install/pure_pursuit:/home/breath/f1tenth_ws/install/opponent_predictor:/home/breath/f1tenth_ws/install/laser_proc:/home/breath/f1tenth_ws/install/lane_follow:/home/breath/f1tenth_ws/install/joy_linux:/home/breath/f1tenth_ws/install/icra_pure_pursuit:/home/breath/f1tenth_ws/install/dummy_car:/home/breath/f1tenth_ws/install/ackermann_mux:/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/control_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:/home/breath/f1tenth_ws/install/ackermann_msgs::/opt/ros/foxy /usr/bin/cmake --build /home/breath/f1tenth_ws/build/rosapi_msgs -- -j8 -l8
+[0.207s] make: Warning: File 'Makefile' has modification time 1729322886 s in the future
+[0.288s] make[1]: Warning: File 'CMakeFiles/Makefile2' has modification time 1729322886 s in the future
+[0.294s] make[2]: Warning: File 'CMakeFiles/rosapi_msgs__cpp.dir/progress.make' has modification time 1729322886 s in the future
+[0.313s] make[2]: Warning: File 'CMakeFiles/rosapi_msgs__rosidl_generator_c.dir/flags.make' has modification time 1729322885 s in the future
+[0.363s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.373s] make[2]: Warning: File 'CMakeFiles/rosapi_msgs__cpp.dir/progress.make' has modification time 1729322885 s in the future
+[0.373s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.383s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.407s] [  0%] Built target rosapi_msgs__cpp
+[0.408s] make[2]: Warning: File 'CMakeFiles/rosapi_msgs__rosidl_generator_c.dir/flags.make' has modification time 1729322885 s in the future
+[0.439s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.448s] make[2]: Warning: File 'CMakeFiles/rosapi_msgs__rosidl_typesupport_cpp.dir/flags.make' has modification time 1729322885 s in the future
+[0.485s] make[2]: Warning: File 'CMakeFiles/rosapi_msgs__rosidl_typesupport_fastrtps_cpp.dir/flags.make' has modification time 1729322885 s in the future
+[0.500s] make[2]: Warning: File 'CMakeFiles/rosapi_msgs__rosidl_typesupport_introspection_cpp.dir/flags.make' has modification time 1729322885 s in the future
+[0.554s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.554s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.564s] make[2]: Warning: File 'CMakeFiles/rosapi_msgs__rosidl_typesupport_cpp.dir/flags.make' has modification time 1729322885 s in the future
+[0.568s] [ 12%] Built target rosapi_msgs__rosidl_generator_c
+[0.569s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.583s] make[2]: Warning: File 'CMakeFiles/rosapi_msgs__rosidl_typesupport_introspection_c.dir/flags.make' has modification time 1729322885 s in the future
+[0.587s] make[2]: Warning: File 'CMakeFiles/rosapi_msgs__rosidl_typesupport_c.dir/flags.make' has modification time 1729322885 s in the future
+[0.591s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.596s] make[2]: Warning: File 'CMakeFiles/rosapi_msgs__rosidl_typesupport_introspection_cpp.dir/flags.make' has modification time 1729322885 s in the future
+[0.608s] [ 24%] Built target rosapi_msgs__rosidl_typesupport_cpp
+[0.609s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.617s] make[2]: Warning: File 'CMakeFiles/rosapi_msgs__rosidl_typesupport_fastrtps_cpp.dir/flags.make' has modification time 1729322885 s in the future
+[0.635s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.648s] [ 37%] Built target rosapi_msgs__rosidl_typesupport_introspection_cpp
+[0.649s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.653s] make[2]: Warning: File 'CMakeFiles/rosapi_msgs__rosidl_typesupport_c.dir/flags.make' has modification time 1729322885 s in the future
+[0.655s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.657s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.663s] make[2]: Warning: File 'CMakeFiles/rosapi_msgs__rosidl_typesupport_introspection_c.dir/flags.make' has modification time 1729322885 s in the future
+[0.666s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.713s] [ 49%] Built target rosapi_msgs__rosidl_typesupport_fastrtps_cpp
+[0.717s] [ 61%] Built target rosapi_msgs__rosidl_typesupport_c
+[0.761s] [ 73%] Built target rosapi_msgs__rosidl_typesupport_introspection_c
+[0.767s] make[2]: Warning: File 'CMakeFiles/rosapi_msgs__rosidl_typesupport_fastrtps_c.dir/flags.make' has modification time 1729322885 s in the future
+[0.795s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.807s] make[2]: Warning: File 'CMakeFiles/rosapi_msgs__rosidl_typesupport_fastrtps_c.dir/flags.make' has modification time 1729322885 s in the future
+[0.818s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.852s] [ 85%] Built target rosapi_msgs__rosidl_typesupport_fastrtps_c
+[0.859s] make[2]: Warning: File 'CMakeFiles/rosapi_msgs.dir/progress.make' has modification time 1729322885 s in the future
+[0.897s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.901s] make[2]: Warning: File 'CMakeFiles/rosapi_msgs.dir/progress.make' has modification time 1729322885 s in the future
+[0.903s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.933s] [ 85%] Built target rosapi_msgs
+[0.935s] make[2]: Warning: File 'rosapi_msgs__py/CMakeFiles/rosapi_msgs__py.dir/progress.make' has modification time 1729322885 s in the future
+[0.976s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.993s] make[2]: Warning: File 'rosapi_msgs__py/CMakeFiles/rosapi_msgs__py.dir/progress.make' has modification time 1729322885 s in the future
+[0.993s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[1.016s] [ 85%] Built target rosapi_msgs__py
+[1.035s] make[2]: Warning: File 'CMakeFiles/rosapi_msgs__python.dir/flags.make' has modification time 1729322885 s in the future
+[1.083s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[1.115s] make[2]: Warning: File 'CMakeFiles/rosapi_msgs__python.dir/flags.make' has modification time 1729322885 s in the future
+[1.128s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[1.173s] [ 97%] Built target rosapi_msgs__python
+[1.186s] make[2]: Warning: File 'CMakeFiles/rosapi_msgs__rosidl_typesupport_c__pyext.dir/flags.make' has modification time 1729322885 s in the future
+[1.189s] make[2]: Warning: File 'CMakeFiles/rosapi_msgs__rosidl_typesupport_introspection_c__pyext.dir/flags.make' has modification time 1729322884 s in the future
+[1.189s] make[2]: Warning: File 'CMakeFiles/rosapi_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/flags.make' has modification time 1729322885 s in the future
+[1.218s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[1.238s] make[2]: Warning: File 'CMakeFiles/rosapi_msgs__rosidl_typesupport_c__pyext.dir/flags.make' has modification time 1729322884 s in the future
+[1.239s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[1.250s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[1.260s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[1.267s] make[2]: Warning: File 'CMakeFiles/rosapi_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/flags.make' has modification time 1729322884 s in the future
+[1.272s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[1.274s] [ 98%] Built target rosapi_msgs__rosidl_typesupport_c__pyext
+[1.274s] make[2]: Warning: File 'CMakeFiles/rosapi_msgs__rosidl_typesupport_introspection_c__pyext.dir/flags.make' has modification time 1729322884 s in the future
+[1.282s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[1.300s] [ 99%] Built target rosapi_msgs__rosidl_typesupport_fastrtps_c__pyext
+[1.327s] [100%] Built target rosapi_msgs__rosidl_typesupport_introspection_c__pyext
+[1.328s] make[1]: warning:  Clock skew detected.  Your build may be incomplete.
+[1.362s] make: warning:  Clock skew detected.  Your build may be incomplete.
+[1.369s] Invoked command in '/home/breath/f1tenth_ws/build/rosapi_msgs' returned '0': CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/wiimote:/home/breath/f1tenth_ws/install/wiimote_msgs:/home/breath/f1tenth_ws/install/waypoint_generator:/home/breath/f1tenth_ws/install/vesc:/home/breath/f1tenth_ws/install/vesc_driver:/home/breath/f1tenth_ws/install/vesc_ackermann:/home/breath/f1tenth_ws/install/vesc_msgs:/home/breath/f1tenth_ws/install/urg_node:/home/breath/f1tenth_ws/install/urg_node_msgs:/home/breath/f1tenth_ws/install/urg_c:/home/breath/f1tenth_ws/install/udp_driver:/home/breath/f1tenth_ws/install/serial_driver:/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop:/home/breath/f1tenth_ws/install/adaptive_calibration:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/spacenav:/home/breath/f1tenth_ws/install/joy:/home/breath/f1tenth_ws/install/sdl2_vendor:/home/breath/f1tenth_ws/install/rosbridge_test_msgs:/home/breath/f1tenth_ws/install/rosbridge_suite:/home/breath/f1tenth_ws/install/rosbridge_server:/home/breath/f1tenth_ws/install/rosbridge_msgs:/home/breath/f1tenth_ws/install/rosapi:/home/breath/f1tenth_ws/install/rosbridge_library:/home/breath/f1tenth_ws/install/rosapi_msgs:/home/breath/f1tenth_ws/install/range_lib:/home/breath/f1tenth_ws/install/pure_pursuit:/home/breath/f1tenth_ws/install/opponent_predictor:/home/breath/f1tenth_ws/install/laser_proc:/home/breath/f1tenth_ws/install/lane_follow:/home/breath/f1tenth_ws/install/joy_linux:/home/breath/f1tenth_ws/install/icra_pure_pursuit:/home/breath/f1tenth_ws/install/dummy_car:/home/breath/f1tenth_ws/install/ackermann_mux:/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/control_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:/home/breath/f1tenth_ws/install/ackermann_msgs::/opt/ros/foxy /usr/bin/cmake --build /home/breath/f1tenth_ws/build/rosapi_msgs -- -j8 -l8

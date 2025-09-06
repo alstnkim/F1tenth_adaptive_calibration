@@ -1,0 +1,10 @@
+/home/breath/f1tenth_ws/src/build/joy_linux/CMakeFiles/install/strip.dir
+/home/breath/f1tenth_ws/src/build/joy_linux/CMakeFiles/install/local.dir
+/home/breath/f1tenth_ws/src/build/joy_linux/CMakeFiles/install.dir
+/home/breath/f1tenth_ws/src/build/joy_linux/CMakeFiles/list_install_components.dir
+/home/breath/f1tenth_ws/src/build/joy_linux/CMakeFiles/rebuild_cache.dir
+/home/breath/f1tenth_ws/src/build/joy_linux/CMakeFiles/edit_cache.dir
+/home/breath/f1tenth_ws/src/build/joy_linux/CMakeFiles/test.dir
+/home/breath/f1tenth_ws/src/build/joy_linux/CMakeFiles/joy_linux_node.dir
+/home/breath/f1tenth_ws/src/build/joy_linux/CMakeFiles/joy_linux_uninstall.dir
+/home/breath/f1tenth_ws/src/build/joy_linux/CMakeFiles/uninstall.dir

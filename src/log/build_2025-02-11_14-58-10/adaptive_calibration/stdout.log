@@ -1,0 +1,19 @@
+running egg_info
+writing ../build/adaptive_calibration/adaptive_calibration.egg-info/PKG-INFO
+writing dependency_links to ../build/adaptive_calibration/adaptive_calibration.egg-info/dependency_links.txt
+writing entry points to ../build/adaptive_calibration/adaptive_calibration.egg-info/entry_points.txt
+writing requirements to ../build/adaptive_calibration/adaptive_calibration.egg-info/requires.txt
+writing top-level names to ../build/adaptive_calibration/adaptive_calibration.egg-info/top_level.txt
+reading manifest file '../build/adaptive_calibration/adaptive_calibration.egg-info/SOURCES.txt'
+writing manifest file '../build/adaptive_calibration/adaptive_calibration.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+running install_data
+running install_egg_info
+removing '/home/breath/f1tenth_ws/src/install/adaptive_calibration/lib/python3.8/site-packages/adaptive_calibration-0.0.0-py3.8.egg-info' (and everything under it)
+Copying ../build/adaptive_calibration/adaptive_calibration.egg-info to /home/breath/f1tenth_ws/src/install/adaptive_calibration/lib/python3.8/site-packages/adaptive_calibration-0.0.0-py3.8.egg-info
+running install_scripts
+Installing adaptive_calibration script to /home/breath/f1tenth_ws/src/install/adaptive_calibration/lib/adaptive_calibration
+writing list of installed files to '/home/breath/f1tenth_ws/src/build/adaptive_calibration/install.log'

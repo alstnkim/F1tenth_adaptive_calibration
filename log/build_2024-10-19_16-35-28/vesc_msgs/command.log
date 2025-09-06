@@ -1,0 +1,6 @@
+Invoking command in '/home/breath/f1tenth_ws/build/vesc_msgs': /usr/bin/cmake /home/breath/f1tenth_ws/src/f1tenth_system/hardware/vesc/vesc_msgs -DCMAKE_INSTALL_PREFIX=/home/breath/f1tenth_ws/install/vesc_msgs
+Invoked command in '/home/breath/f1tenth_ws/build/vesc_msgs' returned '0': /usr/bin/cmake /home/breath/f1tenth_ws/src/f1tenth_system/hardware/vesc/vesc_msgs -DCMAKE_INSTALL_PREFIX=/home/breath/f1tenth_ws/install/vesc_msgs
+Invoking command in '/home/breath/f1tenth_ws/build/vesc_msgs': /usr/bin/cmake --build /home/breath/f1tenth_ws/build/vesc_msgs -- -j8 -l8
+Invoked command in '/home/breath/f1tenth_ws/build/vesc_msgs' returned '0': /usr/bin/cmake --build /home/breath/f1tenth_ws/build/vesc_msgs -- -j8 -l8
+Invoking command in '/home/breath/f1tenth_ws/build/vesc_msgs': /usr/bin/cmake --install /home/breath/f1tenth_ws/build/vesc_msgs
+Invoked command in '/home/breath/f1tenth_ws/build/vesc_msgs' returned '0': /usr/bin/cmake --install /home/breath/f1tenth_ws/build/vesc_msgs

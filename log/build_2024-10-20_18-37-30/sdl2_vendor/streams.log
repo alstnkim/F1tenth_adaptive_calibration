@@ -1,0 +1,24 @@
+[0.124s] Invoking command in '/home/breath/f1tenth_ws/build/sdl2_vendor': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop /usr/bin/cmake --build /home/breath/f1tenth_ws/build/sdl2_vendor -- -j8 -l8
+[0.345s] Invoked command in '/home/breath/f1tenth_ws/build/sdl2_vendor' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop /usr/bin/cmake --build /home/breath/f1tenth_ws/build/sdl2_vendor -- -j8 -l8
+[0.437s] Invoking command in '/home/breath/f1tenth_ws/build/sdl2_vendor': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop /usr/bin/cmake --install /home/breath/f1tenth_ws/build/sdl2_vendor
+[0.498s] -- Install configuration: ""
+[0.498s] -- Up-to-date: /home/breath/f1tenth_ws/install/sdl2_vendor/share/sdl2_vendor/cmake
+[0.498s] -- Up-to-date: /home/breath/f1tenth_ws/install/sdl2_vendor/share/sdl2_vendor/cmake/Modules
+[0.499s] -- Up-to-date: /home/breath/f1tenth_ws/install/sdl2_vendor/share/sdl2_vendor/cmake/Modules/Findsdl2_custom.cmake
+[0.499s] -- Up-to-date: /home/breath/f1tenth_ws/install/sdl2_vendor/share/ament_index/resource_index/package_run_dependencies/sdl2_vendor
+[0.499s] -- Up-to-date: /home/breath/f1tenth_ws/install/sdl2_vendor/share/ament_index/resource_index/parent_prefix_path/sdl2_vendor
+[0.499s] -- Up-to-date: /home/breath/f1tenth_ws/install/sdl2_vendor/share/sdl2_vendor/environment/ament_prefix_path.sh
+[0.500s] -- Up-to-date: /home/breath/f1tenth_ws/install/sdl2_vendor/share/sdl2_vendor/environment/ament_prefix_path.dsv
+[0.500s] -- Up-to-date: /home/breath/f1tenth_ws/install/sdl2_vendor/share/sdl2_vendor/environment/path.sh
+[0.500s] -- Up-to-date: /home/breath/f1tenth_ws/install/sdl2_vendor/share/sdl2_vendor/environment/path.dsv
+[0.500s] -- Up-to-date: /home/breath/f1tenth_ws/install/sdl2_vendor/share/sdl2_vendor/local_setup.bash
+[0.500s] -- Up-to-date: /home/breath/f1tenth_ws/install/sdl2_vendor/share/sdl2_vendor/local_setup.sh
+[0.500s] -- Up-to-date: /home/breath/f1tenth_ws/install/sdl2_vendor/share/sdl2_vendor/local_setup.zsh
+[0.501s] -- Up-to-date: /home/breath/f1tenth_ws/install/sdl2_vendor/share/sdl2_vendor/local_setup.dsv
+[0.501s] -- Installing: /home/breath/f1tenth_ws/install/sdl2_vendor/share/sdl2_vendor/package.dsv
+[0.501s] -- Up-to-date: /home/breath/f1tenth_ws/install/sdl2_vendor/share/ament_index/resource_index/packages/sdl2_vendor
+[0.501s] -- Up-to-date: /home/breath/f1tenth_ws/install/sdl2_vendor/share/sdl2_vendor/cmake/sdl2_vendor-extras.cmake
+[0.501s] -- Up-to-date: /home/breath/f1tenth_ws/install/sdl2_vendor/share/sdl2_vendor/cmake/sdl2_vendorConfig.cmake
+[0.501s] -- Up-to-date: /home/breath/f1tenth_ws/install/sdl2_vendor/share/sdl2_vendor/cmake/sdl2_vendorConfig-version.cmake
+[0.501s] -- Up-to-date: /home/breath/f1tenth_ws/install/sdl2_vendor/share/sdl2_vendor/package.xml
+[0.526s] Invoked command in '/home/breath/f1tenth_ws/build/sdl2_vendor' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop /usr/bin/cmake --install /home/breath/f1tenth_ws/build/sdl2_vendor

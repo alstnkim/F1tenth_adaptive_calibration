@@ -1,0 +1,130 @@
+[0.112s] Invoking command in '/home/breath/f1tenth_ws/src/build/diagnostic_updater': CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/wiimote:/home/breath/f1tenth_ws/install/wiimote_msgs:/home/breath/f1tenth_ws/install/waypoint_generator:/home/breath/f1tenth_ws/install/vesc:/home/breath/f1tenth_ws/install/vesc_driver:/home/breath/f1tenth_ws/install/vesc_ackermann:/home/breath/f1tenth_ws/install/vesc_msgs:/home/breath/f1tenth_ws/install/urg_node:/home/breath/f1tenth_ws/install/urg_node_msgs:/home/breath/f1tenth_ws/install/urg_c:/home/breath/f1tenth_ws/install/udp_driver:/home/breath/f1tenth_ws/install/serial_driver:/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop:/home/breath/f1tenth_ws/install/adaptive_calibration:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/spacenav:/home/breath/f1tenth_ws/install/joy:/home/breath/f1tenth_ws/install/sdl2_vendor:/home/breath/f1tenth_ws/install/rosbridge_test_msgs:/home/breath/f1tenth_ws/install/rosbridge_suite:/home/breath/f1tenth_ws/install/rosbridge_server:/home/breath/f1tenth_ws/install/rosbridge_msgs:/home/breath/f1tenth_ws/install/rosapi:/home/breath/f1tenth_ws/install/rosbridge_library:/home/breath/f1tenth_ws/install/rosapi_msgs:/home/breath/f1tenth_ws/install/range_lib:/home/breath/f1tenth_ws/install/pure_pursuit:/home/breath/f1tenth_ws/install/opponent_predictor:/home/breath/f1tenth_ws/install/laser_proc:/home/breath/f1tenth_ws/install/lane_follow:/home/breath/f1tenth_ws/install/joy_linux:/home/breath/f1tenth_ws/install/icra_pure_pursuit:/home/breath/f1tenth_ws/install/dummy_car:/home/breath/f1tenth_ws/install/ackermann_mux:/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/control_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:/home/breath/f1tenth_ws/install/ackermann_msgs::/opt/ros/foxy:/opt/ros/foxy /usr/bin/cmake /home/breath/f1tenth_ws/src/f1tenth_system/hardware/diagnostic_updater -DCMAKE_INSTALL_PREFIX=/home/breath/f1tenth_ws/src/install/diagnostic_updater
+[0.277s] -- The C compiler identification is GNU 9.4.0
+[0.429s] -- The CXX compiler identification is GNU 9.4.0
+[0.445s] -- Check for working C compiler: /usr/bin/cc
+[0.611s] -- Check for working C compiler: /usr/bin/cc -- works
+[0.621s] -- Detecting C compiler ABI info
+[0.839s] -- Detecting C compiler ABI info - done
+[0.863s] -- Detecting C compile features
+[0.863s] -- Detecting C compile features - done
+[0.875s] -- Check for working CXX compiler: /usr/bin/c++
+[1.087s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[1.089s] -- Detecting CXX compiler ABI info
+[1.279s] -- Detecting CXX compiler ABI info - done
+[1.299s] -- Detecting CXX compile features
+[1.300s] -- Detecting CXX compile features - done
+[1.311s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[1.394s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[1.394s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.942s] -- Found diagnostic_msgs: 2.0.5 (/opt/ros/foxy/share/diagnostic_msgs/cmake)
+[2.052s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.083s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[2.328s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "1.1.1f")  
+[2.393s] -- Found FastRTPS: /opt/ros/foxy/include  
+[2.588s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.762s] -- Found rclcpp: 2.4.3 (/opt/ros/foxy/share/rclcpp/cmake)
+[2.908s] -- Found rmw_implementation_cmake: 1.0.4 (/opt/ros/foxy/share/rmw_implementation_cmake/cmake)
+[2.915s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.917s] -- Looking for pthread.h
+[3.085s] -- Looking for pthread.h - found
+[3.086s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[3.266s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+[3.269s] -- Looking for pthread_create in pthreads
+[3.409s] -- Looking for pthread_create in pthreads - not found
+[3.410s] -- Looking for pthread_create in pthread
+[3.568s] -- Looking for pthread_create in pthread - found
+[3.569s] -- Found Threads: TRUE  
+[3.863s] -- Found rclpy: 1.0.13 (/opt/ros/foxy/share/rclpy/cmake)
+[3.879s] -- Found ament_lint_auto: 0.9.8 (/opt/ros/foxy/share/ament_lint_auto/cmake)
+[4.316s] -- Found gtest sources under '/opt/ros/foxy/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[4.322s] -- Check if compiler accepts -pthread
+[4.589s] -- Check if compiler accepts -pthread - yes
+[12.258s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[12.265s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/breath/f1tenth_ws/src/f1tenth_system/hardware/diagnostic_updater/include>
+[12.265s] -- Configured cppcheck exclude dirs and/or files: 
+[12.270s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[12.282s] -- Configured cpplint exclude dirs and/or files: 
+[12.285s] -- Added test 'lint_cmake' to check CMake code style
+[12.288s] -- Added test 'pep257' to check Python code against some of the style conventions in PEP 257
+[12.293s] -- Added test 'uncrustify' to check C / C++ code style
+[12.293s] -- Configured uncrustify additional arguments: 
+[12.305s] -- Added test 'xmllint' to check XML markup files
+[12.344s] -- Configuring done
+[12.533s] -- Generating done
+[12.549s] -- Build files have been written to: /home/breath/f1tenth_ws/src/build/diagnostic_updater
+[12.596s] Invoked command in '/home/breath/f1tenth_ws/src/build/diagnostic_updater' returned '0': CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/wiimote:/home/breath/f1tenth_ws/install/wiimote_msgs:/home/breath/f1tenth_ws/install/waypoint_generator:/home/breath/f1tenth_ws/install/vesc:/home/breath/f1tenth_ws/install/vesc_driver:/home/breath/f1tenth_ws/install/vesc_ackermann:/home/breath/f1tenth_ws/install/vesc_msgs:/home/breath/f1tenth_ws/install/urg_node:/home/breath/f1tenth_ws/install/urg_node_msgs:/home/breath/f1tenth_ws/install/urg_c:/home/breath/f1tenth_ws/install/udp_driver:/home/breath/f1tenth_ws/install/serial_driver:/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop:/home/breath/f1tenth_ws/install/adaptive_calibration:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/spacenav:/home/breath/f1tenth_ws/install/joy:/home/breath/f1tenth_ws/install/sdl2_vendor:/home/breath/f1tenth_ws/install/rosbridge_test_msgs:/home/breath/f1tenth_ws/install/rosbridge_suite:/home/breath/f1tenth_ws/install/rosbridge_server:/home/breath/f1tenth_ws/install/rosbridge_msgs:/home/breath/f1tenth_ws/install/rosapi:/home/breath/f1tenth_ws/install/rosbridge_library:/home/breath/f1tenth_ws/install/rosapi_msgs:/home/breath/f1tenth_ws/install/range_lib:/home/breath/f1tenth_ws/install/pure_pursuit:/home/breath/f1tenth_ws/install/opponent_predictor:/home/breath/f1tenth_ws/install/laser_proc:/home/breath/f1tenth_ws/install/lane_follow:/home/breath/f1tenth_ws/install/joy_linux:/home/breath/f1tenth_ws/install/icra_pure_pursuit:/home/breath/f1tenth_ws/install/dummy_car:/home/breath/f1tenth_ws/install/ackermann_mux:/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/control_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:/home/breath/f1tenth_ws/install/ackermann_msgs::/opt/ros/foxy:/opt/ros/foxy /usr/bin/cmake /home/breath/f1tenth_ws/src/f1tenth_system/hardware/diagnostic_updater -DCMAKE_INSTALL_PREFIX=/home/breath/f1tenth_ws/src/install/diagnostic_updater
+[12.607s] Invoking command in '/home/breath/f1tenth_ws/src/build/diagnostic_updater': CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/wiimote:/home/breath/f1tenth_ws/install/wiimote_msgs:/home/breath/f1tenth_ws/install/waypoint_generator:/home/breath/f1tenth_ws/install/vesc:/home/breath/f1tenth_ws/install/vesc_driver:/home/breath/f1tenth_ws/install/vesc_ackermann:/home/breath/f1tenth_ws/install/vesc_msgs:/home/breath/f1tenth_ws/install/urg_node:/home/breath/f1tenth_ws/install/urg_node_msgs:/home/breath/f1tenth_ws/install/urg_c:/home/breath/f1tenth_ws/install/udp_driver:/home/breath/f1tenth_ws/install/serial_driver:/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop:/home/breath/f1tenth_ws/install/adaptive_calibration:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/spacenav:/home/breath/f1tenth_ws/install/joy:/home/breath/f1tenth_ws/install/sdl2_vendor:/home/breath/f1tenth_ws/install/rosbridge_test_msgs:/home/breath/f1tenth_ws/install/rosbridge_suite:/home/breath/f1tenth_ws/install/rosbridge_server:/home/breath/f1tenth_ws/install/rosbridge_msgs:/home/breath/f1tenth_ws/install/rosapi:/home/breath/f1tenth_ws/install/rosbridge_library:/home/breath/f1tenth_ws/install/rosapi_msgs:/home/breath/f1tenth_ws/install/range_lib:/home/breath/f1tenth_ws/install/pure_pursuit:/home/breath/f1tenth_ws/install/opponent_predictor:/home/breath/f1tenth_ws/install/laser_proc:/home/breath/f1tenth_ws/install/lane_follow:/home/breath/f1tenth_ws/install/joy_linux:/home/breath/f1tenth_ws/install/icra_pure_pursuit:/home/breath/f1tenth_ws/install/dummy_car:/home/breath/f1tenth_ws/install/ackermann_mux:/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/control_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:/home/breath/f1tenth_ws/install/ackermann_msgs::/opt/ros/foxy:/opt/ros/foxy /usr/bin/cmake --build /home/breath/f1tenth_ws/src/build/diagnostic_updater -- -j8 -l8
+[18.908s] [35m[1mScanning dependencies of target gtest_main[0m
+[18.908s] [35m[1mScanning dependencies of target gtest[0m
+[18.909s] [35m[1mScanning dependencies of target example[0m
+[18.909s] [  8%] [32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[18.909s] [ 16%] [32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[18.909s] [ 25%] [32mBuilding CXX object CMakeFiles/example.dir/src/example.cpp.o[0m
+[18.909s] [ 33%] [32m[1mLinking CXX static library libgtest_main.a[0m
+[18.909s] [ 33%] Built target gtest_main
+[32.425s] [ 41%] [32m[1mLinking CXX static library libgtest.a[0m
+[32.789s] [ 41%] Built target gtest
+[36.973s] [ 50%] [32m[1mLinking CXX executable example[0m
+[37.766s] [ 50%] Built target example
+[37.874s] [35m[1mScanning dependencies of target status_msg_test[0m
+[38.096s] [ 58%] [32mBuilding CXX object CMakeFiles/status_msg_test.dir/test/status_msg_test.cpp.o[0m
+[57.528s] [ 66%] [32m[1mLinking CXX executable status_msg_test[0m
+[58.510s] [ 66%] Built target status_msg_test
+[58.572s] [35m[1mScanning dependencies of target diagnostic_status_wrapper_test[0m
+[58.706s] [ 75%] [32mBuilding CXX object CMakeFiles/diagnostic_status_wrapper_test.dir/test/diagnostic_status_wrapper_test.cpp.o[0m
+[64.424s] [ 83%] [32m[1mLinking CXX executable diagnostic_status_wrapper_test[0m
+[64.928s] [ 83%] Built target diagnostic_status_wrapper_test
+[64.959s] [35m[1mScanning dependencies of target diagnostic_updater_test[0m
+[65.083s] [ 91%] [32mBuilding CXX object CMakeFiles/diagnostic_updater_test.dir/test/diagnostic_updater_test.cpp.o[0m
+[74.601s] [100%] [32m[1mLinking CXX executable diagnostic_updater_test[0m
+[75.185s] [100%] Built target diagnostic_updater_test
+[75.219s] Invoked command in '/home/breath/f1tenth_ws/src/build/diagnostic_updater' returned '0': CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/wiimote:/home/breath/f1tenth_ws/install/wiimote_msgs:/home/breath/f1tenth_ws/install/waypoint_generator:/home/breath/f1tenth_ws/install/vesc:/home/breath/f1tenth_ws/install/vesc_driver:/home/breath/f1tenth_ws/install/vesc_ackermann:/home/breath/f1tenth_ws/install/vesc_msgs:/home/breath/f1tenth_ws/install/urg_node:/home/breath/f1tenth_ws/install/urg_node_msgs:/home/breath/f1tenth_ws/install/urg_c:/home/breath/f1tenth_ws/install/udp_driver:/home/breath/f1tenth_ws/install/serial_driver:/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop:/home/breath/f1tenth_ws/install/adaptive_calibration:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/spacenav:/home/breath/f1tenth_ws/install/joy:/home/breath/f1tenth_ws/install/sdl2_vendor:/home/breath/f1tenth_ws/install/rosbridge_test_msgs:/home/breath/f1tenth_ws/install/rosbridge_suite:/home/breath/f1tenth_ws/install/rosbridge_server:/home/breath/f1tenth_ws/install/rosbridge_msgs:/home/breath/f1tenth_ws/install/rosapi:/home/breath/f1tenth_ws/install/rosbridge_library:/home/breath/f1tenth_ws/install/rosapi_msgs:/home/breath/f1tenth_ws/install/range_lib:/home/breath/f1tenth_ws/install/pure_pursuit:/home/breath/f1tenth_ws/install/opponent_predictor:/home/breath/f1tenth_ws/install/laser_proc:/home/breath/f1tenth_ws/install/lane_follow:/home/breath/f1tenth_ws/install/joy_linux:/home/breath/f1tenth_ws/install/icra_pure_pursuit:/home/breath/f1tenth_ws/install/dummy_car:/home/breath/f1tenth_ws/install/ackermann_mux:/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/control_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:/home/breath/f1tenth_ws/install/ackermann_msgs::/opt/ros/foxy:/opt/ros/foxy /usr/bin/cmake --build /home/breath/f1tenth_ws/src/build/diagnostic_updater -- -j8 -l8
+[75.348s] Invoking command in '/home/breath/f1tenth_ws/src/build/diagnostic_updater': CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/wiimote:/home/breath/f1tenth_ws/install/wiimote_msgs:/home/breath/f1tenth_ws/install/waypoint_generator:/home/breath/f1tenth_ws/install/vesc:/home/breath/f1tenth_ws/install/vesc_driver:/home/breath/f1tenth_ws/install/vesc_ackermann:/home/breath/f1tenth_ws/install/vesc_msgs:/home/breath/f1tenth_ws/install/urg_node:/home/breath/f1tenth_ws/install/urg_node_msgs:/home/breath/f1tenth_ws/install/urg_c:/home/breath/f1tenth_ws/install/udp_driver:/home/breath/f1tenth_ws/install/serial_driver:/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop:/home/breath/f1tenth_ws/install/adaptive_calibration:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/spacenav:/home/breath/f1tenth_ws/install/joy:/home/breath/f1tenth_ws/install/sdl2_vendor:/home/breath/f1tenth_ws/install/rosbridge_test_msgs:/home/breath/f1tenth_ws/install/rosbridge_suite:/home/breath/f1tenth_ws/install/rosbridge_server:/home/breath/f1tenth_ws/install/rosbridge_msgs:/home/breath/f1tenth_ws/install/rosapi:/home/breath/f1tenth_ws/install/rosbridge_library:/home/breath/f1tenth_ws/install/rosapi_msgs:/home/breath/f1tenth_ws/install/range_lib:/home/breath/f1tenth_ws/install/pure_pursuit:/home/breath/f1tenth_ws/install/opponent_predictor:/home/breath/f1tenth_ws/install/laser_proc:/home/breath/f1tenth_ws/install/lane_follow:/home/breath/f1tenth_ws/install/joy_linux:/home/breath/f1tenth_ws/install/icra_pure_pursuit:/home/breath/f1tenth_ws/install/dummy_car:/home/breath/f1tenth_ws/install/ackermann_mux:/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/control_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:/home/breath/f1tenth_ws/install/ackermann_msgs::/opt/ros/foxy:/opt/ros/foxy /usr/bin/cmake --install /home/breath/f1tenth_ws/src/build/diagnostic_updater
+[76.470s] -- Install configuration: ""
+[76.470s] -- Installing: /home/breath/f1tenth_ws/src/install/diagnostic_updater/share/diagnostic_updater/environment/pythonpath.sh
+[76.470s] -- Installing: /home/breath/f1tenth_ws/src/install/diagnostic_updater/share/diagnostic_updater/environment/pythonpath.dsv
+[76.470s] -- Installing: /home/breath/f1tenth_ws/src/install/diagnostic_updater/lib/python3.8/site-packages/diagnostic_updater
+[76.470s] -- Installing: /home/breath/f1tenth_ws/src/install/diagnostic_updater/lib/python3.8/site-packages/diagnostic_updater/_diagnostic_updater.py
+[76.470s] -- Installing: /home/breath/f1tenth_ws/src/install/diagnostic_updater/lib/python3.8/site-packages/diagnostic_updater/_update_functions.py
+[76.470s] -- Installing: /home/breath/f1tenth_ws/src/install/diagnostic_updater/lib/python3.8/site-packages/diagnostic_updater/example.py
+[76.470s] -- Installing: /home/breath/f1tenth_ws/src/install/diagnostic_updater/lib/python3.8/site-packages/diagnostic_updater/__init__.py
+[76.471s] -- Installing: /home/breath/f1tenth_ws/src/install/diagnostic_updater/lib/python3.8/site-packages/diagnostic_updater/_publisher.py
+[76.471s] -- Installing: /home/breath/f1tenth_ws/src/install/diagnostic_updater/lib/python3.8/site-packages/diagnostic_updater/_diagnostic_status_wrapper.py
+[76.471s] Listing '/home/breath/f1tenth_ws/src/install/diagnostic_updater/lib/python3.8/site-packages/diagnostic_updater'...
+[76.471s] Compiling '/home/breath/f1tenth_ws/src/install/diagnostic_updater/lib/python3.8/site-packages/diagnostic_updater/__init__.py'...
+[76.471s] Compiling '/home/breath/f1tenth_ws/src/install/diagnostic_updater/lib/python3.8/site-packages/diagnostic_updater/_diagnostic_status_wrapper.py'...
+[76.471s] Compiling '/home/breath/f1tenth_ws/src/install/diagnostic_updater/lib/python3.8/site-packages/diagnostic_updater/_diagnostic_updater.py'...
+[76.471s] Compiling '/home/breath/f1tenth_ws/src/install/diagnostic_updater/lib/python3.8/site-packages/diagnostic_updater/_publisher.py'...
+[76.471s] Compiling '/home/breath/f1tenth_ws/src/install/diagnostic_updater/lib/python3.8/site-packages/diagnostic_updater/_update_functions.py'...
+[76.472s] Compiling '/home/breath/f1tenth_ws/src/install/diagnostic_updater/lib/python3.8/site-packages/diagnostic_updater/example.py'...
+[76.472s] -- Installing: /home/breath/f1tenth_ws/src/install/diagnostic_updater/lib/diagnostic_updater/example.py
+[76.472s] -- Installing: /home/breath/f1tenth_ws/src/install/diagnostic_updater/lib/diagnostic_updater/example
+[76.472s] -- Set runtime path of "/home/breath/f1tenth_ws/src/install/diagnostic_updater/lib/diagnostic_updater/example" to ""
+[76.472s] -- Installing: /home/breath/f1tenth_ws/src/install/diagnostic_updater/include
+[76.472s] -- Installing: /home/breath/f1tenth_ws/src/install/diagnostic_updater/include/diagnostic_updater
+[76.473s] -- Installing: /home/breath/f1tenth_ws/src/install/diagnostic_updater/include/diagnostic_updater/diagnostic_updater.hpp
+[76.473s] -- Installing: /home/breath/f1tenth_ws/src/install/diagnostic_updater/include/diagnostic_updater/diagnostic_status_wrapper.hpp
+[76.473s] -- Installing: /home/breath/f1tenth_ws/src/install/diagnostic_updater/include/diagnostic_updater/publisher.hpp
+[76.473s] -- Installing: /home/breath/f1tenth_ws/src/install/diagnostic_updater/include/diagnostic_updater/update_functions.hpp
+[76.474s] -- Installing: /home/breath/f1tenth_ws/src/install/diagnostic_updater/share/diagnostic_updater/environment/library_path.sh
+[76.474s] -- Installing: /home/breath/f1tenth_ws/src/install/diagnostic_updater/share/diagnostic_updater/environment/library_path.dsv
+[76.474s] -- Installing: /home/breath/f1tenth_ws/src/install/diagnostic_updater/share/ament_index/resource_index/package_run_dependencies/diagnostic_updater
+[76.474s] -- Installing: /home/breath/f1tenth_ws/src/install/diagnostic_updater/share/ament_index/resource_index/parent_prefix_path/diagnostic_updater
+[76.474s] -- Installing: /home/breath/f1tenth_ws/src/install/diagnostic_updater/share/diagnostic_updater/environment/ament_prefix_path.sh
+[76.474s] -- Installing: /home/breath/f1tenth_ws/src/install/diagnostic_updater/share/diagnostic_updater/environment/ament_prefix_path.dsv
+[76.474s] -- Installing: /home/breath/f1tenth_ws/src/install/diagnostic_updater/share/diagnostic_updater/environment/path.sh
+[76.474s] -- Installing: /home/breath/f1tenth_ws/src/install/diagnostic_updater/share/diagnostic_updater/environment/path.dsv
+[76.475s] -- Installing: /home/breath/f1tenth_ws/src/install/diagnostic_updater/share/diagnostic_updater/local_setup.bash
+[76.475s] -- Installing: /home/breath/f1tenth_ws/src/install/diagnostic_updater/share/diagnostic_updater/local_setup.sh
+[76.475s] -- Installing: /home/breath/f1tenth_ws/src/install/diagnostic_updater/share/diagnostic_updater/local_setup.zsh
+[76.475s] -- Installing: /home/breath/f1tenth_ws/src/install/diagnostic_updater/share/diagnostic_updater/local_setup.dsv
+[76.475s] -- Installing: /home/breath/f1tenth_ws/src/install/diagnostic_updater/share/diagnostic_updater/package.dsv
+[76.475s] -- Installing: /home/breath/f1tenth_ws/src/install/diagnostic_updater/share/ament_index/resource_index/packages/diagnostic_updater
+[76.475s] -- Installing: /home/breath/f1tenth_ws/src/install/diagnostic_updater/share/diagnostic_updater/cmake/diagnostic_updaterTargetsExport.cmake
+[76.475s] -- Installing: /home/breath/f1tenth_ws/src/install/diagnostic_updater/share/diagnostic_updater/cmake/ament_cmake_export_targets-extras.cmake
+[76.475s] -- Installing: /home/breath/f1tenth_ws/src/install/diagnostic_updater/share/diagnostic_updater/cmake/ament_cmake_export_include_directories-extras.cmake
+[76.476s] -- Installing: /home/breath/f1tenth_ws/src/install/diagnostic_updater/share/diagnostic_updater/cmake/ament_cmake_export_dependencies-extras.cmake
+[76.476s] -- Installing: /home/breath/f1tenth_ws/src/install/diagnostic_updater/share/diagnostic_updater/cmake/diagnostic_updaterConfig.cmake
+[76.476s] -- Installing: /home/breath/f1tenth_ws/src/install/diagnostic_updater/share/diagnostic_updater/cmake/diagnostic_updaterConfig-version.cmake
+[76.477s] -- Installing: /home/breath/f1tenth_ws/src/install/diagnostic_updater/share/diagnostic_updater/package.xml
+[76.495s] Invoked command in '/home/breath/f1tenth_ws/src/build/diagnostic_updater' returned '0': CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/wiimote:/home/breath/f1tenth_ws/install/wiimote_msgs:/home/breath/f1tenth_ws/install/waypoint_generator:/home/breath/f1tenth_ws/install/vesc:/home/breath/f1tenth_ws/install/vesc_driver:/home/breath/f1tenth_ws/install/vesc_ackermann:/home/breath/f1tenth_ws/install/vesc_msgs:/home/breath/f1tenth_ws/install/urg_node:/home/breath/f1tenth_ws/install/urg_node_msgs:/home/breath/f1tenth_ws/install/urg_c:/home/breath/f1tenth_ws/install/udp_driver:/home/breath/f1tenth_ws/install/serial_driver:/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop:/home/breath/f1tenth_ws/install/adaptive_calibration:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/spacenav:/home/breath/f1tenth_ws/install/joy:/home/breath/f1tenth_ws/install/sdl2_vendor:/home/breath/f1tenth_ws/install/rosbridge_test_msgs:/home/breath/f1tenth_ws/install/rosbridge_suite:/home/breath/f1tenth_ws/install/rosbridge_server:/home/breath/f1tenth_ws/install/rosbridge_msgs:/home/breath/f1tenth_ws/install/rosapi:/home/breath/f1tenth_ws/install/rosbridge_library:/home/breath/f1tenth_ws/install/rosapi_msgs:/home/breath/f1tenth_ws/install/range_lib:/home/breath/f1tenth_ws/install/pure_pursuit:/home/breath/f1tenth_ws/install/opponent_predictor:/home/breath/f1tenth_ws/install/laser_proc:/home/breath/f1tenth_ws/install/lane_follow:/home/breath/f1tenth_ws/install/joy_linux:/home/breath/f1tenth_ws/install/icra_pure_pursuit:/home/breath/f1tenth_ws/install/dummy_car:/home/breath/f1tenth_ws/install/ackermann_mux:/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/control_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:/home/breath/f1tenth_ws/install/ackermann_msgs::/opt/ros/foxy:/opt/ros/foxy /usr/bin/cmake --install /home/breath/f1tenth_ws/src/build/diagnostic_updater

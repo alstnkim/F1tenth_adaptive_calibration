@@ -1,0 +1,21 @@
+[1.702s] Invoking command in '/home/breath/f1tenth_ws/src/f1tenth_system/teleop_tools/key_teleop': PS1=(raceline) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/breath/f1tenth_ws/build/key_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/breath/f1tenth_ws/install/key_teleop/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../../../build/key_teleop build --build-base /home/breath/f1tenth_ws/build/key_teleop/build install --record /home/breath/f1tenth_ws/build/key_teleop/install.log --install-scripts $base/lib/key_teleop --single-version-externally-managed install_data
+[2.176s] running egg_info
+[2.177s] writing ../../../../build/key_teleop/key_teleop.egg-info/PKG-INFO
+[2.178s] writing dependency_links to ../../../../build/key_teleop/key_teleop.egg-info/dependency_links.txt
+[2.178s] writing entry points to ../../../../build/key_teleop/key_teleop.egg-info/entry_points.txt
+[2.178s] writing requirements to ../../../../build/key_teleop/key_teleop.egg-info/requires.txt
+[2.178s] writing top-level names to ../../../../build/key_teleop/key_teleop.egg-info/top_level.txt
+[2.238s] reading manifest file '../../../../build/key_teleop/key_teleop.egg-info/SOURCES.txt'
+[2.239s] writing manifest file '../../../../build/key_teleop/key_teleop.egg-info/SOURCES.txt'
+[2.239s] running build
+[2.240s] running build_py
+[2.240s] running install
+[2.243s] running install_lib
+[2.246s] running install_data
+[2.246s] running install_egg_info
+[2.250s] removing '/home/breath/f1tenth_ws/install/key_teleop/lib/python3.8/site-packages/key_teleop-0.3.0-py3.8.egg-info' (and everything under it)
+[2.251s] Copying ../../../../build/key_teleop/key_teleop.egg-info to /home/breath/f1tenth_ws/install/key_teleop/lib/python3.8/site-packages/key_teleop-0.3.0-py3.8.egg-info
+[2.253s] running install_scripts
+[2.288s] Installing key_teleop script to /home/breath/f1tenth_ws/install/key_teleop/lib/key_teleop
+[2.289s] writing list of installed files to '/home/breath/f1tenth_ws/build/key_teleop/install.log'
+[3.143s] Invoked command in '/home/breath/f1tenth_ws/src/f1tenth_system/teleop_tools/key_teleop' returned '0': PS1=(raceline) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/breath/f1tenth_ws/build/key_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/breath/f1tenth_ws/install/key_teleop/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../../../build/key_teleop build --build-base /home/breath/f1tenth_ws/build/key_teleop/build install --record /home/breath/f1tenth_ws/build/key_teleop/install.log --install-scripts $base/lib/key_teleop --single-version-externally-managed install_data

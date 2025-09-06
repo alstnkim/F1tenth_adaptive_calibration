@@ -1,0 +1,8 @@
+{
+  "package_name": "udp_msgs",
+  "non_idl_tuples": [
+    "/home/breath/f1tenth_ws/src/f1tenth_system/msgs/udp_msgs:msg/UdpPacket.msg",
+    "/home/breath/f1tenth_ws/src/f1tenth_system/msgs/udp_msgs:srv/UdpSend.srv",
+    "/home/breath/f1tenth_ws/src/f1tenth_system/msgs/udp_msgs:srv/UdpSocket.srv"
+  ]
+}

@@ -1,0 +1,15 @@
+[0.092s] Invoking command in '/home/breath/f1tenth_ws/build/rosapi_msgs': /usr/bin/cmake --build /home/breath/f1tenth_ws/build/rosapi_msgs -- -j8 -l8
+[0.283s] [  0%] Built target rosapi_msgs__cpp
+[0.331s] [ 12%] Built target rosapi_msgs__rosidl_generator_c
+[0.402s] [ 24%] Built target rosapi_msgs__rosidl_typesupport_cpp
+[0.414s] [ 37%] Built target rosapi_msgs__rosidl_typesupport_introspection_cpp
+[0.421s] [ 49%] Built target rosapi_msgs__rosidl_typesupport_fastrtps_cpp
+[0.425s] [ 61%] Built target rosapi_msgs__rosidl_typesupport_introspection_c
+[0.427s] [ 73%] Built target rosapi_msgs__rosidl_typesupport_c
+[0.491s] [ 85%] Built target rosapi_msgs__rosidl_typesupport_fastrtps_c
+[0.529s] [ 85%] Built target rosapi_msgs
+[0.568s] [ 85%] Built target rosapi_msgs__py
+[0.641s] [ 97%] Built target rosapi_msgs__python
+[0.689s] [ 99%] Built target rosapi_msgs__rosidl_typesupport_introspection_c__pyext
+[0.690s] [ 99%] Built target rosapi_msgs__rosidl_typesupport_c__pyext
+[0.698s] [100%] Built target rosapi_msgs__rosidl_typesupport_fastrtps_c__pyext

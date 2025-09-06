@@ -1,0 +1,30 @@
+{
+  "package_name": "rosapi_msgs",
+  "non_idl_tuples": [
+    "/home/breath/f1tenth_ws/src/f1tenth_system/etc/rosbridge_suite/rosapi_msgs:msg/TypeDef.msg",
+    "/home/breath/f1tenth_ws/src/f1tenth_system/etc/rosbridge_suite/rosapi_msgs:srv/DeleteParam.srv",
+    "/home/breath/f1tenth_ws/src/f1tenth_system/etc/rosbridge_suite/rosapi_msgs:srv/GetActionServers.srv",
+    "/home/breath/f1tenth_ws/src/f1tenth_system/etc/rosbridge_suite/rosapi_msgs:srv/GetParam.srv",
+    "/home/breath/f1tenth_ws/src/f1tenth_system/etc/rosbridge_suite/rosapi_msgs:srv/GetParamNames.srv",
+    "/home/breath/f1tenth_ws/src/f1tenth_system/etc/rosbridge_suite/rosapi_msgs:srv/GetROSVersion.srv",
+    "/home/breath/f1tenth_ws/src/f1tenth_system/etc/rosbridge_suite/rosapi_msgs:srv/GetTime.srv",
+    "/home/breath/f1tenth_ws/src/f1tenth_system/etc/rosbridge_suite/rosapi_msgs:srv/HasParam.srv",
+    "/home/breath/f1tenth_ws/src/f1tenth_system/etc/rosbridge_suite/rosapi_msgs:srv/MessageDetails.srv",
+    "/home/breath/f1tenth_ws/src/f1tenth_system/etc/rosbridge_suite/rosapi_msgs:srv/Nodes.srv",
+    "/home/breath/f1tenth_ws/src/f1tenth_system/etc/rosbridge_suite/rosapi_msgs:srv/NodeDetails.srv",
+    "/home/breath/f1tenth_ws/src/f1tenth_system/etc/rosbridge_suite/rosapi_msgs:srv/Publishers.srv",
+    "/home/breath/f1tenth_ws/src/f1tenth_system/etc/rosbridge_suite/rosapi_msgs:srv/ServiceNode.srv",
+    "/home/breath/f1tenth_ws/src/f1tenth_system/etc/rosbridge_suite/rosapi_msgs:srv/ServiceProviders.srv",
+    "/home/breath/f1tenth_ws/src/f1tenth_system/etc/rosbridge_suite/rosapi_msgs:srv/ServiceRequestDetails.srv",
+    "/home/breath/f1tenth_ws/src/f1tenth_system/etc/rosbridge_suite/rosapi_msgs:srv/ServiceResponseDetails.srv",
+    "/home/breath/f1tenth_ws/src/f1tenth_system/etc/rosbridge_suite/rosapi_msgs:srv/Services.srv",
+    "/home/breath/f1tenth_ws/src/f1tenth_system/etc/rosbridge_suite/rosapi_msgs:srv/ServicesForType.srv",
+    "/home/breath/f1tenth_ws/src/f1tenth_system/etc/rosbridge_suite/rosapi_msgs:srv/ServiceType.srv",
+    "/home/breath/f1tenth_ws/src/f1tenth_system/etc/rosbridge_suite/rosapi_msgs:srv/SetParam.srv",
+    "/home/breath/f1tenth_ws/src/f1tenth_system/etc/rosbridge_suite/rosapi_msgs:srv/Subscribers.srv",
+    "/home/breath/f1tenth_ws/src/f1tenth_system/etc/rosbridge_suite/rosapi_msgs:srv/Topics.srv",
+    "/home/breath/f1tenth_ws/src/f1tenth_system/etc/rosbridge_suite/rosapi_msgs:srv/TopicsAndRawTypes.srv",
+    "/home/breath/f1tenth_ws/src/f1tenth_system/etc/rosbridge_suite/rosapi_msgs:srv/TopicsForType.srv",
+    "/home/breath/f1tenth_ws/src/f1tenth_system/etc/rosbridge_suite/rosapi_msgs:srv/TopicType.srv"
+  ]
+}

@@ -1,0 +1,46 @@
+[1.479s] Invoking command in '/home/breath/f1tenth_ws/src/stanley_avoidance': AMENT_PREFIX_PATH=/home/breath/f1tenth_ws/install/ackermann_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/ackermann_msgs${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/breath/f1tenth_ws/install/ackermann_msgs/lib:/usr/local/cuda-11.4/lib64:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib:/usr/local/cuda-11.4/lib64 PYTHONPATH=/home/breath/f1tenth_ws/build/stanley_avoidance/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/breath/f1tenth_ws/install/stanley_avoidance/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/ackermann_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../build/stanley_avoidance build --build-base /home/breath/f1tenth_ws/build/stanley_avoidance/build install --record /home/breath/f1tenth_ws/build/stanley_avoidance/install.log --install-scripts $base/lib/stanley_avoidance --single-version-externally-managed install_data
+[1.934s] running egg_info
+[1.935s] creating ../../build/stanley_avoidance/stanley_avoidance.egg-info
+[1.935s] writing ../../build/stanley_avoidance/stanley_avoidance.egg-info/PKG-INFO
+[1.935s] writing dependency_links to ../../build/stanley_avoidance/stanley_avoidance.egg-info/dependency_links.txt
+[1.935s] writing entry points to ../../build/stanley_avoidance/stanley_avoidance.egg-info/entry_points.txt
+[1.935s] writing requirements to ../../build/stanley_avoidance/stanley_avoidance.egg-info/requires.txt
+[1.935s] writing top-level names to ../../build/stanley_avoidance/stanley_avoidance.egg-info/top_level.txt
+[1.935s] writing manifest file '../../build/stanley_avoidance/stanley_avoidance.egg-info/SOURCES.txt'
+[1.989s] reading manifest file '../../build/stanley_avoidance/stanley_avoidance.egg-info/SOURCES.txt'
+[1.991s] writing manifest file '../../build/stanley_avoidance/stanley_avoidance.egg-info/SOURCES.txt'
+[1.991s] running build
+[1.991s] running build_py
+[1.992s] creating /home/breath/f1tenth_ws/build/stanley_avoidance/build
+[1.992s] creating /home/breath/f1tenth_ws/build/stanley_avoidance/build/lib
+[1.992s] creating /home/breath/f1tenth_ws/build/stanley_avoidance/build/lib/stanley_avoidance
+[1.992s] copying stanley_avoidance/stanley_avoidance.py -> /home/breath/f1tenth_ws/build/stanley_avoidance/build/lib/stanley_avoidance
+[1.993s] copying stanley_avoidance/__init__.py -> /home/breath/f1tenth_ws/build/stanley_avoidance/build/lib/stanley_avoidance
+[1.994s] running install
+[1.996s] running install_lib
+[1.999s] creating /home/breath/f1tenth_ws/install/stanley_avoidance/lib/python3.8/site-packages/stanley_avoidance
+[2.000s] copying /home/breath/f1tenth_ws/build/stanley_avoidance/build/lib/stanley_avoidance/stanley_avoidance.py -> /home/breath/f1tenth_ws/install/stanley_avoidance/lib/python3.8/site-packages/stanley_avoidance
+[2.001s] copying /home/breath/f1tenth_ws/build/stanley_avoidance/build/lib/stanley_avoidance/__init__.py -> /home/breath/f1tenth_ws/install/stanley_avoidance/lib/python3.8/site-packages/stanley_avoidance
+[2.003s] byte-compiling /home/breath/f1tenth_ws/install/stanley_avoidance/lib/python3.8/site-packages/stanley_avoidance/stanley_avoidance.py to stanley_avoidance.cpython-38.pyc
+[2.015s] byte-compiling /home/breath/f1tenth_ws/install/stanley_avoidance/lib/python3.8/site-packages/stanley_avoidance/__init__.py to __init__.cpython-38.pyc
+[2.017s] running install_data
+[2.018s] creating /home/breath/f1tenth_ws/install/stanley_avoidance/share/ament_index
+[2.018s] creating /home/breath/f1tenth_ws/install/stanley_avoidance/share/ament_index/resource_index
+[2.018s] creating /home/breath/f1tenth_ws/install/stanley_avoidance/share/ament_index/resource_index/packages
+[2.018s] copying resource/stanley_avoidance -> /home/breath/f1tenth_ws/install/stanley_avoidance/share/ament_index/resource_index/packages
+[2.018s] copying package.xml -> /home/breath/f1tenth_ws/install/stanley_avoidance/share/stanley_avoidance
+[2.019s] creating /home/breath/f1tenth_ws/install/stanley_avoidance/share/stanley_avoidance/racelines
+[2.019s] creating /home/breath/f1tenth_ws/install/stanley_avoidance/share/stanley_avoidance/launch
+[2.019s] copying launch/stanley_avoidance.rviz -> /home/breath/f1tenth_ws/install/stanley_avoidance/share/stanley_avoidance/launch
+[2.019s] copying launch/stanley_avoidance_launch.py -> /home/breath/f1tenth_ws/install/stanley_avoidance/share/stanley_avoidance/launch
+[2.019s] copying launch/sim_stanley_avoidance_launch.py -> /home/breath/f1tenth_ws/install/stanley_avoidance/share/stanley_avoidance/launch
+[2.024s] copying launch/sim_multi_agent_stanley_avoidance_launch.py -> /home/breath/f1tenth_ws/install/stanley_avoidance/share/stanley_avoidance/launch
+[2.025s] creating /home/breath/f1tenth_ws/install/stanley_avoidance/share/stanley_avoidance/config
+[2.025s] copying config/sim_config.yaml -> /home/breath/f1tenth_ws/install/stanley_avoidance/share/stanley_avoidance/config
+[2.025s] copying config/config.yaml -> /home/breath/f1tenth_ws/install/stanley_avoidance/share/stanley_avoidance/config
+[2.026s] running install_egg_info
+[2.027s] Copying ../../build/stanley_avoidance/stanley_avoidance.egg-info to /home/breath/f1tenth_ws/install/stanley_avoidance/lib/python3.8/site-packages/stanley_avoidance-0.0.0-py3.8.egg-info
+[2.027s] running install_scripts
+[2.066s] Installing stanley_avoidance script to /home/breath/f1tenth_ws/install/stanley_avoidance/lib/stanley_avoidance
+[2.067s] writing list of installed files to '/home/breath/f1tenth_ws/build/stanley_avoidance/install.log'
+[2.137s] Invoked command in '/home/breath/f1tenth_ws/src/stanley_avoidance' returned '0': AMENT_PREFIX_PATH=/home/breath/f1tenth_ws/install/ackermann_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/ackermann_msgs${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/breath/f1tenth_ws/install/ackermann_msgs/lib:/usr/local/cuda-11.4/lib64:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib:/usr/local/cuda-11.4/lib64 PYTHONPATH=/home/breath/f1tenth_ws/build/stanley_avoidance/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/breath/f1tenth_ws/install/stanley_avoidance/lib/python3.8/site-packages:/home/breath/f1tenth_ws/install/ackermann_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../build/stanley_avoidance build --build-base /home/breath/f1tenth_ws/build/stanley_avoidance/build install --record /home/breath/f1tenth_ws/build/stanley_avoidance/install.log --install-scripts $base/lib/stanley_avoidance --single-version-externally-managed install_data

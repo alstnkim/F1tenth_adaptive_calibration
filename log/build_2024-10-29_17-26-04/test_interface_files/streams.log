@@ -1,0 +1,2 @@
+[0.096s] Invoking command in '/home/breath/f1tenth_ws/build/test_interface_files': /usr/bin/cmake --build /home/breath/f1tenth_ws/build/test_interface_files -- -j8 -l8
+[0.198s] Invoked command in '/home/breath/f1tenth_ws/build/test_interface_files' returned '0': /usr/bin/cmake --build /home/breath/f1tenth_ws/build/test_interface_files -- -j8 -l8

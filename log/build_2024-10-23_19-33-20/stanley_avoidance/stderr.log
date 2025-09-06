@@ -1,0 +1,5 @@
+  File "/home/breath/f1tenth_ws/install/stanley_avoidance/lib/python3.8/site-packages/stanley_avoidance/stanley_avoidance.py", line 41
+    self.declare_parameter("odom_topic", "/pf/pose/odom"")
+                                                         ^
+SyntaxError: EOL while scanning string literal
+

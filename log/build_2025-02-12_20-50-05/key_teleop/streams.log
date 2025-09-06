@@ -1,0 +1,21 @@
+[2.375s] Invoking command in '/home/breath/f1tenth_ws/src/f1tenth_system/teleop_tools/key_teleop': PYTHONPATH=/home/breath/f1tenth_ws/build/key_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/breath/f1tenth_ws/install/key_teleop/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../../../build/key_teleop build --build-base /home/breath/f1tenth_ws/build/key_teleop/build install --record /home/breath/f1tenth_ws/build/key_teleop/install.log --install-scripts $base/lib/key_teleop --single-version-externally-managed install_data
+[2.896s] running egg_info
+[2.897s] writing ../../../../build/key_teleop/key_teleop.egg-info/PKG-INFO
+[2.898s] writing dependency_links to ../../../../build/key_teleop/key_teleop.egg-info/dependency_links.txt
+[2.898s] writing entry points to ../../../../build/key_teleop/key_teleop.egg-info/entry_points.txt
+[2.898s] writing requirements to ../../../../build/key_teleop/key_teleop.egg-info/requires.txt
+[2.899s] writing top-level names to ../../../../build/key_teleop/key_teleop.egg-info/top_level.txt
+[2.963s] reading manifest file '../../../../build/key_teleop/key_teleop.egg-info/SOURCES.txt'
+[2.964s] writing manifest file '../../../../build/key_teleop/key_teleop.egg-info/SOURCES.txt'
+[2.965s] running build
+[2.965s] running build_py
+[2.966s] running install
+[2.967s] running install_lib
+[2.971s] running install_data
+[2.971s] running install_egg_info
+[2.975s] removing '/home/breath/f1tenth_ws/install/key_teleop/lib/python3.8/site-packages/key_teleop-0.3.0-py3.8.egg-info' (and everything under it)
+[2.984s] Copying ../../../../build/key_teleop/key_teleop.egg-info to /home/breath/f1tenth_ws/install/key_teleop/lib/python3.8/site-packages/key_teleop-0.3.0-py3.8.egg-info
+[2.988s] running install_scripts
+[3.020s] Installing key_teleop script to /home/breath/f1tenth_ws/install/key_teleop/lib/key_teleop
+[3.023s] writing list of installed files to '/home/breath/f1tenth_ws/build/key_teleop/install.log'
+[3.265s] Invoked command in '/home/breath/f1tenth_ws/src/f1tenth_system/teleop_tools/key_teleop' returned '0': PYTHONPATH=/home/breath/f1tenth_ws/build/key_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/breath/f1tenth_ws/install/key_teleop/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../../../build/key_teleop build --build-base /home/breath/f1tenth_ws/build/key_teleop/build install --record /home/breath/f1tenth_ws/build/key_teleop/install.log --install-scripts $base/lib/key_teleop --single-version-externally-managed install_data

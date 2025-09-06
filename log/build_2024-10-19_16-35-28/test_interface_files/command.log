@@ -1,0 +1,6 @@
+Invoking command in '/home/breath/f1tenth_ws/build/test_interface_files': /usr/bin/cmake /home/breath/f1tenth_ws/src/f1tenth_system/etc/test_interface_files -DCMAKE_INSTALL_PREFIX=/home/breath/f1tenth_ws/install/test_interface_files
+Invoked command in '/home/breath/f1tenth_ws/build/test_interface_files' returned '0': /usr/bin/cmake /home/breath/f1tenth_ws/src/f1tenth_system/etc/test_interface_files -DCMAKE_INSTALL_PREFIX=/home/breath/f1tenth_ws/install/test_interface_files
+Invoking command in '/home/breath/f1tenth_ws/build/test_interface_files': /usr/bin/cmake --build /home/breath/f1tenth_ws/build/test_interface_files -- -j8 -l8
+Invoked command in '/home/breath/f1tenth_ws/build/test_interface_files' returned '0': /usr/bin/cmake --build /home/breath/f1tenth_ws/build/test_interface_files -- -j8 -l8
+Invoking command in '/home/breath/f1tenth_ws/build/test_interface_files': /usr/bin/cmake --install /home/breath/f1tenth_ws/build/test_interface_files
+Invoked command in '/home/breath/f1tenth_ws/build/test_interface_files' returned '0': /usr/bin/cmake --install /home/breath/f1tenth_ws/build/test_interface_files

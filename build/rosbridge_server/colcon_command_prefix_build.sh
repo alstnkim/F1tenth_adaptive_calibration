@@ -1,0 +1,7 @@
+# generated from colcon_core/shell/template/command_prefix.sh.em
+. "/home/breath/f1tenth_ws/install/control_msgs/share/control_msgs/package.sh"
+. "/home/breath/f1tenth_ws/install/rosapi_msgs/share/rosapi_msgs/package.sh"
+. "/home/breath/f1tenth_ws/install/rosbridge_msgs/share/rosbridge_msgs/package.sh"
+. "/home/breath/f1tenth_ws/install/rosbridge_test_msgs/share/rosbridge_test_msgs/package.sh"
+. "/home/breath/f1tenth_ws/install/rosbridge_library/share/rosbridge_library/package.sh"
+. "/home/breath/f1tenth_ws/install/rosapi/share/rosapi/package.sh"

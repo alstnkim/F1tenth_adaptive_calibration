@@ -1,0 +1,109 @@
+[0.062s] Invoking command in '/home/breath/f1tenth_ws/build/rosbridge_msgs': CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/wiimote:/home/breath/f1tenth_ws/install/wiimote_msgs:/home/breath/f1tenth_ws/install/waypoint_generator:/home/breath/f1tenth_ws/install/vesc:/home/breath/f1tenth_ws/install/vesc_driver:/home/breath/f1tenth_ws/install/vesc_ackermann:/home/breath/f1tenth_ws/install/vesc_msgs:/home/breath/f1tenth_ws/install/urg_node:/home/breath/f1tenth_ws/install/urg_node_msgs:/home/breath/f1tenth_ws/install/urg_c:/home/breath/f1tenth_ws/install/udp_driver:/home/breath/f1tenth_ws/install/serial_driver:/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop:/home/breath/f1tenth_ws/install/adaptive_calibration:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/spacenav:/home/breath/f1tenth_ws/install/joy:/home/breath/f1tenth_ws/install/sdl2_vendor:/home/breath/f1tenth_ws/install/rosbridge_test_msgs:/home/breath/f1tenth_ws/install/rosbridge_suite:/home/breath/f1tenth_ws/install/rosbridge_server:/home/breath/f1tenth_ws/install/rosbridge_msgs:/home/breath/f1tenth_ws/install/rosapi:/home/breath/f1tenth_ws/install/rosbridge_library:/home/breath/f1tenth_ws/install/rosapi_msgs:/home/breath/f1tenth_ws/install/range_lib:/home/breath/f1tenth_ws/install/pure_pursuit:/home/breath/f1tenth_ws/install/opponent_predictor:/home/breath/f1tenth_ws/install/laser_proc:/home/breath/f1tenth_ws/install/lane_follow:/home/breath/f1tenth_ws/install/joy_linux:/home/breath/f1tenth_ws/install/icra_pure_pursuit:/home/breath/f1tenth_ws/install/dummy_car:/home/breath/f1tenth_ws/install/ackermann_mux:/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/control_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:/home/breath/f1tenth_ws/install/ackermann_msgs::/opt/ros/foxy /usr/bin/cmake --build /home/breath/f1tenth_ws/build/rosbridge_msgs -- -j8 -l8
+[0.103s] make: Warning: File 'Makefile' has modification time 1729322892 s in the future
+[0.169s] make[1]: Warning: File 'CMakeFiles/Makefile2' has modification time 1729322892 s in the future
+[0.184s] make[2]: Warning: File 'CMakeFiles/rosbridge_msgs__cpp.dir/progress.make' has modification time 1729322892 s in the future
+[0.195s] make[2]: Warning: File 'CMakeFiles/rosbridge_msgs__rosidl_generator_c.dir/flags.make' has modification time 1729322892 s in the future
+[0.243s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.252s] make[2]: Warning: File 'CMakeFiles/rosbridge_msgs__rosidl_generator_c.dir/flags.make' has modification time 1729322892 s in the future
+[0.253s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.260s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.267s] make[2]: Warning: File 'CMakeFiles/rosbridge_msgs__cpp.dir/progress.make' has modification time 1729322892 s in the future
+[0.267s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.279s] [ 10%] Built target rosbridge_msgs__rosidl_generator_c
+[0.288s] make[2]: Warning: File 'CMakeFiles/rosbridge_msgs__rosidl_typesupport_c.dir/flags.make' has modification time 1729322892 s in the future
+[0.294s] make[2]: Warning: File 'CMakeFiles/rosbridge_msgs__rosidl_typesupport_introspection_c.dir/flags.make' has modification time 1729322892 s in the future
+[0.306s] [ 12%] Built target rosbridge_msgs__cpp
+[0.320s] make[2]: Warning: File 'CMakeFiles/rosbridge_msgs__rosidl_typesupport_introspection_cpp.dir/flags.make' has modification time 1729322892 s in the future
+[0.329s] make[2]: Warning: File 'CMakeFiles/rosbridge_msgs__rosidl_typesupport_cpp.dir/flags.make' has modification time 1729322892 s in the future
+[0.331s] make[2]: Warning: File 'CMakeFiles/rosbridge_msgs__rosidl_typesupport_fastrtps_cpp.dir/flags.make' has modification time 1729322892 s in the future
+[0.338s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.343s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.350s] make[2]: Warning: File 'CMakeFiles/rosbridge_msgs__rosidl_typesupport_introspection_c.dir/flags.make' has modification time 1729322892 s in the future
+[0.360s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.366s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.374s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.374s] make[2]: Warning: File 'CMakeFiles/rosbridge_msgs__rosidl_typesupport_c.dir/flags.make' has modification time 1729322892 s in the future
+[0.376s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.376s] make[2]: Warning: File 'CMakeFiles/rosbridge_msgs__rosidl_typesupport_introspection_cpp.dir/flags.make' has modification time 1729322892 s in the future
+[0.376s] make[2]: Warning: File 'CMakeFiles/rosbridge_msgs__rosidl_typesupport_cpp.dir/flags.make' has modification time 1729322892 s in the future
+[0.377s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.377s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.386s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.392s] [ 23%] Built target rosbridge_msgs__rosidl_typesupport_introspection_c
+[0.399s] make[2]: Warning: File 'CMakeFiles/rosbridge_msgs__rosidl_typesupport_fastrtps_cpp.dir/flags.make' has modification time 1729322892 s in the future
+[0.400s] [ 33%] Built target rosbridge_msgs__rosidl_typesupport_c
+[0.407s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.413s] [ 43%] Built target rosbridge_msgs__rosidl_typesupport_introspection_cpp
+[0.429s] [ 53%] Built target rosbridge_msgs__rosidl_typesupport_cpp
+[0.449s] [ 64%] Built target rosbridge_msgs__rosidl_typesupport_fastrtps_cpp
+[0.462s] make[2]: Warning: File 'CMakeFiles/rosbridge_msgs__rosidl_typesupport_fastrtps_c.dir/flags.make' has modification time 1729322892 s in the future
+[0.491s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.501s] make[2]: Warning: File 'CMakeFiles/rosbridge_msgs__rosidl_typesupport_fastrtps_c.dir/flags.make' has modification time 1729322892 s in the future
+[0.507s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.536s] [ 74%] Built target rosbridge_msgs__rosidl_typesupport_fastrtps_c
+[0.550s] make[2]: Warning: File 'CMakeFiles/rosbridge_msgs.dir/progress.make' has modification time 1729322892 s in the future
+[0.592s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.594s] make[2]: Warning: File 'CMakeFiles/rosbridge_msgs.dir/progress.make' has modification time 1729322892 s in the future
+[0.595s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.642s] [ 74%] Built target rosbridge_msgs
+[0.650s] make[2]: Warning: File 'rosbridge_msgs__py/CMakeFiles/rosbridge_msgs__py.dir/progress.make' has modification time 1729322892 s in the future
+[0.671s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.675s] make[2]: Warning: File 'rosbridge_msgs__py/CMakeFiles/rosbridge_msgs__py.dir/progress.make' has modification time 1729322892 s in the future
+[0.675s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.697s] [ 76%] Built target rosbridge_msgs__py
+[0.705s] make[2]: Warning: File 'CMakeFiles/rosbridge_msgs__python.dir/flags.make' has modification time 1729322892 s in the future
+[0.742s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.750s] make[2]: Warning: File 'CMakeFiles/rosbridge_msgs__python.dir/flags.make' has modification time 1729322892 s in the future
+[0.760s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.796s] [ 84%] Built target rosbridge_msgs__python
+[0.816s] make[2]: Warning: File 'CMakeFiles/rosbridge_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/flags.make' has modification time 1729322891 s in the future
+[0.819s] make[2]: Warning: File 'CMakeFiles/rosbridge_msgs__rosidl_typesupport_introspection_c__pyext.dir/flags.make' has modification time 1729322891 s in the future
+[0.820s] make[2]: Warning: File 'CMakeFiles/rosbridge_msgs__rosidl_typesupport_c__pyext.dir/flags.make' has modification time 1729322891 s in the future
+[0.856s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.857s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.860s] make[2]: Warning: File 'CMakeFiles/rosbridge_msgs__rosidl_typesupport_c__pyext.dir/flags.make' has modification time 1729322891 s in the future
+[0.860s] make[2]: Warning: File 'CMakeFiles/rosbridge_msgs__rosidl_typesupport_introspection_c__pyext.dir/flags.make' has modification time 1729322891 s in the future
+[0.867s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.867s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.870s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.873s] make[2]: Warning: File 'CMakeFiles/rosbridge_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/flags.make' has modification time 1729322891 s in the future
+[0.882s] make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.895s] [ 89%] Built target rosbridge_msgs__rosidl_typesupport_introspection_c__pyext
+[0.900s] [ 94%] Built target rosbridge_msgs__rosidl_typesupport_c__pyext
+[0.912s] [100%] Built target rosbridge_msgs__rosidl_typesupport_fastrtps_c__pyext
+[0.914s] make[1]: warning:  Clock skew detected.  Your build may be incomplete.
+[0.951s] make: warning:  Clock skew detected.  Your build may be incomplete.
+[0.961s] Invoked command in '/home/breath/f1tenth_ws/build/rosbridge_msgs' returned '0': CMAKE_PREFIX_PATH=/home/breath/f1tenth_ws/install/wiimote:/home/breath/f1tenth_ws/install/wiimote_msgs:/home/breath/f1tenth_ws/install/waypoint_generator:/home/breath/f1tenth_ws/install/vesc:/home/breath/f1tenth_ws/install/vesc_driver:/home/breath/f1tenth_ws/install/vesc_ackermann:/home/breath/f1tenth_ws/install/vesc_msgs:/home/breath/f1tenth_ws/install/urg_node:/home/breath/f1tenth_ws/install/urg_node_msgs:/home/breath/f1tenth_ws/install/urg_c:/home/breath/f1tenth_ws/install/udp_driver:/home/breath/f1tenth_ws/install/serial_driver:/home/breath/f1tenth_ws/install/io_context:/home/breath/f1tenth_ws/install/f1tenth_stack:/home/breath/f1tenth_ws/install/joy_teleop:/home/breath/f1tenth_ws/install/stanley_avoidance:/home/breath/f1tenth_ws/install/particle_filter:/home/breath/f1tenth_ws/install/mouse_teleop:/home/breath/f1tenth_ws/install/key_teleop:/home/breath/f1tenth_ws/install/adaptive_calibration:/home/breath/f1tenth_ws/install/udp_msgs:/home/breath/f1tenth_ws/install/test_msgs:/home/breath/f1tenth_ws/install/test_interface_files:/home/breath/f1tenth_ws/install/teleop_tools:/home/breath/f1tenth_ws/install/teleop_tools_msgs:/home/breath/f1tenth_ws/install/spacenav:/home/breath/f1tenth_ws/install/joy:/home/breath/f1tenth_ws/install/sdl2_vendor:/home/breath/f1tenth_ws/install/rosbridge_test_msgs:/home/breath/f1tenth_ws/install/rosbridge_suite:/home/breath/f1tenth_ws/install/rosbridge_server:/home/breath/f1tenth_ws/install/rosbridge_msgs:/home/breath/f1tenth_ws/install/rosapi:/home/breath/f1tenth_ws/install/rosbridge_library:/home/breath/f1tenth_ws/install/rosapi_msgs:/home/breath/f1tenth_ws/install/range_lib:/home/breath/f1tenth_ws/install/pure_pursuit:/home/breath/f1tenth_ws/install/opponent_predictor:/home/breath/f1tenth_ws/install/laser_proc:/home/breath/f1tenth_ws/install/lane_follow:/home/breath/f1tenth_ws/install/joy_linux:/home/breath/f1tenth_ws/install/icra_pure_pursuit:/home/breath/f1tenth_ws/install/dummy_car:/home/breath/f1tenth_ws/install/ackermann_mux:/home/breath/f1tenth_ws/install/diagnostic_updater:/home/breath/f1tenth_ws/install/control_msgs:/home/breath/f1tenth_ws/install/asio_cmake_module:/home/breath/f1tenth_ws/install/ackermann_msgs::/opt/ros/foxy /usr/bin/cmake --build /home/breath/f1tenth_ws/build/rosbridge_msgs -- -j8 -l8
+[1.273s] Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/colcon_parallel_executor/executor/parallel.py", line 75, in execute
+    loop.run_until_complete(future)
+  File "/usr/lib/python3.8/asyncio/base_events.py", line 603, in run_until_complete
+    self.run_forever()
+  File "/usr/lib/python3.8/asyncio/base_events.py", line 570, in run_forever
+    self._run_once()
+  File "/usr/lib/python3.8/asyncio/base_events.py", line 1824, in _run_once
+    self._process_events(event_list)
+  File "/usr/lib/python3.8/asyncio/selector_events.py", line 593, in _process_events
+    self._add_callback(reader)
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/colcon_core/executor/__init__.py", line 91, in __call__
+    rc = await self.task(*args, **kwargs)
+  File "/usr/lib/python3/dist-packages/colcon_core/task/__init__.py", line 93, in __call__
+    return await task_method(*args, **kwargs)
+  File "/usr/lib/python3/dist-packages/colcon_ros/task/ament_cmake/build.py", line 59, in build
+    rc = await extension.build(
+  File "/usr/lib/python3/dist-packages/colcon_cmake/task/cmake/build.py", line 110, in build
+    if await has_target(args.build_base, 'install'):
+  File "/usr/lib/python3/dist-packages/colcon_cmake/task/cmake/__init__.py", line 57, in has_target
+    return target in await get_makefile_targets(path)
+  File "/usr/lib/python3/dist-packages/colcon_cmake/task/cmake/__init__.py", line 77, in get_makefile_targets
+    output = await check_output([
+  File "/usr/lib/python3/dist-packages/colcon_core/subprocess.py", line 129, in check_output
+    assert not rc, f'Expected {args} to pass: {stderr_data}'
+AssertionError: Expected ['/usr/bin/cmake', '--build', '/home/breath/f1tenth_ws/build/rosbridge_msgs', '--target', 'help'] to pass: make: Warning: File 'Makefile' has modification time 1729322891 s in the future
+make: *** [Makefile:969: help] Interrupt
+

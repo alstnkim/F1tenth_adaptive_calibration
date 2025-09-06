@@ -1,0 +1,49 @@
+[1.215s] Invoking command in '/home/breath/f1tenth_ws/src/particle_filter': PYTHONPATH=/home/breath/f1tenth_ws/build/particle_filter/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/breath/f1tenth_ws/install/particle_filter/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../build/particle_filter build --build-base /home/breath/f1tenth_ws/build/particle_filter/build install --record /home/breath/f1tenth_ws/build/particle_filter/install.log --install-scripts $base/lib/particle_filter --single-version-externally-managed install_data
+[1.631s] running egg_info
+[1.632s] creating ../../build/particle_filter/particle_filter.egg-info
+[1.632s] writing ../../build/particle_filter/particle_filter.egg-info/PKG-INFO
+[1.633s] writing dependency_links to ../../build/particle_filter/particle_filter.egg-info/dependency_links.txt
+[1.633s] writing entry points to ../../build/particle_filter/particle_filter.egg-info/entry_points.txt
+[1.633s] writing requirements to ../../build/particle_filter/particle_filter.egg-info/requires.txt
+[1.634s] writing top-level names to ../../build/particle_filter/particle_filter.egg-info/top_level.txt
+[1.636s] writing manifest file '../../build/particle_filter/particle_filter.egg-info/SOURCES.txt'
+[1.690s] reading manifest file '../../build/particle_filter/particle_filter.egg-info/SOURCES.txt'
+[1.691s] writing manifest file '../../build/particle_filter/particle_filter.egg-info/SOURCES.txt'
+[1.691s] running build
+[1.691s] running build_py
+[1.692s] creating /home/breath/f1tenth_ws/build/particle_filter/build
+[1.692s] creating /home/breath/f1tenth_ws/build/particle_filter/build/lib
+[1.692s] creating /home/breath/f1tenth_ws/build/particle_filter/build/lib/particle_filter
+[1.692s] copying particle_filter/__init__.py -> /home/breath/f1tenth_ws/build/particle_filter/build/lib/particle_filter
+[1.692s] copying particle_filter/utils.py -> /home/breath/f1tenth_ws/build/particle_filter/build/lib/particle_filter
+[1.692s] copying particle_filter/particle_filter.py -> /home/breath/f1tenth_ws/build/particle_filter/build/lib/particle_filter
+[1.693s] running install
+[1.694s] running install_lib
+[1.696s] creating /home/breath/f1tenth_ws/install/particle_filter/lib/python3.8/site-packages/particle_filter
+[1.696s] copying /home/breath/f1tenth_ws/build/particle_filter/build/lib/particle_filter/__init__.py -> /home/breath/f1tenth_ws/install/particle_filter/lib/python3.8/site-packages/particle_filter
+[1.696s] copying /home/breath/f1tenth_ws/build/particle_filter/build/lib/particle_filter/utils.py -> /home/breath/f1tenth_ws/install/particle_filter/lib/python3.8/site-packages/particle_filter
+[1.697s] copying /home/breath/f1tenth_ws/build/particle_filter/build/lib/particle_filter/particle_filter.py -> /home/breath/f1tenth_ws/install/particle_filter/lib/python3.8/site-packages/particle_filter
+[1.698s] byte-compiling /home/breath/f1tenth_ws/install/particle_filter/lib/python3.8/site-packages/particle_filter/__init__.py to __init__.cpython-38.pyc
+[1.700s] byte-compiling /home/breath/f1tenth_ws/install/particle_filter/lib/python3.8/site-packages/particle_filter/utils.py to utils.cpython-38.pyc
+[1.702s] byte-compiling /home/breath/f1tenth_ws/install/particle_filter/lib/python3.8/site-packages/particle_filter/particle_filter.py to particle_filter.cpython-38.pyc
+[1.708s] running install_data
+[1.708s] creating /home/breath/f1tenth_ws/install/particle_filter/share/ament_index
+[1.708s] creating /home/breath/f1tenth_ws/install/particle_filter/share/ament_index/resource_index
+[1.708s] creating /home/breath/f1tenth_ws/install/particle_filter/share/ament_index/resource_index/packages
+[1.708s] copying resource/particle_filter -> /home/breath/f1tenth_ws/install/particle_filter/share/ament_index/resource_index/packages
+[1.709s] copying package.xml -> /home/breath/f1tenth_ws/install/particle_filter/share/particle_filter
+[1.709s] creating /home/breath/f1tenth_ws/install/particle_filter/share/particle_filter/maps
+[1.709s] copying maps/basement_fixed.png -> /home/breath/f1tenth_ws/install/particle_filter/share/particle_filter/maps
+[1.709s] copying maps/basement_fixed.map.yaml -> /home/breath/f1tenth_ws/install/particle_filter/share/particle_filter/maps
+[1.709s] copying maps/levine.yaml -> /home/breath/f1tenth_ws/install/particle_filter/share/particle_filter/maps
+[1.709s] copying maps/levine.pgm -> /home/breath/f1tenth_ws/install/particle_filter/share/particle_filter/maps
+[1.717s] creating /home/breath/f1tenth_ws/install/particle_filter/share/particle_filter/launch
+[1.717s] copying launch/localize_launch.py -> /home/breath/f1tenth_ws/install/particle_filter/share/particle_filter/launch
+[1.717s] creating /home/breath/f1tenth_ws/install/particle_filter/share/particle_filter/config
+[1.717s] copying config/localize.yaml -> /home/breath/f1tenth_ws/install/particle_filter/share/particle_filter/config
+[1.718s] running install_egg_info
+[1.721s] Copying ../../build/particle_filter/particle_filter.egg-info to /home/breath/f1tenth_ws/install/particle_filter/lib/python3.8/site-packages/particle_filter-0.2.0-py3.8.egg-info
+[1.723s] running install_scripts
+[1.757s] Installing particle_filter script to /home/breath/f1tenth_ws/install/particle_filter/lib/particle_filter
+[1.757s] writing list of installed files to '/home/breath/f1tenth_ws/build/particle_filter/install.log'
+[1.810s] Invoked command in '/home/breath/f1tenth_ws/src/particle_filter' returned '0': PYTHONPATH=/home/breath/f1tenth_ws/build/particle_filter/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/breath/f1tenth_ws/install/particle_filter/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../build/particle_filter build --build-base /home/breath/f1tenth_ws/build/particle_filter/build install --record /home/breath/f1tenth_ws/build/particle_filter/install.log --install-scripts $base/lib/particle_filter --single-version-externally-managed install_data

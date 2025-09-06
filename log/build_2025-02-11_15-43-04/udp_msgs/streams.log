@@ -1,0 +1,12 @@
+[0.088s] Invoking command in '/home/breath/f1tenth_ws/build/udp_msgs': /usr/bin/cmake /home/breath/f1tenth_ws/src/f1tenth_system/msgs/udp_msgs -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/breath/f1tenth_ws/install/udp_msgs
+[0.195s] -- Configuring incomplete, errors occurred!
+[0.196s] See also "/home/breath/f1tenth_ws/build/udp_msgs/CMakeFiles/CMakeOutput.log".
+[0.214s] CMake Error at CMakeLists.txt:22 (if):
+[0.214s]   if given arguments:
+[0.214s] 
+[0.214s]     "STREQUAL" "2"
+[0.214s] 
+[0.215s]   Unknown arguments specified
+[0.215s] 
+[0.215s] 
+[0.228s] Invoked command in '/home/breath/f1tenth_ws/build/udp_msgs' returned '1': /usr/bin/cmake /home/breath/f1tenth_ws/src/f1tenth_system/msgs/udp_msgs -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/breath/f1tenth_ws/install/udp_msgs

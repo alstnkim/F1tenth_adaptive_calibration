@@ -1,0 +1,6 @@
+Invoking command in '/home/breath/f1tenth_ws/build/diagnostic_updater': /usr/bin/cmake /home/breath/f1tenth_ws/src/f1tenth_system/hardware/diagnostic_updater -DCMAKE_INSTALL_PREFIX=/home/breath/f1tenth_ws/install/diagnostic_updater
+Invoked command in '/home/breath/f1tenth_ws/build/diagnostic_updater' returned '0': /usr/bin/cmake /home/breath/f1tenth_ws/src/f1tenth_system/hardware/diagnostic_updater -DCMAKE_INSTALL_PREFIX=/home/breath/f1tenth_ws/install/diagnostic_updater
+Invoking command in '/home/breath/f1tenth_ws/build/diagnostic_updater': /usr/bin/cmake --build /home/breath/f1tenth_ws/build/diagnostic_updater -- -j8 -l8
+Invoked command in '/home/breath/f1tenth_ws/build/diagnostic_updater' returned '0': /usr/bin/cmake --build /home/breath/f1tenth_ws/build/diagnostic_updater -- -j8 -l8
+Invoking command in '/home/breath/f1tenth_ws/build/diagnostic_updater': /usr/bin/cmake --install /home/breath/f1tenth_ws/build/diagnostic_updater
+Invoked command in '/home/breath/f1tenth_ws/build/diagnostic_updater' returned '0': /usr/bin/cmake --install /home/breath/f1tenth_ws/build/diagnostic_updater
